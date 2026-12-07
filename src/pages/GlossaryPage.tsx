@@ -7,6 +7,7 @@ import { EmptyState, StatusBadge } from '../components/ui.tsx'
 import { normalizeQuery } from '../features/catalog/search.ts'
 import { CONTENT, getEntryById, getTerm, isPreview } from '../lib/content.ts'
 import { localize, otherLocale, pick } from '../lib/localize.ts'
+import { primaryName } from '../lib/names.ts'
 
 export default function GlossaryPage() {
   const { t } = useTranslation()
@@ -73,7 +74,7 @@ export default function GlossaryPage() {
                             <span key={e.id}>
                               {i > 0 ? '、' : ''}
                               <Link className="link" to={`/maneuver/${e.slug}`}>
-                                {pick(e.name, lang)}
+                                {primaryName(e.name)}
                               </Link>
                             </span>
                           ))}

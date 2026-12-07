@@ -1,6 +1,7 @@
 import { useTranslation } from 'react-i18next'
 import { CONTENT } from '../../lib/content.ts'
 import { pick } from '../../lib/localize.ts'
+import { primaryName } from '../../lib/names.ts'
 import { sanitizeText } from '../../lib/text-safety.ts'
 import { CONTRIBUTOR_ROLES, type Locale } from '../../schema/common.ts'
 import type { Annotation, Entry } from '../../schema/entry.ts'
@@ -180,7 +181,7 @@ export function EntryEditor({ entry, onChange, lang }: { entry: Entry; onChange:
       <Fieldset title={t('studio.section.links')}>
         <CheckboxGroup
           label={t('studio.field.related')}
-          options={CONTENT.entries.filter((e) => e.id !== entry.id).map((e) => ({ id: e.id, label: pick(e.name, lang) }))}
+          options={CONTENT.entries.filter((e) => e.id !== entry.id).map((e) => ({ id: e.id, label: primaryName(e.name) }))}
           selected={entry.related}
           onChange={(v) => set('related', v)}
         />

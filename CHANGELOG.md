@@ -37,6 +37,9 @@ All notable changes to this project are documented here (Keep a Changelog, Seman
 
 ### 變更 Changed
 
+- 條目名稱改以英文原文為主名、中文為副名（不論介面語言），首頁依英文名稱排序。
+  Entry names now lead with the English original, with Chinese underneath, in both interface languages; the catalogue sorts by English name.
+
 - 部署流程可選擇部署預覽版（含草稿）：手動執行時選 `content: preview`，或設定變數 `ACA_DEPLOY_CONTENT=preview`；預覽版加上 `noindex` 並禁止爬取。
   The deploy workflow can publish a preview build (drafts included) via the `content` input or the `ACA_DEPLOY_CONTENT` variable; preview builds are marked noindex.
 

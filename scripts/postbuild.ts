@@ -51,7 +51,7 @@ const staticRoutes: [string, string][] = [
 for (const [route, title] of staticRoutes) write(route, page(title))
 
 for (const entry of manifest.entries) {
-  const title = `${entry.name['zh-TW']} ${entry.name.en}`
+  const title = [entry.name.en, entry.name['zh-TW']].filter(Boolean).join(' ')
   const description = entry.description['zh-TW'].replace(/[*_`#>[\]()]/g, '').slice(0, 160)
   write(`maneuver/${entry.slug}`, page(title, description))
 }

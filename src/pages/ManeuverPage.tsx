@@ -10,7 +10,8 @@ import { ManeuverViewer } from '../features/viewer/ManeuverViewer.tsx'
 import { StaticIllustration } from '../features/viewer/StaticIllustration.tsx'
 import { CONTENT, getEntryById, getEntryBySlug, getTerm, isPreview } from '../lib/content.ts'
 import { correctionIssueUrl } from '../lib/github.ts'
-import { localize, otherLocale, pick } from '../lib/localize.ts'
+import { localize, pick } from '../lib/localize.ts'
+import { entryLabel, entryName, nameLang } from '../lib/names.ts'
 import type { Locale, LocalizedText } from '../schema/common.ts'
 import type { Entry } from '../schema/entry.ts'
 
@@ -86,7 +87,7 @@ export default function ManeuverPage() {
   const lang = useLang()
   const { slug = '' } = useParams()
   const entry = getEntryBySlug(slug)
-  useDocumentTitle(entry ? pick(entry.name, lang) : t('entry.notFound'))
+  useDocumentTitle(entry ? entryLabel(entry.name) : t('entry.notFound'))
 
   if (!entry) {
     return (
@@ -103,8 +104,7 @@ export default function ManeuverPage() {
     )
   }
 
-  const name = localize(entry.name, lang)
-  const secondary = pick(entry.name, otherLocale(lang))
+  const { primary: name, secondary } = entryName(entry.name)
   const related = entry.related.map(getEntryById).filter((e): e is Entry => Boolean(e))
   const terms = entry.glossaryTerms.map(getTerm).filter((term) => term !== undefined)
 
@@ -113,7 +113,7 @@ export default function ManeuverPage() {
       <BackLink />
       <header className="mt-3">
         <div className="flex flex-wrap items-center gap-2">
-          <h1 lang={name.lang === 'zh-TW' ? 'zh-Hant-TW' : 'en'} className="text-2xl font-bold tracking-tight sm:text-3xl">
+          <h1 lang={nameLang(name)} className="text-2xl font-bold tracking-tight sm:text-3xl">
             {name.text}
           </h1>
           {isPreview ? <StatusBadge status={entry.status} /> : null}
@@ -121,9 +121,9 @@ export default function ManeuverPage() {
             <span className="rounded border border-line px-1.5 py-0.5 text-xs font-medium text-muted">{t('entry.staticLabel')}</span>
           ) : null}
         </div>
-        {secondary && secondary !== name.text ? (
-          <p lang={lang === 'zh-TW' ? 'en' : 'zh-Hant-TW'} className="text-lg text-muted">
-            {secondary}
+        {secondary ? (
+          <p lang={nameLang(secondary)} className="text-lg text-muted">
+            {secondary.text}
           </p>
         ) : null}
         {entry.aliases.length ? (

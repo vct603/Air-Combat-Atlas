@@ -7,8 +7,10 @@ import { EmptyState } from '../components/ui.tsx'
 import { EntryCard } from '../features/catalog/EntryCard.tsx'
 import { matchesFilters, parseList, toggleValue } from '../features/catalog/filters.ts'
 import { createSearchIndex } from '../features/catalog/search.ts'
+import { SITE } from '../config/site.ts'
 import { CONTENT } from '../lib/content.ts'
 import { pick } from '../lib/localize.ts'
+import { primaryName } from '../lib/names.ts'
 import { useHoverPreviewEnabled } from '../stores/preferences.ts'
 import type { Entry } from '../schema/entry.ts'
 
@@ -45,8 +47,8 @@ export default function HomePage() {
     }
     return CONTENT.entries
       .filter((e) => matchesFilters(e, filters))
-      .sort((a, b) => collators[lang].compare(pick(a.name, lang), pick(b.name, lang)))
-  }, [query, eraParam, catParam, lang])
+      .sort((a, b) => collators[SITE.primaryNameLocale].compare(primaryName(a.name), primaryName(b.name)))
+  }, [query, eraParam, catParam])
 
   const update = (key: 'q' | 'era' | 'cat', value: string) => {
     setParams(

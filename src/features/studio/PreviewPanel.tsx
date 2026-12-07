@@ -6,6 +6,7 @@ import { ManeuverViewer } from '../viewer/ManeuverViewer.tsx'
 import { StaticIllustration } from '../viewer/StaticIllustration.tsx'
 import { assetUrl } from '../../lib/assets.ts'
 import { pick } from '../../lib/localize.ts'
+import { entryName, primaryName } from '../../lib/names.ts'
 import type { Locale } from '../../schema/common.ts'
 import type { Entry } from '../../schema/entry.ts'
 
@@ -24,7 +25,10 @@ function CardPreview({ entry, lang }: { entry: Entry; lang: Locale }) {
           <img src={assetUrl(entry.thumbnail.src)} alt={pick(entry.thumbnail.alt, lang)} className="size-full object-cover" onError={() => setFailed(true)} />
         )}
       </div>
-      <div className="px-3 py-2.5 font-medium">{pick(entry.name, lang) || t('studio.untitled')}</div>
+      <div className="px-3 py-2.5">
+        <div className="font-medium">{primaryName(entry.name) || t('studio.untitled')}</div>
+        {entryName(entry.name).secondary ? <div className="text-xs text-muted">{entryName(entry.name).secondary?.text}</div> : null}
+      </div>
     </div>
   )
 }

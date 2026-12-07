@@ -5,7 +5,8 @@ import { Icon } from '../../components/Icon.tsx'
 import { StatusBadge } from '../../components/ui.tsx'
 import { SITE } from '../../config/site.ts'
 import { assetUrl } from '../../lib/assets.ts'
-import { localize, otherLocale, pick } from '../../lib/localize.ts'
+import { pick } from '../../lib/localize.ts'
+import { entryName, nameLang } from '../../lib/names.ts'
 import type { Locale } from '../../schema/common.ts'
 import type { Entry } from '../../schema/entry.ts'
 import { useHoverPreview } from './hoverPreview.ts'
@@ -20,8 +21,7 @@ export function EntryCard({ entry, lang, hoverPreview }: { entry: Entry; lang: L
   const activeSlug = useHoverPreview((s) => s.slug)
   const setActive = useHoverPreview((s) => s.set)
   const timer = useRef<number | undefined>(undefined)
-  const name = localize(entry.name, lang)
-  const secondary = pick(entry.name, otherLocale(lang))
+  const { primary: name, secondary } = entryName(entry.name)
   const canPreview = hoverPreview && entry.animation !== null
   const previewing = canPreview && activeSlug === entry.slug
 
@@ -75,12 +75,12 @@ export function EntryCard({ entry, lang, hoverPreview }: { entry: Entry; lang: L
           ) : null}
         </div>
         <div className="px-3 py-2.5">
-          <span lang={name.lang === 'zh-TW' ? 'zh-Hant-TW' : 'en'} className="block font-medium leading-snug group-hover:text-accent">
+          <span lang={nameLang(name)} className="block font-medium leading-snug group-hover:text-accent">
             {name.text}
           </span>
-          {secondary && secondary !== name.text ? (
-            <span lang={lang === 'zh-TW' ? 'en' : 'zh-Hant-TW'} className="block truncate text-xs text-muted">
-              {secondary}
+          {secondary ? (
+            <span lang={nameLang(secondary)} className="block truncate text-xs text-muted">
+              {secondary.text}
             </span>
           ) : null}
         </div>

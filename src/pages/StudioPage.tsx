@@ -14,6 +14,7 @@ import { validateDraft } from '../features/studio/validate.ts'
 import { ValidationPanel } from '../features/studio/ValidationPanel.tsx'
 import { CONTENT, getEntryById } from '../lib/content.ts'
 import { pick } from '../lib/localize.ts'
+import { entryLabel } from '../lib/names.ts'
 import { candidateIndexSchema } from '../schema/candidates.ts'
 
 const TABS = ['edit', 'preview', 'submit'] as const
@@ -95,7 +96,7 @@ export default function StudioPage() {
                 <option value="">{t('studio.chooseEntry')}</option>
                 {CONTENT.entries.map((entry) => (
                   <option key={entry.id} value={entry.id}>
-                    {pick(entry.name, lang)}
+                    {entryLabel(entry.name)}
                   </option>
                 ))}
               </select>

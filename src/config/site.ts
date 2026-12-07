@@ -16,6 +16,12 @@ export const SITE = {
    * (e.g. when no reviewers are available — see docs/HANDOVER.md, "End of maintenance").
    */
   studioEnabled: import.meta.env.VITE_ACA_STUDIO_ENABLED !== 'false',
+  /**
+   * Language shown as the main name of every entry, whatever the interface language. Most
+   * maneuver names are English originals (Immelmann, Split-S, chandelle…), so English leads
+   * and the other language is shown underneath.
+   */
+  primaryNameLocale: 'en' as 'en' | 'zh-TW',
   /** Planning target for the first release; a target, not a verified count. */
   entryTarget: 100,
 } as const
