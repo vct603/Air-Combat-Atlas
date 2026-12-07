@@ -1,0 +1,48 @@
+name: 條目提案 Entry proposal
+description: 提議新增條目或名詞。Propose a new entry or glossary term.
+title: '[提案] '
+labels: [content, proposal]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        提案前請先在網站搜尋名稱與別名，並查看 `src/data/candidates.json` 候選索引，避免重複。
+        Please search the site (names and aliases) and the candidate index first to avoid duplicates.
+        本站只收錄公開歷史與一般飛行原理，不收錄實戰戰術、武器運用或操作指引。
+  - type: input
+    id: name-zh
+    attributes:
+      label: 中文名稱 Chinese name
+    validations:
+      required: true
+  - type: input
+    id: name-en
+    attributes:
+      label: 英文名稱 English name
+    validations:
+      required: true
+  - type: input
+    id: aliases
+    attributes:
+      label: 別名與縮寫 Aliases and abbreviations
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 類型 Kind
+      options:
+        - 可視覺化的飛行機動 Visualizable maneuver (3D)
+        - 歷史或名詞條目 History or term (static illustration)
+        - 名詞解釋 Glossary term
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: 可靠來源 Reliable sources
+      description: 書目、手冊或學術資料（作者、標題、年份、網址或出版資訊）。AI 生成文字不是來源。Books, manuals or academic works. AI-generated text is not a source.
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: 補充 Notes

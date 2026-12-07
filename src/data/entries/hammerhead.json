@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "id": "hammerhead",
+  "slug": "hammerhead",
+  "name": {
+    "zh-TW": "失速迴轉",
+    "en": "Hammerhead"
+  },
+  "aliases": [
+    "鎚頭",
+    "鎚頭失速轉",
+    "stall turn",
+    "hammerhead stall",
+    "hammerhead turn"
+  ],
+  "eras": [
+    "pre-ww2",
+    "modern"
+  ],
+  "categories": [
+    "aerobatics"
+  ],
+  "tags": [
+    "垂直機動",
+    "vertical",
+    "偏航"
+  ],
+  "description": {
+    "zh-TW": "飛機拉起至垂直爬升，在速度接近耗盡時以方向舵讓機身繞偏航軸翻轉 180°，改為垂直向下，最後拉起恢復平飛，朝反方向飛行。",
+    "en": "The aircraft pulls up into a vertical climb; as its speed bleeds away, the rudder pivots it 180° about the yaw axis so that it points straight down, then it pulls out to level flight heading the opposite way."
+  },
+  "history": {
+    "zh-TW": "",
+    "en": ""
+  },
+  "principles": {
+    "zh-TW": "在垂直爬升頂端，飛機速度很低，翻轉主要依靠方向舵（以及螺旋槳機的滑流）產生的偏航力矩。英文「stall turn」是傳統名稱，翻轉時機翼不一定處於失速狀態。",
+    "en": "At the top of the vertical climb the aircraft is very slow; the pivot relies on the yaw moment from the rudder (and, on propeller aircraft, the slipstream). 'Stall turn' is a traditional name — the wing is not necessarily stalled during the pivot."
+  },
+  "thumbnail": {
+    "src": "thumbnails/hammerhead.webp",
+    "alt": {
+      "zh-TW": "失速迴轉的 3D 示意圖：垂直爬升、在頂端偏航翻轉後垂直向下。",
+      "en": "3D illustration of a hammerhead: a vertical climb, a yaw pivot at the top, then a vertical descent."
+    }
+  },
+  "animation": {
+    "id": "hammerhead",
+    "thumbnailTime": 7.0
+  },
+  "aircraft": [
+    "generic-prop",
+    "generic-trainer",
+    "generic-jet"
+  ],
+  "annotations": [
+    {
+      "id": "vertical-up",
+      "start": 3.6,
+      "end": 5.8,
+      "text": {
+        "zh-TW": "垂直爬升，速度下降",
+        "en": "Vertical climb, speed decreasing"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "pivot",
+      "start": 5.8,
+      "end": 8.2,
+      "text": {
+        "zh-TW": "以偏航翻轉 180°",
+        "en": "Pivot 180° in yaw"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "vertical-down",
+      "start": 8.2,
+      "end": 10.2,
+      "text": {
+        "zh-TW": "垂直向下",
+        "en": "Vertical down line"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    }
+  ],
+  "related": [
+    "loop"
+  ],
+  "glossaryTerms": [
+    "yaw",
+    "stall"
+  ],
+  "references": [],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "animation",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "scripts/animation-recipes/hammerhead.json"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Rendered by scripts/generate-thumbnails.ts"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 需確認「stall turn 不一定失速」的說法並補充來源；中文名稱（失速迴轉／鎚頭）需確認慣用譯名。"
+}

@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "id": "missing-man-formation",
+  "slug": "missing-man-formation",
+  "name": {
+    "zh-TW": "缺席者編隊",
+    "en": "Missing man formation"
+  },
+  "aliases": [
+    "缺席人編隊",
+    "失蹤者隊形",
+    "missing man",
+    "missing man flyover"
+  ],
+  "eras": [
+    "cold-war",
+    "modern"
+  ],
+  "categories": [
+    "formation"
+  ],
+  "tags": [
+    "儀式",
+    "ceremony",
+    "紀念"
+  ],
+  "description": {
+    "zh-TW": "缺席者編隊是紀念性的飛行致敬：飛機以編隊通過儀式現場，其中一架在途中拉升脫離編隊（或編隊預留一個空位），象徵逝去或缺席的人員。",
+    "en": "The missing man formation is a commemorative flypast: aircraft pass over a ceremony in formation and one of them pulls up and leaves (or a position is left empty), symbolising a person who has died or is missing."
+  },
+  "history": {
+    "zh-TW": "多國空軍在紀念活動中使用這種儀式。最早使用的時間與地點眾說紛紜，需以可靠來源考證後補充。",
+    "en": "Many air forces use this ceremony at memorial events. Accounts differ on when and where it was first flown; this section needs sourced research."
+  },
+  "principles": {
+    "zh-TW": "示意動畫以四機「四指隊形」通過，其中一架拉升脫離。實際採用的隊形、脫離的機位與方式依各國與場合而異。",
+    "en": "The animation shows four aircraft in a finger-four arrangement, one of which pulls up and away. The formation used, the position that leaves and how it leaves vary by country and occasion."
+  },
+  "thumbnail": {
+    "src": "thumbnails/missing-man-formation.webp",
+    "alt": {
+      "zh-TW": "缺席者編隊的 3D 示意圖：四機編隊中一架拉升脫離。",
+      "en": "3D illustration of the missing man formation: one aircraft of a four-ship formation pulls up and away."
+    }
+  },
+  "animation": {
+    "id": "missing-man-formation",
+    "thumbnailTime": 7.2
+  },
+  "aircraft": [
+    "generic-jet",
+    "generic-prop"
+  ],
+  "annotations": [
+    {
+      "id": "pull-up",
+      "start": 4.0,
+      "end": 7.5,
+      "text": {
+        "zh-TW": "3 號機拉升脫離編隊",
+        "en": "No. 3 pulls up and away"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "no-3"
+      }
+    }
+  ],
+  "related": [
+    "finger-four"
+  ],
+  "glossaryTerms": [],
+  "references": [],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "animation",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "scripts/animation-recipes/missing-man-formation.json"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Rendered by scripts/generate-thumbnails.ts"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 需考證起源；確認「脫離機位」的描述是否需依國家區分；年代分類待確認。"
+}

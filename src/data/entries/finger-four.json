@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "id": "finger-four",
+  "slug": "finger-four",
+  "name": {
+    "zh-TW": "四指隊形",
+    "en": "Finger-four formation"
+  },
+  "aliases": [
+    "Schwarm",
+    "四機編隊",
+    "fingertip formation",
+    "finger four"
+  ],
+  "eras": [
+    "pre-ww2",
+    "ww2"
+  ],
+  "categories": [
+    "formation",
+    "ww2-history"
+  ],
+  "tags": [
+    "編隊",
+    "formation"
+  ],
+  "description": {
+    "zh-TW": "四指隊形是四架飛機的編隊排列：從上方看，各機位置如同伸直手掌的四個指尖，由兩組雙機組成。",
+    "en": "The finger-four is an arrangement of four aircraft: seen from above, their positions resemble the fingertips of an outstretched hand, made up of two pairs."
+  },
+  "history": {
+    "zh-TW": "一般認為此隊形由德國空軍在西班牙內戰期間發展並推廣（德文稱 Schwarm），常與維爾納·莫德士（Werner Mölders）的名字連結；第二次世界大戰期間，其他國家的空軍也陸續採用類似隊形。具體發展過程與人物貢獻需以可靠來源考證。",
+    "en": "The formation is generally said to have been developed and promoted by the German Luftwaffe during the Spanish Civil War (in German, the Schwarm), and is often associated with Werner Mölders; other air forces adopted similar formations during the Second World War. The details of its development, and who contributed, need to be checked against reliable sources."
+  },
+  "principles": {
+    "zh-TW": "本條目以靜態圖解呈現各機的相對位置，僅介紹編隊歷史，不涉及戰術運用。",
+    "en": "This entry uses a static illustration of the relative positions and covers formation history only, not tactical use."
+  },
+  "thumbnail": {
+    "src": "thumbnails/finger-four.svg",
+    "alt": {
+      "zh-TW": "四指隊形的靜態圖解：從上方俯視四架飛機，位置如同手掌的四個指尖。",
+      "en": "Static illustration of the finger-four formation: four aircraft seen from above, positioned like the fingertips of a hand."
+    }
+  },
+  "animation": null,
+  "aircraft": [],
+  "annotations": [],
+  "related": [
+    "missing-man-formation"
+  ],
+  "glossaryTerms": [],
+  "references": [],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Original SVG illustration"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 屬戰史相關題材（extra-review）：需以可靠史料核對並維持歷史敘述，不加入戰術說明。"
+}

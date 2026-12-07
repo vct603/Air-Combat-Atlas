@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "id": "split-s",
+  "slug": "split-s",
+  "name": {
+    "zh-TW": "半滾倒轉",
+    "en": "Split-S"
+  },
+  "aliases": [
+    "分離S",
+    "分裂S",
+    "split S"
+  ],
+  "eras": [
+    "ww2",
+    "modern"
+  ],
+  "categories": [
+    "aerobatics"
+  ],
+  "tags": [
+    "垂直機動",
+    "vertical",
+    "換向"
+  ],
+  "description": {
+    "zh-TW": "半滾倒轉（Split-S）先滾轉半圈成倒飛，再向下拉出半個筋斗，以較低的高度朝反方向改出。它可以看作殷麥曼迴旋的反向動作。",
+    "en": "A Split-S starts with a half roll to inverted, then pulls through the lower half of a loop, ending lower and flying in the opposite direction. It can be seen as the reverse of an Immelmann turn."
+  },
+  "history": {
+    "zh-TW": "",
+    "en": ""
+  },
+  "principles": {
+    "zh-TW": "向下的半個筋斗會把高度換成速度，因此進入時需要足夠的高度。示意動畫未呈現速度的增加。",
+    "en": "The descending half loop trades height for speed, so enough height is needed at entry. The animation does not show the increase in speed."
+  },
+  "thumbnail": {
+    "src": "thumbnails/split-s.webp",
+    "alt": {
+      "zh-TW": "半滾倒轉的 3D 示意圖：半滾轉成倒飛後向下拉出半個筋斗。",
+      "en": "3D illustration of a Split-S: a half roll to inverted, then a descending half loop."
+    }
+  },
+  "animation": {
+    "id": "split-s",
+    "thumbnailTime": 5.6
+  },
+  "aircraft": [
+    "generic-jet",
+    "generic-prop",
+    "generic-trainer"
+  ],
+  "annotations": [
+    {
+      "id": "half-roll",
+      "start": 2.0,
+      "end": 3.8,
+      "text": {
+        "zh-TW": "半滾轉成倒飛",
+        "en": "Half roll to inverted"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "pull-through",
+      "start": 4.2,
+      "end": 7.8,
+      "text": {
+        "zh-TW": "向下拉出半個筋斗",
+        "en": "Pull through the lower half loop"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    }
+  ],
+  "related": [
+    "immelmann-turn",
+    "loop"
+  ],
+  "glossaryTerms": [
+    "roll",
+    "pitch"
+  ],
+  "references": [],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "animation",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "scripts/animation-recipes/split-s.json"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Rendered by scripts/generate-thumbnails.ts"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 歷史段落待補；年代分類（二戰＋現代）需依來源確認。"
+}

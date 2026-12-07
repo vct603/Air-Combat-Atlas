@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "airspeed",
+  "term": {
+    "zh-TW": "空速",
+    "en": "Airspeed"
+  },
+  "aliases": [
+    "IAS",
+    "TAS",
+    "指示空速",
+    "真空速"
+  ],
+  "definition": {
+    "zh-TW": "飛機相對於周圍空氣的速度。指示空速（IAS）是儀表顯示的數值；真空速（TAS）是相對於空氣的實際速度，兩者在高空差異較大。",
+    "en": "The speed of the aircraft relative to the surrounding air. Indicated airspeed (IAS) is what the instrument shows; true airspeed (TAS) is the actual speed through the air, and the two differ more at altitude."
+  },
+  "relatedEntries": [],
+  "relatedTerms": [],
+  "references": [
+    {
+      "id": "faa-phak-8083-25c",
+      "author": "Federal Aviation Administration",
+      "title": "Pilot's Handbook of Aeronautical Knowledge (FAA-H-8083-25C)",
+      "year": 2023,
+      "publication": "U.S. Department of Transportation, Federal Aviation Administration",
+      "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak",
+      "claim": "指示空速與真空速 / Indicated and true airspeed"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。"
+}

@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "id": "loop",
+  "slug": "loop",
+  "name": {
+    "zh-TW": "筋斗",
+    "en": "Loop"
+  },
+  "aliases": [
+    "翻筋斗",
+    "內筋斗",
+    "inside loop",
+    "loop-the-loop"
+  ],
+  "eras": [
+    "pre-ww2",
+    "modern"
+  ],
+  "categories": [
+    "aerobatics"
+  ],
+  "tags": [
+    "垂直機動",
+    "vertical"
+  ],
+  "description": {
+    "zh-TW": "筋斗是在垂直面上完成一整圈的機動：飛機持續拉起機頭，經過垂直爬升、倒飛通過頂點，再俯衝回到原本的方向與高度附近。它是最基本的特技飛行動作之一。",
+    "en": "A loop is a full circle flown in the vertical plane: the aircraft keeps pitching up, climbs through the vertical, passes the top inverted and dives back to roughly its original heading and height. It is one of the most basic aerobatic figures."
+  },
+  "history": {
+    "zh-TW": "一般認為第一個筋斗由俄羅斯飛行員彼得·聶斯捷羅夫（Pyotr Nesterov）於 1913 年完成，法國飛行員阿道夫·佩古（Adolphe Pégoud）隨後不久也公開表演。確切日期與先後順序需以可靠來源核對。",
+    "en": "The first loop is generally credited to the Russian pilot Pyotr Nesterov in 1913, with the French pilot Adolphe Pégoud performing loops publicly shortly afterwards. Exact dates and precedence need to be checked against reliable sources."
+  },
+  "principles": {
+    "zh-TW": "飛機沿弧線飛行需要指向圓心的力，主要由機翼升力提供。在頂點，重力與升力方向相同，所需升力較小；在底部則需要較大升力，飛行員感受到較高的負載因數（G 值）。\n\n示意動畫以等速圓形呈現；實際筋斗因速度變化，通常不是正圓。",
+    "en": "Flying a curved path needs a force towards the centre of the curve, provided mainly by the wing's lift. At the top, gravity acts in the same direction as lift, so less lift is needed; at the bottom more lift is required and the pilot feels a higher load factor (g).\n\nThe animation shows a constant-speed circle; real loops are usually not perfect circles because speed changes."
+  },
+  "thumbnail": {
+    "src": "thumbnails/loop.webp",
+    "alt": {
+      "zh-TW": "筋斗的 3D 示意圖：飛機沿垂直的圓形路徑飛行一圈。",
+      "en": "3D illustration of a loop: the aircraft flies a full circle in the vertical plane."
+    }
+  },
+  "animation": {
+    "id": "loop",
+    "thumbnailTime": 5.0
+  },
+  "aircraft": [
+    "generic-prop",
+    "generic-jet",
+    "generic-trainer"
+  ],
+  "annotations": [
+    {
+      "id": "pull-up",
+      "start": 2.0,
+      "end": 3.6,
+      "text": {
+        "zh-TW": "拉起機頭，進入筋斗",
+        "en": "Pull up into the loop"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "top",
+      "start": 4.8,
+      "end": 6.3,
+      "text": {
+        "zh-TW": "頂點：倒飛通過",
+        "en": "Top: passing inverted"
+      },
+      "anchor": {
+        "type": "path",
+        "track": "aircraft",
+        "time": 5.5
+      }
+    },
+    {
+      "id": "recover",
+      "start": 8.6,
+      "end": 10.2,
+      "text": {
+        "zh-TW": "改出並恢復平飛",
+        "en": "Recover to level flight"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    }
+  ],
+  "related": [
+    "immelmann-turn",
+    "split-s",
+    "cuban-eight"
+  ],
+  "glossaryTerms": [
+    "load-factor",
+    "pitch",
+    "lift"
+  ],
+  "references": [
+    {
+      "id": "faa-phak-8083-25c",
+      "author": "Federal Aviation Administration",
+      "title": "Pilot's Handbook of Aeronautical Knowledge (FAA-H-8083-25C)",
+      "year": 2023,
+      "publication": "U.S. Department of Transportation, Federal Aviation Administration",
+      "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak",
+      "claim": "曲線飛行中的升力與負載因數原理（原理段落） / Lift and load factor in curved flight (principles section)"
+    }
+  ],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "animation",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "scripts/animation-recipes/loop.json"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Rendered by scripts/generate-thumbnails.ts"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 歷史段落需補充聶斯捷羅夫與佩古的可靠來源；年代分類（二戰以前＋現代）待內容審核者確認。"
+}

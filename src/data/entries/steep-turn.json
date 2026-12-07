@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "steep-turn",
+  "slug": "steep-turn",
+  "name": {
+    "zh-TW": "大坡度轉彎",
+    "en": "Steep turn"
+  },
+  "aliases": [
+    "大坡度盤旋",
+    "steep turns"
+  ],
+  "eras": [
+    "modern"
+  ],
+  "categories": [
+    "basic-flight"
+  ],
+  "tags": [
+    "轉彎",
+    "turn",
+    "訓練"
+  ],
+  "description": {
+    "zh-TW": "大坡度轉彎是以較大的坡度（訓練中常見約 45°）維持高度、完成 360° 的協調轉彎，是飛行訓練中用來練習操縱協調與注意力分配的基本動作。",
+    "en": "A steep turn is a coordinated 360° turn at a large bank angle (around 45° is common in training) while holding altitude. It is a basic training maneuver for practising coordination and the division of attention."
+  },
+  "history": {
+    "zh-TW": "",
+    "en": ""
+  },
+  "principles": {
+    "zh-TW": "坡度越大，升力中用來支撐重量的垂直分量越小，因此必須增加總升力（通常是增加攻角）才能維持高度，負載因數也隨之上升；在 45° 坡度的水平轉彎中約為 1.4 G。坡度大也會提高失速速度。",
+    "en": "The steeper the bank, the smaller the vertical component of lift that supports the aircraft's weight, so total lift must increase (usually by increasing the angle of attack) to hold altitude, and the load factor rises — about 1.4 g in a level 45° bank turn. A steeper bank also raises the stall speed."
+  },
+  "thumbnail": {
+    "src": "thumbnails/steep-turn.webp",
+    "alt": {
+      "zh-TW": "大坡度轉彎的 3D 示意圖：飛機以約 45° 坡度水平轉彎一圈。",
+      "en": "3D illustration of a steep turn: the aircraft flies a level 360° turn at about 45° of bank."
+    }
+  },
+  "animation": {
+    "id": "steep-turn",
+    "thumbnailTime": 7.0
+  },
+  "aircraft": [
+    "generic-trainer",
+    "generic-prop",
+    "generic-jet"
+  ],
+  "annotations": [
+    {
+      "id": "roll-in",
+      "start": 2.0,
+      "end": 3.5,
+      "text": {
+        "zh-TW": "壓坡度至約 45°",
+        "en": "Roll to about 45° of bank"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "hold",
+      "start": 4.0,
+      "end": 14.5,
+      "text": {
+        "zh-TW": "維持坡度與高度轉彎 360°",
+        "en": "Hold bank and altitude through 360°"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "roll-out",
+      "start": 15.5,
+      "end": 17.0,
+      "text": {
+        "zh-TW": "改平坡度",
+        "en": "Roll out"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    }
+  ],
+  "related": [
+    "chandelle"
+  ],
+  "glossaryTerms": [
+    "bank-angle",
+    "load-factor",
+    "coordinated-flight",
+    "stall",
+    "turn-rate-and-radius"
+  ],
+  "references": [
+    {
+      "id": "faa-afh-8083-3c",
+      "author": "Federal Aviation Administration",
+      "title": "Airplane Flying Handbook (FAA-H-8083-3C)",
+      "year": 2021,
+      "publication": "U.S. Department of Transportation, Federal Aviation Administration",
+      "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/airplane_handbook",
+      "claim": "大坡度轉彎作為飛行訓練機動的定義與目的 / Steep turns as a flight-training maneuver"
+    },
+    {
+      "id": "faa-phak-8083-25c",
+      "author": "Federal Aviation Administration",
+      "title": "Pilot's Handbook of Aeronautical Knowledge (FAA-H-8083-25C)",
+      "year": 2023,
+      "publication": "U.S. Department of Transportation, Federal Aviation Administration",
+      "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak",
+      "claim": "水平轉彎中負載因數隨坡度增加，以及失速速度提高 / Load factor increasing with bank in level turns, and the higher stall speed"
+    }
+  ],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "animation",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "scripts/animation-recipes/steep-turn.json"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Rendered by scripts/generate-thumbnails.ts"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 基礎飛行條目的年代分類方式（是否標示所有年代）待治理討論。"
+}

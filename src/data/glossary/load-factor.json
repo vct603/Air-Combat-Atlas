@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "load-factor",
+  "term": {
+    "zh-TW": "負載因數",
+    "en": "Load factor"
+  },
+  "aliases": [
+    "負荷因數",
+    "G 值",
+    "g-load",
+    "G"
+  ],
+  "definition": {
+    "zh-TW": "機翼所承受的負載（升力）與飛機重量的比值，常以 G 表示。等速水平直線飛行時約為 1；在水平轉彎中，負載因數等於坡度角餘弦值的倒數。",
+    "en": "The ratio of the load carried by the wings (lift) to the aircraft's weight, often expressed in g. It is about 1 in steady level flight; in a level turn it equals one divided by the cosine of the bank angle."
+  },
+  "relatedEntries": [
+    "loop",
+    "steep-turn"
+  ],
+  "relatedTerms": [
+    "bank-angle",
+    "lift"
+  ],
+  "references": [
+    {
+      "id": "faa-phak-8083-25c",
+      "author": "Federal Aviation Administration",
+      "title": "Pilot's Handbook of Aeronautical Knowledge (FAA-H-8083-25C)",
+      "year": 2023,
+      "publication": "U.S. Department of Transportation, Federal Aviation Administration",
+      "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak",
+      "claim": "負載因數定義及與坡度的關係 / Load factor and its relation to bank angle"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。"
+}

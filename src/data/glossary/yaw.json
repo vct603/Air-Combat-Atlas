@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "yaw",
+  "term": {
+    "zh-TW": "偏航",
+    "en": "Yaw"
+  },
+  "aliases": [
+    "偏航角"
+  ],
+  "definition": {
+    "zh-TW": "飛機繞垂直軸的轉動，使機頭左右擺動，通常由方向舵控制。",
+    "en": "Rotation of the aircraft about its vertical axis, swinging the nose left or right; usually controlled with the rudder."
+  },
+  "relatedEntries": [
+    "hammerhead"
+  ],
+  "relatedTerms": [
+    "pitch",
+    "roll"
+  ],
+  "references": [
+    {
+      "id": "faa-phak-8083-25c",
+      "author": "Federal Aviation Administration",
+      "title": "Pilot's Handbook of Aeronautical Knowledge (FAA-H-8083-25C)",
+      "year": 2023,
+      "publication": "U.S. Department of Transportation, Federal Aviation Administration",
+      "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak",
+      "claim": "飛機三軸與操縱面 / Aircraft axes and flight controls"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。"
+}

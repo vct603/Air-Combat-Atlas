@@ -1,0 +1,76 @@
+# Deploys the published site to GitHub Pages after every merge to main (spec §2, §12).
+#
+# Rollback: run this workflow manually ("Run workflow") with `ref` set to an earlier commit
+# SHA or release tag; it rebuilds and redeploys that version. Every run also keeps the built
+# site as a downloadable artifact for 90 days. See docs/HANDOVER.md.
+name: Deploy
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: Commit SHA, tag or branch to deploy (leave empty for main)
+        required: false
+        default: ''
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    outputs:
+      sha: ${{ steps.rev.outputs.sha }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ inputs.ref || github.sha }}
+          persist-credentials: false
+      - id: rev
+        run: echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-node@v5
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - id: pages
+        uses: actions/configure-pages@v5
+      - name: Build (published content only)
+        run: npm run build
+        env:
+          ACA_CONTENT_MODE: published
+          ACA_BASE_PATH: ${{ steps.pages.outputs.base_path }}/
+          ACA_SITE_URL: ${{ steps.pages.outputs.base_url }}
+          ACA_REPOSITORY: ${{ github.repository }}
+          ACA_COMMIT: ${{ steps.rev.outputs.sha }}
+          # Repository variable; set ACA_STUDIO_ENABLED=false to close submissions (docs/HANDOVER.md §9).
+          VITE_ACA_STUDIO_ENABLED: ${{ vars.ACA_STUDIO_ENABLED || 'true' }}
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: dist
+      - name: Keep a downloadable copy for rollback
+        uses: actions/upload-artifact@v5
+        with:
+          name: site-${{ steps.rev.outputs.sha }}
+          path: dist
+          retention-days: 90
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

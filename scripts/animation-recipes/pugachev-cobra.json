@@ -1,0 +1,15 @@
+{
+  "id": "pugachev-cobra",
+  "groundClearance": 25,
+  "tracks": [
+    {
+      "id": "aircraft",
+      "segments": [
+        { "duration": 2.5, "speed": 30 },
+        { "duration": 1.2, "pitch": 105, "ease": "smooth", "velocity": "hold", "speedTo": 16 },
+        { "duration": 1.4, "pitch": -105, "ease": "smooth", "velocity": "hold", "speedTo": 12 },
+        { "duration": 2.5, "speedTo": 22 }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480" role="img" aria-labelledby="title">
+  <title id="title">Finger-four formation — static illustration (top view)</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e6edf3"/>
+      <stop offset="1" stop-color="#d4dee8"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#c3cfdb" stroke-width="1"/>
+    </pattern>
+    <path id="aircraft" d="M0,-30 L4,-22 L4,-6 L30,4 L30,9 L4,6 L3,20 L12,26 L12,30 L0,28 L-12,30 L-12,26 L-3,20 L-4,6 L-30,9 L-30,4 L-4,-6 L-4,-22 Z"/>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg)"/>
+  <rect width="640" height="480" fill="url(#grid)" opacity="0.6"/>
+  <g stroke="#0b6bcb" stroke-width="2" stroke-dasharray="6 6" opacity="0.55" fill="none">
+    <path d="M300 170 L200 236"/>
+    <path d="M400 236 L500 302"/>
+  </g>
+  <g fill="#f7f9fb" stroke="#0b6bcb" stroke-width="2" stroke-linejoin="round">
+    <use href="#aircraft" transform="translate(300 170) scale(1.35)"/>
+    <use href="#aircraft" transform="translate(200 236) scale(1.35)"/>
+    <use href="#aircraft" transform="translate(400 236) scale(1.35)"/>
+    <use href="#aircraft" transform="translate(500 302) scale(1.35)"/>
+  </g>
+  <g fill="#d55e00">
+    <circle cx="259.5" cy="176" r="3.5"/>
+    <circle cx="159.5" cy="242" r="3.5"/>
+    <circle cx="359.5" cy="242" r="3.5"/>
+    <circle cx="459.5" cy="308" r="3.5"/>
+  </g>
+  <g fill="#009e73">
+    <circle cx="340.5" cy="176" r="3.5"/>
+    <circle cx="240.5" cy="242" r="3.5"/>
+    <circle cx="440.5" cy="242" r="3.5"/>
+    <circle cx="540.5" cy="308" r="3.5"/>
+  </g>
+  <g stroke="#5b6776" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M80 380 V300"/>
+    <path d="M68 314 L80 298 L92 314"/>
+  </g>
+</svg>

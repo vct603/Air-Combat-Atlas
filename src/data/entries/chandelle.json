@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "id": "chandelle",
+  "slug": "chandelle",
+  "name": {
+    "zh-TW": "急上升轉彎",
+    "en": "Chandelle"
+  },
+  "aliases": [
+    "吊燈式轉彎",
+    "chandelle"
+  ],
+  "eras": [
+    "modern"
+  ],
+  "categories": [
+    "basic-flight"
+  ],
+  "tags": [
+    "轉彎",
+    "turn",
+    "爬升",
+    "訓練"
+  ],
+  "description": {
+    "zh-TW": "急上升轉彎（Chandelle）是結合爬升與 180° 轉向的訓練機動：前半段維持固定坡度並逐漸增加俯仰角，後半段維持俯仰角並逐步改平坡度，在轉完 180° 時機翼改平，速度接近失速前的低速。",
+    "en": "A chandelle is a training maneuver that combines a climb with a 180° change of direction: in the first half the bank is held constant while pitch increases, and in the second half pitch is held while the bank is gradually rolled out, finishing wings-level after 180° at a low airspeed just above the stall."
+  },
+  "history": {
+    "zh-TW": "名稱源自法文 chandelle（蠟燭）。",
+    "en": "The name comes from the French word chandelle (candle)."
+  },
+  "principles": {
+    "zh-TW": "此機動的目的是在轉向的同時把速度換成高度，練習在逐漸降低的速度下精確操縱。示意動畫中的坡度、俯仰與速度僅為示意。",
+    "en": "The aim is to trade airspeed for height while changing direction, practising precise control as airspeed decreases. Bank, pitch and speed in the animation are illustrative only."
+  },
+  "thumbnail": {
+    "src": "thumbnails/chandelle.webp",
+    "alt": {
+      "zh-TW": "急上升轉彎的 3D 示意圖：飛機一邊爬升一邊轉向 180°。",
+      "en": "3D illustration of a chandelle: the aircraft climbs while turning through 180°."
+    }
+  },
+  "animation": {
+    "id": "chandelle",
+    "thumbnailTime": 8.0
+  },
+  "aircraft": [
+    "generic-trainer",
+    "generic-prop"
+  ],
+  "annotations": [
+    {
+      "id": "first-half",
+      "start": 3.2,
+      "end": 7.2,
+      "text": {
+        "zh-TW": "前 90°：固定坡度、增加俯仰",
+        "en": "First 90°: constant bank, increasing pitch"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "second-half",
+      "start": 7.2,
+      "end": 11.2,
+      "text": {
+        "zh-TW": "後 90°：固定俯仰、逐漸改平",
+        "en": "Second 90°: constant pitch, rolling out"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    }
+  ],
+  "related": [
+    "steep-turn"
+  ],
+  "glossaryTerms": [
+    "bank-angle",
+    "pitch",
+    "stall"
+  ],
+  "references": [
+    {
+      "id": "faa-afh-8083-3c",
+      "author": "Federal Aviation Administration",
+      "title": "Airplane Flying Handbook (FAA-H-8083-3C)",
+      "year": 2021,
+      "publication": "U.S. Department of Transportation, Federal Aviation Administration",
+      "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/airplane_handbook",
+      "claim": "急上升轉彎的訓練程序：前 90° 固定坡度並增加俯仰，後 90° 固定俯仰並改平 / Training procedure: constant bank with increasing pitch for the first 90°, constant pitch while rolling out over the second 90°"
+    }
+  ],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "animation",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "scripts/animation-recipes/chandelle.json"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Rendered by scripts/generate-thumbnails.ts"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 名稱由來需補充來源；中文譯名需確認。"
+}

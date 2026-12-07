@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "inverted-flight",
+  "term": {
+    "zh-TW": "倒飛",
+    "en": "Inverted flight"
+  },
+  "aliases": [],
+  "definition": {
+    "zh-TW": "飛機以機腹朝上的姿態飛行。要維持倒飛，機翼必須在倒置狀態下產生向上的升力，飛機的燃油與滑油系統也必須能在負 G 下運作。",
+    "en": "Flight with the aircraft upside down. To sustain it, the wing must produce upward lift while inverted, and the fuel and oil systems must be able to operate under negative g."
+  },
+  "relatedEntries": [
+    "aileron-roll",
+    "cuban-eight"
+  ],
+  "relatedTerms": [
+    "load-factor"
+  ],
+  "references": [],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。"
+}

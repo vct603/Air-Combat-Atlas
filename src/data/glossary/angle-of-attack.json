@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "angle-of-attack",
+  "term": {
+    "zh-TW": "攻角",
+    "en": "Angle of attack"
+  },
+  "aliases": [
+    "迎角",
+    "AoA",
+    "AOA",
+    "α"
+  ],
+  "definition": {
+    "zh-TW": "機翼弦線與相對氣流之間的夾角。在一定範圍內，攻角增加會使升力增加；超過臨界攻角後，氣流分離，機翼進入失速。",
+    "en": "The angle between the wing's chord line and the relative airflow. Within a certain range, increasing the angle of attack increases lift; beyond the critical angle of attack the airflow separates and the wing stalls."
+  },
+  "relatedEntries": [
+    "pugachev-cobra"
+  ],
+  "relatedTerms": [
+    "stall",
+    "lift"
+  ],
+  "references": [
+    {
+      "id": "faa-phak-8083-25c",
+      "author": "Federal Aviation Administration",
+      "title": "Pilot's Handbook of Aeronautical Knowledge (FAA-H-8083-25C)",
+      "year": 2023,
+      "publication": "U.S. Department of Transportation, Federal Aviation Administration",
+      "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak",
+      "claim": "攻角定義與臨界攻角 / Definition of angle of attack and the critical angle"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。"
+}

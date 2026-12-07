@@ -1,0 +1,15 @@
+{
+  "id": "split-s",
+  "groundClearance": 12,
+  "tracks": [
+    {
+      "id": "aircraft",
+      "segments": [
+        { "duration": 2, "speed": 32 },
+        { "duration": 1.8, "roll": 180, "ease": "smooth" },
+        { "duration": 4.5, "pitch": 180 },
+        { "duration": 2 }
+      ]
+    }
+  ]
+}

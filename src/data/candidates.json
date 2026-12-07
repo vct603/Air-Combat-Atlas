@@ -1,0 +1,1558 @@
+{
+  "schemaVersion": 1,
+  "candidates": [
+    {
+      "id": "loop",
+      "name": {
+        "zh-TW": "筋斗",
+        "en": "Loop"
+      },
+      "aliases": [],
+      "eras": [
+        "pre-ww2",
+        "modern"
+      ],
+      "categories": [
+        "aerobatics"
+      ],
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "loop"
+    },
+    {
+      "id": "aileron-roll",
+      "name": {
+        "zh-TW": "副翼滾轉",
+        "en": "Aileron roll"
+      },
+      "aliases": [],
+      "eras": [
+        "pre-ww2",
+        "modern"
+      ],
+      "categories": [
+        "aerobatics"
+      ],
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "aileron-roll"
+    },
+    {
+      "id": "barrel-roll",
+      "name": {
+        "zh-TW": "桶滾",
+        "en": "Barrel roll"
+      },
+      "aliases": [],
+      "eras": [
+        "pre-ww2",
+        "modern"
+      ],
+      "categories": [
+        "aerobatics"
+      ],
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "barrel-roll"
+    },
+    {
+      "id": "immelmann-turn",
+      "name": {
+        "zh-TW": "殷麥曼迴旋",
+        "en": "Immelmann turn"
+      },
+      "aliases": [],
+      "eras": [
+        "pre-ww2",
+        "modern"
+      ],
+      "categories": [
+        "aerobatics"
+      ],
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "immelmann-turn"
+    },
+    {
+      "id": "split-s",
+      "name": {
+        "zh-TW": "半滾倒轉",
+        "en": "Split-S"
+      },
+      "aliases": [],
+      "eras": [
+        "ww2",
+        "modern"
+      ],
+      "categories": [
+        "aerobatics"
+      ],
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "split-s"
+    },
+    {
+      "id": "hammerhead",
+      "name": {
+        "zh-TW": "失速迴轉",
+        "en": "Hammerhead"
+      },
+      "aliases": [],
+      "eras": [
+        "pre-ww2",
+        "modern"
+      ],
+      "categories": [
+        "aerobatics"
+      ],
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "hammerhead"
+    },
+    {
+      "id": "cuban-eight",
+      "name": {
+        "zh-TW": "古巴八字",
+        "en": "Cuban eight"
+      },
+      "aliases": [],
+      "eras": [
+        "pre-ww2",
+        "modern"
+      ],
+      "categories": [
+        "aerobatics"
+      ],
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "cuban-eight"
+    },
+    {
+      "id": "steep-turn",
+      "name": {
+        "zh-TW": "大坡度轉彎",
+        "en": "Steep turn"
+      },
+      "aliases": [],
+      "eras": [
+        "modern"
+      ],
+      "categories": [
+        "basic-flight"
+      ],
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "steep-turn"
+    },
+    {
+      "id": "chandelle",
+      "name": {
+        "zh-TW": "急上升轉彎",
+        "en": "Chandelle"
+      },
+      "aliases": [],
+      "eras": [
+        "modern"
+      ],
+      "categories": [
+        "basic-flight"
+      ],
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "chandelle"
+    },
+    {
+      "id": "pugachev-cobra",
+      "name": {
+        "zh-TW": "普加喬夫眼鏡蛇",
+        "en": "Pugachev's Cobra"
+      },
+      "aliases": [],
+      "eras": [
+        "cold-war",
+        "modern"
+      ],
+      "categories": [
+        "aerobatics",
+        "modern-concepts"
+      ],
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "pugachev-cobra"
+    },
+    {
+      "id": "missing-man-formation",
+      "name": {
+        "zh-TW": "缺席者編隊",
+        "en": "Missing man formation"
+      },
+      "aliases": [],
+      "eras": [
+        "cold-war",
+        "modern"
+      ],
+      "categories": [
+        "formation"
+      ],
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "missing-man-formation"
+    },
+    {
+      "id": "finger-four",
+      "name": {
+        "zh-TW": "四指隊形",
+        "en": "Finger-four formation"
+      },
+      "aliases": [],
+      "eras": [
+        "pre-ww2",
+        "ww2"
+      ],
+      "categories": [
+        "formation",
+        "ww2-history"
+      ],
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "finger-four"
+    },
+    {
+      "id": "nesterov-loop",
+      "name": {
+        "zh-TW": "聶斯捷羅夫筋斗",
+        "en": "Nesterov loop"
+      },
+      "aliases": [],
+      "eras": [
+        "pre-ww2"
+      ],
+      "categories": [
+        "aerobatics"
+      ],
+      "status": "merged",
+      "sensitivity": "normal",
+      "target": "loop",
+      "notes": "Historical name for the first loop; covered in the loop entry history."
+    },
+    {
+      "id": "stall-turn",
+      "name": {
+        "zh-TW": "失速轉彎",
+        "en": "Stall turn"
+      },
+      "aliases": [],
+      "eras": [],
+      "categories": [
+        "aerobatics"
+      ],
+      "status": "merged",
+      "sensitivity": "normal",
+      "target": "hammerhead",
+      "notes": "Alias of hammerhead."
+    },
+    {
+      "id": "slow-roll",
+      "name": {
+        "zh-TW": "慢滾",
+        "en": "Slow roll"
+      },
+      "aliases": [],
+      "eras": [],
+      "categories": [
+        "aerobatics"
+      ],
+      "status": "candidate",
+      "sensitivity": "normal"
+    },
+    {
+      "id": "snap-roll",
+      "name": {
+        "zh-TW": "急滾",
+        "en": "Snap roll"
+      },
+      "aliases": [
+        "快滾",
+        "flick roll"
+      ],
+      "eras": [],
+      "categories": [
+        "aerobatics"
+      ],
+      "status": "candidate",
+      "sensitivity": "normal"
+    },
+    {
+      "id": "point-roll",
+      "name": {
+        "zh-TW": "分段滾轉",
+        "en": "Point roll"
+      },
+      "aliases": [
+        "hesitation roll",
+        "定點滾轉"
+      ],
+      "eras": [],
+      "categories": [
+        "aerobatics"
+      ],
+      "status": "candidate",
+      "sensitivity": "normal"
+    },
+    {
+      "id": "reverse-cuban-eight",
+      "name": {
+        "zh-TW": "反古巴八字",
+        "en": "Reverse Cuban eight"
+      },
+      "aliases": [],
+      "eras": [],
+      "categories": [
+        "aerobatics"
+      ],
+      "status": "candidate",
+      "sensitivity": "normal"
+    },
+    {
+      "id": "half-cuban-eight",
+      "name": {
+        "zh-TW": "半古巴八字",
+        "en": "Half Cuban eight"
+      },
+      "aliases": [],
+      "eras": [],
+      "categories": [
+        "aerobatics"
+      ],
+      "status": "candidate",
+      "sensitivity": "normal"
+    },
+    {
+      "id": "tailslide",
+      "name": {
+        "zh-TW": "尾滑",
+        "en": "Tailslide"
+      },
+      "aliases": [],
+      "eras": [],
+      "categories": [
+        "aerobatics"
+      ],
+      "status": "candidate",
+      "sensitivity": "normal"
+    },
+    {
+      "id": "lomcovak",
+      "name": {
+        "zh-TW": "洛姆切瓦克",
+        "en": "Lomcovák"
+      },
+      "aliases": [
+        "Lomcevak"
+      ],
+      "eras": [],
+      "categories": [
+        "aerobatics"
+      ],
+      "status": "candidate",
+      "sensitivity": "normal"
+    },
+    {
+      "id": "knife-edge-flight",
+      "name": {
+        "zh-TW": "刀鋒飛行",
+        "en": "Knife-edge flight"
+      },
+      "aliases": [],
+      "eras": [],
+      "categories": [
+        "aerobatics"
+      ],
+      "status": "candidate",
+      "sensitivity": "normal"
+    },
+    {
+      "id": "spin",
+      "name": {
+        "zh-TW": "尾旋",
+        "en": "Spin"
+      },
+      "aliases": [
+        "螺旋"
+      ],
+      "eras": [],
+      "categories": [
+        "basic-flight",
+        "aerobatics"
+      ],
+      "status": "candidate",
+      "sensitivity": "normal"
+    },
+    {
+      "id": "flat-spin",
+      "name": {
+        "zh-TW": "水平尾旋",
+        "en": "Flat spin"
+      },
+      "aliases": [],
+      "eras": [],
+      "categories": [
+        "aerobatics"
+      ],
+      "status": "candidate",
+      "sensitivity": "normal"
+    },
+    {
+      "id": "inverted-spin",
+      "name": {
+        "zh-TW": "倒飛尾旋",
+        "en": "Inverted spin"
+      },
+      "aliases": [],
+      "eras": [],
+      "categories": [
+        "aerobatics"
+      ],
+      "status": "candidate",
+      "sensitivity": "normal"
+    },
+    {
+      "id": "humpty-bump",
+      "name": {
+        "zh-TW": "駝峰",
+        "en": "Humpty bump"
+      },
+      "aliases": [],
+      "eras": [],
+      "categories": [
+        "aerobatics"
+      ],
+      "status": "candidate",
+      "sensitivity": "normal"
+    },
+    {
+      "id": "rolling-circle",
+      "name": {
+        "zh-TW": "滾轉圓周",
+        "en": "Rolling circle"
+      },
+      "aliases": [],
+      "eras": [],
+      "categories": [
+        "aerobatics"
+      ],
+      "status": "candidate",
+      "sensitivity": "normal"
+    },
+    {
+      "id": "avalanche",
+      "name": {
+        "zh-TW": "雪崩",
+        "en": "Avalanche"
+      },
+      "aliases": [],
+      "eras": [],
+      "categories": [
+        "aerobatics"
+      ],
+      "status": "candidate",
+      "sensitivity": "normal"
+    },
+    {
+      "id": "wingover",
+      "name": {
+        "zh-TW": "翼轉",
+        "en": "Wingover"
+      },
+      "aliases": [],
+      "eras": [],
+      "categories": [
+        "aerobatics"
+      ],
+      "status": "candidate",
+      "sensitivity": "normal"
+    },
+    {
+      "id": "vertical-roll",
+      "name": {
+        "zh-TW": "垂直滾轉",
+        "en": "Vertical roll"
+      },
+      "aliases": [],
+      "eras": [],
+      "categories": [
+        "aerobatics"
+      ],
+      "status": "candidate",
+      "sensitivity": "normal"
+    },
+    {
+      "id": "outside-loop",
+      "name": {
+        "zh-TW": "外筋斗",
+        "en": "Outside loop"
+      },
+      "aliases": [
+        "inverted loop",
+        "負筋斗"
+      ],
+      "eras": [],
+      "categories": [
+        "aerobatics"
+      ],
+      "status": "candidate",
+      "sensitivity": "normal"
+    },
+    {
+      "id": "square-loop",
+      "name": {
+        "zh-TW": "方形筋斗",
+        "en": "Square loop"
+      },
+      "aliases": [],
+      "eras": [],
+      "categories": [
+        "aerobatics"
+      ],
+      "status": "candidate",
+      "sensitivity": "normal"
+    },
+    {
+      "id": "cloverleaf",
+      "name": {
+        "zh-TW": "苜蓿葉",
+        "en": "Cloverleaf"
+      },
+      "aliases": [],
+      "eras": [],
+      "categories": [
+        "aerobatics"
+      ],
+      "status": "candidate",
+      "sensitivity": "normal"
+    },
+    {
+      "id": "torque-roll",
+      "name": {
+        "zh-TW": "扭力滾轉",
+        "en": "Torque roll"
+      },
+      "aliases": [],
+      "eras": [],
+      "categories": [
+        "aerobatics"
+      ],
+      "status": "candidate",
+      "sensitivity": "normal"
+    },
+    {
+      "id": "aresti-notation",
+      "name": {
+        "zh-TW": "阿雷斯蒂符號",
+        "en": "Aresti notation"
+      },
+      "aliases": [],
+      "eras": [
+        "cold-war",
+        "modern"
+      ],
+      "categories": [
+        "aerobatics"
+      ],
+      "status": "candidate",
+      "sensitivity": "normal"
+    },
+    {
+      "id": "aerobatic-display-teams",
+      "name": {
+        "zh-TW": "飛行表演隊",
+        "en": "Aerobatic display teams"
+      },
+      "aliases": [],
+      "eras": [],
+      "categories": [
+        "aerobatics",
+        "formation"
+      ],
+      "status": "candidate",
+      "sensitivity": "normal"
+    },
+    {
+      "id": "kulbit",
+      "name": {
+        "zh-TW": "庫爾比特",
+        "en": "Kulbit"
+      },
+      "aliases": [],
+      "eras": [],
+      "categories": [
+        "aerobatics",
+        "modern-concepts"
+      ],
+      "status": "candidate",
+      "sensitivity": "normal"
+    },
+    {
+      "id": "herbst-maneuver",
+      "name": {
+        "zh-TW": "赫伯斯特機動",
+        "en": "Herbst maneuver"
+      },
+      "aliases": [
+        "J-turn"
+      ],
+      "eras": [],
+      "categories": [
+        "modern-concepts"
+      ],
+      "status": "candidate",
+      "sensitivity": "normal"
+    },
+    {
+      "id": "bell-maneuver",
+      "name": {
+        "zh-TW": "鐘形機動",
+        "en": "Bell maneuver"
+      },
+      "aliases": [],
+      "eras": [],
+      "categories": [
+        "aerobatics",
+        "modern-concepts"
+      ],
+      "status": "candidate",
+      "sensitivity": "normal"
+    },
+    {
+      "id": "thrust-vectoring",
+      "name": {
+        "zh-TW": "向量推力",
+        "en": "Thrust vectoring"
+      },
+      "aliases": [],
+      "eras": [],
+      "categories": [
+        "modern-concepts"
+      ],
+      "status": "candidate",
+      "sensitivity": "normal"
+    },
+    {
+      "id": "fly-by-wire",
+      "name": {
+        "zh-TW": "線傳飛控",
+        "en": "Fly-by-wire"
+      },
+      "aliases": [],
+      "eras": [],
+      "categories": [
+        "modern-concepts"
+      ],
+      "status": "candidate",
+      "sensitivity": "normal"
+    },
+    {
+      "id": "relaxed-stability",
+      "name": {
+        "zh-TW": "放寬靜穩定度",
+        "en": "Relaxed static stability"
+      },
+      "aliases": [],
+      "eras": [],
+      "categories": [
+        "modern-concepts"
+      ],
+      "status": "candidate",
+      "sensitivity": "normal"
+    },
+    {
+      "id": "supermaneuverability",
+      "name": {
+        "zh-TW": "超機動性",
+        "en": "Supermaneuverability"
+      },
+      "aliases": [],
+      "eras": [],
+      "categories": [
+        "modern-concepts"
+      ],
+      "status": "candidate",
+      "sensitivity": "normal"
+    },
+    {
+      "id": "low-observability",
+      "name": {
+        "zh-TW": "低可偵測性（匿蹤）",
+        "en": "Low observability (stealth)"
+      },
+      "aliases": [],
+      "eras": [],
+      "categories": [
+        "modern-concepts"
+      ],
+      "status": "candidate",
+      "sensitivity": "normal"
+    },
+    {
+      "id": "maneuvering-speed",
+      "name": {
+        "zh-TW": "設計機動速度",
+        "en": "Design maneuvering speed"
+      },
+      "aliases": [
+        "Va"
+      ],
+      "eras": [],
+      "categories": [
+        "basic-flight"
+      ],
+      "status": "candidate",
+      "sensitivity": "normal"
+    },
+    {
+      "id": "v-n-diagram",
+      "name": {
+        "zh-TW": "V-n 圖",
+        "en": "V-n diagram"
+      },
+      "aliases": [],
+      "eras": [],
+      "categories": [
+        "basic-flight"
+      ],
+      "status": "candidate",
+      "sensitivity": "normal"
+    },
+    {
+      "id": "straight-and-level",
+      "name": {
+        "zh-TW": "平直飛行",
+        "en": "Straight-and-level flight"
+      },
+      "aliases": [],
+      "eras": [],
+      "categories": [
+        "basic-flight"
+      ],
+      "status": "candidate",
+      "sensitivity": "normal"
+    },
+    {
+      "id": "climb",
+      "name": {
+        "zh-TW": "爬升",
+        "en": "Climb"
+      },
+      "aliases": [],
+      "eras": [],
+      "categories": [
+        "basic-flight"
+      ],
+      "status": "candidate",
+      "sensitivity": "normal"
+    },
+    {
+      "id": "descent",
+      "name": {
+        "zh-TW": "下降",
+        "en": "Descent"
+      },
+      "aliases": [],
+      "eras": [],
+      "categories": [
+        "basic-flight"
+      ],
+      "status": "candidate",
+      "sensitivity": "normal"
+    },
+    {
+      "id": "level-turn",
+      "name": {
+        "zh-TW": "水平轉彎",
+        "en": "Level turn"
+      },
+      "aliases": [],
+      "eras": [],
+      "categories": [
+        "basic-flight"
+      ],
+      "status": "candidate",
+      "sensitivity": "normal",
+      "notes": "Check overlap with steep-turn before creating."
+    },
+    {
+      "id": "lazy-eight",
+      "name": {
+        "zh-TW": "懶八字",
+        "en": "Lazy eight"
+      },
+      "aliases": [],
+      "eras": [],
+      "categories": [
+        "basic-flight"
+      ],
+      "status": "candidate",
+      "sensitivity": "normal"
+    },
+    {
+      "id": "power-off-stall",
+      "name": {
+        "zh-TW": "無動力失速",
+        "en": "Power-off stall"
+      },
+      "aliases": [],
+      "eras": [],
+      "categories": [
+        "basic-flight"
+      ],
+      "status": "candidate",
+      "sensitivity": "normal"
+    },
+    {
+      "id": "power-on-stall",
+      "name": {
+        "zh-TW": "有動力失速",
+        "en": "Power-on stall"
+      },
+      "aliases": [],
+      "eras": [],
+      "categories": [
+        "basic-flight"
+      ],
+      "status": "candidate",
+      "sensitivity": "normal"
+    },
+    {
+      "id": "slow-flight",
+      "name": {
+        "zh-TW": "慢速飛行",
+        "en": "Slow flight"
+      },
+      "aliases": [],
+      "eras": [],
+      "categories": [
+        "basic-flight"
+      ],
+      "status": "candidate",
+      "sensitivity": "normal"
+    },
+    {
+      "id": "forward-slip",
+      "name": {
+        "zh-TW": "前滑",
+        "en": "Forward slip"
+      },
+      "aliases": [],
+      "eras": [],
+      "categories": [
+        "basic-flight"
+      ],
+      "status": "candidate",
+      "sensitivity": "normal"
+    },
+    {
+      "id": "sideslip",
+      "name": {
+        "zh-TW": "側滑",
+        "en": "Sideslip"
+      },
+      "aliases": [],
+      "eras": [],
+      "categories": [
+        "basic-flight"
+      ],
+      "status": "candidate",
+      "sensitivity": "normal"
+    },
+    {
+      "id": "crosswind-landing",
+      "name": {
+        "zh-TW": "側風落地",
+        "en": "Crosswind landing"
+      },
+      "aliases": [],
+      "eras": [],
+      "categories": [
+        "basic-flight"
+      ],
+      "status": "candidate",
+      "sensitivity": "normal"
+    },
+    {
+      "id": "go-around",
+      "name": {
+        "zh-TW": "重飛",
+        "en": "Go-around"
+      },
+      "aliases": [],
+      "eras": [],
+      "categories": [
+        "basic-flight"
+      ],
+      "status": "candidate",
+      "sensitivity": "normal"
+    },
+    {
+      "id": "traffic-pattern",
+      "name": {
+        "zh-TW": "起落航線",
+        "en": "Traffic pattern"
+      },
+      "aliases": [],
+      "eras": [],
+      "categories": [
+        "basic-flight"
+      ],
+      "status": "candidate",
+      "sensitivity": "normal"
+    },
+    {
+      "id": "turns-around-a-point",
+      "name": {
+        "zh-TW": "繞點轉彎",
+        "en": "Turns around a point"
+      },
+      "aliases": [],
+      "eras": [],
+      "categories": [
+        "basic-flight"
+      ],
+      "status": "candidate",
+      "sensitivity": "normal"
+    },
+    {
+      "id": "s-turns",
+      "name": {
+        "zh-TW": "S 形轉彎",
+        "en": "S-turns"
+      },
+      "aliases": [],
+      "eras": [],
+      "categories": [
+        "basic-flight"
+      ],
+      "status": "candidate",
+      "sensitivity": "normal"
+    },
+    {
+      "id": "rectangular-course",
+      "name": {
+        "zh-TW": "矩形航線",
+        "en": "Rectangular course"
+      },
+      "aliases": [],
+      "eras": [],
+      "categories": [
+        "basic-flight"
+      ],
+      "status": "candidate",
+      "sensitivity": "normal"
+    },
+    {
+      "id": "eights-on-pylons",
+      "name": {
+        "zh-TW": "繞標八字",
+        "en": "Eights on pylons"
+      },
+      "aliases": [],
+      "eras": [],
+      "categories": [
+        "basic-flight"
+      ],
+      "status": "candidate",
+      "sensitivity": "normal"
+    },
+    {
+      "id": "short-field-takeoff",
+      "name": {
+        "zh-TW": "短場起飛",
+        "en": "Short-field takeoff"
+      },
+      "aliases": [],
+      "eras": [],
+      "categories": [
+        "basic-flight"
+      ],
+      "status": "candidate",
+      "sensitivity": "normal"
+    },
+    {
+      "id": "soft-field-landing",
+      "name": {
+        "zh-TW": "軟場落地",
+        "en": "Soft-field landing"
+      },
+      "aliases": [],
+      "eras": [],
+      "categories": [
+        "basic-flight"
+      ],
+      "status": "candidate",
+      "sensitivity": "normal"
+    },
+    {
+      "id": "spiral-dive",
+      "name": {
+        "zh-TW": "螺旋俯衝",
+        "en": "Spiral dive"
+      },
+      "aliases": [],
+      "eras": [],
+      "categories": [
+        "basic-flight"
+      ],
+      "status": "candidate",
+      "sensitivity": "normal"
+    },
+    {
+      "id": "dutch-roll",
+      "name": {
+        "zh-TW": "荷蘭滾",
+        "en": "Dutch roll"
+      },
+      "aliases": [],
+      "eras": [],
+      "categories": [
+        "basic-flight"
+      ],
+      "status": "candidate",
+      "sensitivity": "normal"
+    },
+    {
+      "id": "high-altitude-flight",
+      "name": {
+        "zh-TW": "高空飛行",
+        "en": "High-altitude flight"
+      },
+      "aliases": [],
+      "eras": [],
+      "categories": [
+        "basic-flight",
+        "cold-war-history"
+      ],
+      "status": "candidate",
+      "sensitivity": "normal"
+    },
+    {
+      "id": "aerial-refueling",
+      "name": {
+        "zh-TW": "空中加油",
+        "en": "Aerial refueling"
+      },
+      "aliases": [],
+      "eras": [
+        "cold-war",
+        "modern"
+      ],
+      "categories": [
+        "cold-war-history",
+        "modern-concepts"
+      ],
+      "status": "candidate",
+      "sensitivity": "normal"
+    },
+    {
+      "id": "sound-barrier",
+      "name": {
+        "zh-TW": "突破音障",
+        "en": "Breaking the sound barrier"
+      },
+      "aliases": [],
+      "eras": [
+        "cold-war"
+      ],
+      "categories": [
+        "cold-war-history"
+      ],
+      "status": "candidate",
+      "sensitivity": "normal"
+    },
+    {
+      "id": "sonic-boom",
+      "name": {
+        "zh-TW": "音爆",
+        "en": "Sonic boom"
+      },
+      "aliases": [],
+      "eras": [],
+      "categories": [
+        "cold-war-history",
+        "modern-concepts"
+      ],
+      "status": "candidate",
+      "sensitivity": "normal"
+    },
+    {
+      "id": "variable-sweep-wing",
+      "name": {
+        "zh-TW": "可變後掠翼",
+        "en": "Variable-sweep wing"
+      },
+      "aliases": [
+        "swing wing"
+      ],
+      "eras": [
+        "cold-war"
+      ],
+      "categories": [
+        "cold-war-history"
+      ],
+      "status": "candidate",
+      "sensitivity": "normal"
+    },
+    {
+      "id": "area-rule",
+      "name": {
+        "zh-TW": "面積律",
+        "en": "Area rule"
+      },
+      "aliases": [],
+      "eras": [
+        "cold-war"
+      ],
+      "categories": [
+        "cold-war-history"
+      ],
+      "status": "candidate",
+      "sensitivity": "normal"
+    },
+    {
+      "id": "berlin-airlift",
+      "name": {
+        "zh-TW": "柏林空運",
+        "en": "Berlin Airlift"
+      },
+      "aliases": [],
+      "eras": [
+        "cold-war"
+      ],
+      "categories": [
+        "cold-war-history"
+      ],
+      "status": "candidate",
+      "sensitivity": "normal"
+    },
+    {
+      "id": "vic-formation",
+      "name": {
+        "zh-TW": "V 字隊形",
+        "en": "Vic formation"
+      },
+      "aliases": [],
+      "eras": [],
+      "categories": [
+        "formation"
+      ],
+      "status": "candidate",
+      "sensitivity": "normal"
+    },
+    {
+      "id": "echelon-formation",
+      "name": {
+        "zh-TW": "梯形隊形",
+        "en": "Echelon formation"
+      },
+      "aliases": [],
+      "eras": [],
+      "categories": [
+        "formation"
+      ],
+      "status": "candidate",
+      "sensitivity": "normal"
+    },
+    {
+      "id": "line-abreast",
+      "name": {
+        "zh-TW": "橫隊",
+        "en": "Line abreast"
+      },
+      "aliases": [],
+      "eras": [],
+      "categories": [
+        "formation"
+      ],
+      "status": "candidate",
+      "sensitivity": "normal"
+    },
+    {
+      "id": "trail-formation",
+      "name": {
+        "zh-TW": "縱隊",
+        "en": "Trail formation"
+      },
+      "aliases": [],
+      "eras": [],
+      "categories": [
+        "formation"
+      ],
+      "status": "candidate",
+      "sensitivity": "normal"
+    },
+    {
+      "id": "diamond-formation",
+      "name": {
+        "zh-TW": "菱形隊形",
+        "en": "Diamond formation"
+      },
+      "aliases": [],
+      "eras": [],
+      "categories": [
+        "formation"
+      ],
+      "status": "candidate",
+      "sensitivity": "normal"
+    },
+    {
+      "id": "delta-formation",
+      "name": {
+        "zh-TW": "三角隊形",
+        "en": "Delta formation"
+      },
+      "aliases": [],
+      "eras": [],
+      "categories": [
+        "formation"
+      ],
+      "status": "candidate",
+      "sensitivity": "normal"
+    },
+    {
+      "id": "bomb-burst",
+      "name": {
+        "zh-TW": "開花散開",
+        "en": "Bomb burst (display)"
+      },
+      "aliases": [],
+      "eras": [],
+      "categories": [
+        "formation",
+        "aerobatics"
+      ],
+      "status": "candidate",
+      "sensitivity": "normal"
+    },
+    {
+      "id": "chain-home",
+      "name": {
+        "zh-TW": "本土鏈雷達",
+        "en": "Chain Home radar"
+      },
+      "aliases": [],
+      "eras": [
+        "pre-ww2",
+        "ww2"
+      ],
+      "categories": [
+        "ww2-history"
+      ],
+      "status": "candidate",
+      "sensitivity": "normal"
+    },
+    {
+      "id": "early-jet-aircraft",
+      "name": {
+        "zh-TW": "早期噴射機",
+        "en": "Early jet aircraft"
+      },
+      "aliases": [],
+      "eras": [
+        "ww2"
+      ],
+      "categories": [
+        "ww2-history"
+      ],
+      "status": "candidate",
+      "sensitivity": "normal"
+    },
+    {
+      "id": "carrier-aviation-history",
+      "name": {
+        "zh-TW": "航艦航空發展",
+        "en": "Carrier aviation history"
+      },
+      "aliases": [],
+      "eras": [
+        "pre-ww2",
+        "ww2"
+      ],
+      "categories": [
+        "ww2-history"
+      ],
+      "status": "candidate",
+      "sensitivity": "normal"
+    },
+    {
+      "id": "wasp-pilots",
+      "name": {
+        "zh-TW": "女子空軍勤務飛行員",
+        "en": "Women Airforce Service Pilots (WASP)"
+      },
+      "aliases": [],
+      "eras": [
+        "ww2"
+      ],
+      "categories": [
+        "ww2-history"
+      ],
+      "status": "candidate",
+      "sensitivity": "normal"
+    },
+    {
+      "id": "air-transport-auxiliary",
+      "name": {
+        "zh-TW": "航空運輸輔助隊",
+        "en": "Air Transport Auxiliary"
+      },
+      "aliases": [],
+      "eras": [
+        "ww2"
+      ],
+      "categories": [
+        "ww2-history"
+      ],
+      "status": "candidate",
+      "sensitivity": "normal"
+    },
+    {
+      "id": "combat-box",
+      "name": {
+        "zh-TW": "戰鬥箱型編隊",
+        "en": "Combat box"
+      },
+      "aliases": [],
+      "eras": [
+        "ww2"
+      ],
+      "categories": [
+        "ww2-history",
+        "formation"
+      ],
+      "status": "candidate",
+      "sensitivity": "extra-review",
+      "notes": "Combat history: keep historical and non-operational (see CONTENT_GUIDELINES)."
+    },
+    {
+      "id": "thach-weave",
+      "name": {
+        "zh-TW": "薩奇剪",
+        "en": "Thach weave"
+      },
+      "aliases": [],
+      "eras": [
+        "ww2"
+      ],
+      "categories": [
+        "ww2-history",
+        "formation"
+      ],
+      "status": "candidate",
+      "sensitivity": "extra-review",
+      "notes": "Combat history: keep historical and non-operational (see CONTENT_GUIDELINES)."
+    },
+    {
+      "id": "lufbery-circle",
+      "name": {
+        "zh-TW": "盧夫伯里圓圈",
+        "en": "Lufbery circle"
+      },
+      "aliases": [],
+      "eras": [
+        "pre-ww2"
+      ],
+      "categories": [
+        "formation"
+      ],
+      "status": "candidate",
+      "sensitivity": "extra-review",
+      "notes": "Combat history: keep historical and non-operational (see CONTENT_GUIDELINES)."
+    },
+    {
+      "id": "big-wing",
+      "name": {
+        "zh-TW": "大聯隊",
+        "en": "Big Wing"
+      },
+      "aliases": [],
+      "eras": [
+        "ww2"
+      ],
+      "categories": [
+        "ww2-history",
+        "formation"
+      ],
+      "status": "candidate",
+      "sensitivity": "extra-review",
+      "notes": "Combat history: keep historical and non-operational (see CONTENT_GUIDELINES)."
+    },
+    {
+      "id": "loose-deuce",
+      "name": {
+        "zh-TW": "鬆散雙機",
+        "en": "Loose deuce"
+      },
+      "aliases": [],
+      "eras": [
+        "cold-war"
+      ],
+      "categories": [
+        "cold-war-history",
+        "formation"
+      ],
+      "status": "candidate",
+      "sensitivity": "extra-review",
+      "notes": "Combat history: keep historical and non-operational (see CONTENT_GUIDELINES)."
+    },
+    {
+      "id": "fluid-four",
+      "name": {
+        "zh-TW": "流動四機",
+        "en": "Fluid four"
+      },
+      "aliases": [],
+      "eras": [
+        "cold-war"
+      ],
+      "categories": [
+        "cold-war-history",
+        "formation"
+      ],
+      "status": "candidate",
+      "sensitivity": "extra-review",
+      "notes": "Combat history: keep historical and non-operational (see CONTENT_GUIDELINES)."
+    },
+    {
+      "id": "battle-of-britain",
+      "name": {
+        "zh-TW": "不列顛空戰",
+        "en": "Battle of Britain"
+      },
+      "aliases": [],
+      "eras": [
+        "ww2"
+      ],
+      "categories": [
+        "ww2-history"
+      ],
+      "status": "candidate",
+      "sensitivity": "extra-review",
+      "notes": "Combat history: keep historical and non-operational (see CONTENT_GUIDELINES)."
+    },
+    {
+      "id": "dowding-system",
+      "name": {
+        "zh-TW": "道丁系統",
+        "en": "Dowding system"
+      },
+      "aliases": [],
+      "eras": [
+        "ww2"
+      ],
+      "categories": [
+        "ww2-history"
+      ],
+      "status": "candidate",
+      "sensitivity": "extra-review",
+      "notes": "Combat history: keep historical and non-operational (see CONTENT_GUIDELINES)."
+    },
+    {
+      "id": "dicta-boelcke",
+      "name": {
+        "zh-TW": "波爾克格言",
+        "en": "Dicta Boelcke"
+      },
+      "aliases": [],
+      "eras": [
+        "pre-ww2"
+      ],
+      "categories": [],
+      "status": "candidate",
+      "sensitivity": "extra-review",
+      "notes": "Combat history: keep historical and non-operational (see CONTENT_GUIDELINES)."
+    },
+    {
+      "id": "fokker-scourge",
+      "name": {
+        "zh-TW": "福克災難",
+        "en": "Fokker Scourge"
+      },
+      "aliases": [],
+      "eras": [
+        "pre-ww2"
+      ],
+      "categories": [],
+      "status": "candidate",
+      "sensitivity": "extra-review",
+      "notes": "Combat history: keep historical and non-operational (see CONTENT_GUIDELINES)."
+    },
+    {
+      "id": "energy-maneuverability-theory",
+      "name": {
+        "zh-TW": "能量機動理論",
+        "en": "Energy–maneuverability theory"
+      },
+      "aliases": [],
+      "eras": [
+        "cold-war"
+      ],
+      "categories": [
+        "cold-war-history",
+        "modern-concepts"
+      ],
+      "status": "candidate",
+      "sensitivity": "extra-review",
+      "notes": "Combat history: keep historical and non-operational (see CONTENT_GUIDELINES)."
+    },
+    {
+      "id": "ooda-loop",
+      "name": {
+        "zh-TW": "OODA 循環",
+        "en": "OODA loop"
+      },
+      "aliases": [],
+      "eras": [
+        "cold-war"
+      ],
+      "categories": [
+        "cold-war-history"
+      ],
+      "status": "candidate",
+      "sensitivity": "extra-review",
+      "notes": "Combat history: keep historical and non-operational (see CONTENT_GUIDELINES)."
+    },
+    {
+      "id": "topgun-history",
+      "name": {
+        "zh-TW": "美國海軍戰鬥機武器學校沿革",
+        "en": "TOPGUN (history)"
+      },
+      "aliases": [],
+      "eras": [
+        "cold-war"
+      ],
+      "categories": [
+        "cold-war-history"
+      ],
+      "status": "candidate",
+      "sensitivity": "extra-review",
+      "notes": "Combat history: keep historical and non-operational (see CONTENT_GUIDELINES)."
+    },
+    {
+      "id": "red-flag-history",
+      "name": {
+        "zh-TW": "紅旗演習沿革",
+        "en": "Red Flag exercise (history)"
+      },
+      "aliases": [],
+      "eras": [
+        "cold-war",
+        "modern"
+      ],
+      "categories": [
+        "cold-war-history"
+      ],
+      "status": "candidate",
+      "sensitivity": "extra-review",
+      "notes": "Combat history: keep historical and non-operational (see CONTENT_GUIDELINES)."
+    }
+  ]
+}

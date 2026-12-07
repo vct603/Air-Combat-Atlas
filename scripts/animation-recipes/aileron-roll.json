@@ -1,0 +1,14 @@
+{
+  "id": "aileron-roll",
+  "groundClearance": 20,
+  "tracks": [
+    {
+      "id": "aircraft",
+      "segments": [
+        { "duration": 2, "speed": 16 },
+        { "duration": 3, "roll": 360, "ease": "smooth" },
+        { "duration": 2 }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+name: 內容更正 Content correction
+description: 回報條目中的錯誤或建議修正。Report an error in an entry or suggest a correction.
+title: '[更正] '
+labels: [content, correction]
+body:
+  - type: input
+    id: entry
+    attributes:
+      label: 條目 ID Entry ID
+      description: 網址中 /maneuver/ 後面的部分。The part after /maneuver/ in the URL.
+      placeholder: loop
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: 哪裡有誤？ What is wrong?
+      description: 請引用原文段落。Quote the passage.
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: 建議修正 Suggested correction
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: 依據來源 Sources
+      description: 支持更正的可查證來源。Verifiable sources supporting the correction.
+    validations:
+      required: true

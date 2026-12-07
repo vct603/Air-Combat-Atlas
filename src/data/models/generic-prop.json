@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "kind": "procedural",
+  "id": "generic-prop",
+  "name": {
+    "zh-TW": "通用螺旋槳機（示意）",
+    "en": "Generic propeller aircraft (schematic)"
+  },
+  "style": "prop",
+  "license": {
+    "asset": "model",
+    "license": "MIT",
+    "author": "Air Combat Atlas contributors",
+    "source": "src/engine/aircraft.ts (generated in code)"
+  }
+}

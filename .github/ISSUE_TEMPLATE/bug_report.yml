@@ -1,0 +1,29 @@
+name: 問題回報 Bug report
+description: 網站或 Atlas Studio 的功能問題。Something on the site or in Atlas Studio does not work.
+title: '[Bug] '
+labels: [bug, triage]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: 發生了什麼？ What happened?
+      description: 你做了什麼、預期看到什麼、實際看到什麼。What you did, what you expected and what you saw.
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: 網址 Page URL
+      placeholder: https://…/maneuver/loop
+  - type: input
+    id: device
+    attributes:
+      label: 裝置與瀏覽器 Device and browser
+      placeholder: 例如 iPhone 15 / iOS 18 Safari、Windows 11 / Chrome 140
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: 截圖或其他資訊 Screenshots or details
+      description: 請勿貼上任何個人資料或密碼。Do not paste personal data or passwords.

@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "roll",
+  "term": {
+    "zh-TW": "滾轉",
+    "en": "Roll"
+  },
+  "aliases": [
+    "橫滾",
+    "rolling"
+  ],
+  "definition": {
+    "zh-TW": "飛機繞縱軸（機頭到機尾方向）的轉動，通常由副翼控制。",
+    "en": "Rotation of the aircraft about its longitudinal axis (nose to tail), usually controlled with the ailerons."
+  },
+  "relatedEntries": [
+    "aileron-roll",
+    "barrel-roll"
+  ],
+  "relatedTerms": [
+    "pitch",
+    "yaw"
+  ],
+  "references": [
+    {
+      "id": "faa-phak-8083-25c",
+      "author": "Federal Aviation Administration",
+      "title": "Pilot's Handbook of Aeronautical Knowledge (FAA-H-8083-25C)",
+      "year": 2023,
+      "publication": "U.S. Department of Transportation, Federal Aviation Administration",
+      "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak",
+      "claim": "飛機三軸與操縱面 / Aircraft axes and flight controls"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。"
+}

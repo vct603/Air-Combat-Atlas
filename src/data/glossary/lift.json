@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "lift",
+  "term": {
+    "zh-TW": "升力",
+    "en": "Lift"
+  },
+  "aliases": [],
+  "definition": {
+    "zh-TW": "空氣流過機翼所產生、垂直於相對氣流方向的氣動力。其大小與空氣密度、速度平方、機翼面積及升力係數（與攻角有關）相關。",
+    "en": "The aerodynamic force produced as air flows over the wing, acting perpendicular to the relative airflow. Its size depends on air density, the square of airspeed, wing area and the lift coefficient (which depends on angle of attack)."
+  },
+  "relatedEntries": [
+    "loop"
+  ],
+  "relatedTerms": [
+    "angle-of-attack",
+    "load-factor"
+  ],
+  "references": [
+    {
+      "id": "faa-phak-8083-25c",
+      "author": "Federal Aviation Administration",
+      "title": "Pilot's Handbook of Aeronautical Knowledge (FAA-H-8083-25C)",
+      "year": 2023,
+      "publication": "U.S. Department of Transportation, Federal Aviation Administration",
+      "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak",
+      "claim": "升力方程式與影響因素 / The lift equation and its factors"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。"
+}

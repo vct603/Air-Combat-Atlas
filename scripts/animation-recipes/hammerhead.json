@@ -1,0 +1,18 @@
+{
+  "id": "hammerhead",
+  "groundClearance": 12,
+  "tracks": [
+    {
+      "id": "aircraft",
+      "segments": [
+        { "duration": 2, "speed": 32 },
+        { "duration": 1.6, "pitch": 90, "ease": "smooth" },
+        { "duration": 2.2, "speedTo": 4 },
+        { "duration": 2.4, "speed": 1.5, "yaw": 180, "ease": "smooth" },
+        { "duration": 2, "speed": 4, "speedTo": 28 },
+        { "duration": 1.6, "pitch": 90, "ease": "smooth" },
+        { "duration": 2 }
+      ]
+    }
+  ]
+}

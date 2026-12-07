@@ -1,0 +1,86 @@
+# Checks every pull request and every push to main (spec §12).
+# Runs with read-only permissions and no secrets, so pull requests from forks are safe.
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    name: Lint, types, unit tests, content, build
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - name: Lint
+        run: npm run lint
+      - name: Type check
+        run: npm run typecheck
+      - name: Unit tests
+        run: npm test
+      - name: Content validation (all content, drafts as reminders)
+        run: node scripts/validate-content.ts --report=content-report.md
+      - name: Content validation (what production ships, strict)
+        run: npm run validate:strict
+      - name: Animations match their recipes
+        run: node scripts/generate-animations.ts --check
+      - name: Production build (published content only)
+        run: npm run build
+        env:
+          ACA_REPOSITORY: ${{ github.repository }}
+      - name: Preview build (drafts included)
+        run: npm run build:preview
+        env:
+          ACA_REPOSITORY: ${{ github.repository }}
+      - name: Content report in job summary
+        if: always()
+        run: test -f content-report.md && cat content-report.md >> "$GITHUB_STEP_SUMMARY" || true
+      - uses: actions/upload-artifact@v5
+        if: always()
+        with:
+          name: content-report
+          path: content-report.md
+          if-no-files-found: ignore
+          retention-days: 30
+
+  e2e:
+    name: Browser tests (Chromium desktop + mobile)
+    needs: check
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+      - name: Playwright
+        run: npm run test:e2e
+      - uses: actions/upload-artifact@v5
+        if: failure()
+        with:
+          name: playwright-report
+          path: playwright-report
+          retention-days: 14

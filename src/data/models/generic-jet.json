@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "kind": "procedural",
+  "id": "generic-jet",
+  "name": {
+    "zh-TW": "通用噴射機（示意）",
+    "en": "Generic jet (schematic)"
+  },
+  "style": "jet",
+  "license": {
+    "asset": "model",
+    "license": "MIT",
+    "author": "Air Combat Atlas contributors",
+    "source": "src/engine/aircraft.ts (generated in code)"
+  }
+}

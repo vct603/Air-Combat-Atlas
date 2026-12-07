@@ -1,0 +1,16 @@
+{
+  "id": "steep-turn",
+  "groundClearance": 25,
+  "tracks": [
+    {
+      "id": "aircraft",
+      "segments": [
+        { "duration": 2, "speed": 30 },
+        { "duration": 1.5, "roll": 45, "ease": "smooth" },
+        { "duration": 12, "turn": 360 },
+        { "duration": 1.5, "roll": -45, "ease": "smooth" },
+        { "duration": 2 }
+      ]
+    }
+  ]
+}

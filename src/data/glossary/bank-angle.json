@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "bank-angle",
+  "term": {
+    "zh-TW": "坡度",
+    "en": "Bank angle"
+  },
+  "aliases": [
+    "傾斜角",
+    "滾轉角",
+    "bank"
+  ],
+  "definition": {
+    "zh-TW": "機翼相對於水平面的傾斜角度。在相同空速下的協調轉彎中，坡度越大，轉彎率越高、轉彎半徑越小。",
+    "en": "The angle by which the wings are tilted relative to the horizon. In a coordinated turn at a given airspeed, a steeper bank gives a higher rate of turn and a smaller radius."
+  },
+  "relatedEntries": [
+    "steep-turn",
+    "chandelle"
+  ],
+  "relatedTerms": [
+    "turn-rate-and-radius",
+    "load-factor"
+  ],
+  "references": [
+    {
+      "id": "faa-phak-8083-25c",
+      "author": "Federal Aviation Administration",
+      "title": "Pilot's Handbook of Aeronautical Knowledge (FAA-H-8083-25C)",
+      "year": 2023,
+      "publication": "U.S. Department of Transportation, Federal Aviation Administration",
+      "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak",
+      "claim": "坡度、轉彎率與轉彎半徑的關係 / Bank, rate of turn and radius of turn"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。"
+}

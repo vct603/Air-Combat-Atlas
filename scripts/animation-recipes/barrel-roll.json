@@ -1,0 +1,15 @@
+{
+  "id": "barrel-roll",
+  "groundClearance": 14,
+  "tracks": [
+    {
+      "id": "aircraft",
+      "start": { "heading": -45 },
+      "segments": [
+        { "duration": 1.5, "speed": 26 },
+        { "duration": 6, "roll": 254.558, "pitch": 254.558 },
+        { "duration": 1.5 }
+      ]
+    }
+  ]
+}

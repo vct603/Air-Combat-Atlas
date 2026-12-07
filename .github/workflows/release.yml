@@ -1,0 +1,48 @@
+# Publishes a downloadable release when a version tag (v*) is pushed (spec §12, §14):
+# the complete static site (deployable on any static host) plus the content report.
+name: Release
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: read
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: npm run lint && npm run typecheck && npm test
+      - run: node scripts/validate-content.ts --report=content-report.md
+      - name: Build for the domain root
+        run: npm run build
+        env:
+          ACA_REPOSITORY: ${{ github.repository }}
+      - name: Package
+        run: |
+          name="air-combat-atlas-site-${GITHUB_REF_NAME}"
+          cp -r dist "$name"
+          zip -qr "$name.zip" "$name"
+          sha256sum "$name.zip" > "$name.zip.sha256"
+      - name: Create GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          name="air-combat-atlas-site-${GITHUB_REF_NAME}"
+          gh release create "$GITHUB_REF_NAME" "$name.zip" "$name.zip.sha256" content-report.md \
+            --repo "$GITHUB_REPOSITORY" \
+            --title "Air Combat Atlas ${GITHUB_REF_NAME}" \
+            --notes "Static site built for the domain root (served from \`/\`). To host under a sub-path, rebuild from source with ACA_BASE_PATH. See CHANGELOG.md and docs/HANDOVER.md." \
+            --verify-tag

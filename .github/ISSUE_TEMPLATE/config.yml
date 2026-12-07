@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 安全性問題 Security vulnerability
+    url: https://github.com/vct603/Air-Combat-Atlas/security/advisories/new
+    about: 請勿公開回報安全漏洞，改用私下回報。Please report vulnerabilities privately.
+  - name: 討論與提問 Discussions
+    url: https://github.com/vct603/Air-Combat-Atlas/discussions
+    about: 一般問題、想法與考證討論。Questions, ideas and research discussions.

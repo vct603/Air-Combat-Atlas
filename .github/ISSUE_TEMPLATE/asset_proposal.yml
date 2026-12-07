@@ -1,0 +1,36 @@
+name: 素材提案 Asset proposal
+description: 提供 3D 模型、動畫配方或示意圖。Offer a 3D model, animation recipe or illustration.
+title: '[素材] '
+labels: [assets, proposal]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        素材必須是你的原創作品，或採相容授權（CC0、CC BY、CC BY-SA、MIT、公有領域）。請勿上傳來源不明或遊戲擷取的素材。
+        Assets must be your own work or carry a compatible licence. Do not submit assets of unknown origin or ripped from games.
+  - type: input
+    id: entry
+    attributes:
+      label: 用於哪個條目 For which entry
+  - type: input
+    id: license
+    attributes:
+      label: 授權 Licence
+      placeholder: CC-BY-4.0
+    validations:
+      required: true
+  - type: input
+    id: author
+    attributes:
+      label: 作者 Author
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: 原始來源網址 Original source URL
+  - type: textarea
+    id: details
+    attributes:
+      label: 說明 Details
+      description: 檔案格式、大小、面數等。File format, size, polygon count.

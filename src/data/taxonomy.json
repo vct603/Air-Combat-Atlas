@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "eras": [
+    {
+      "id": "pre-ww2",
+      "label": {
+        "zh-TW": "二戰以前",
+        "en": "Before WWII"
+      },
+      "description": {
+        "zh-TW": "早期航空、第一次世界大戰與兩次大戰之間（約 1939 年以前）。",
+        "en": "Early aviation, the First World War and the interwar years (before about 1939)."
+      }
+    },
+    {
+      "id": "ww2",
+      "label": {
+        "zh-TW": "二戰",
+        "en": "WWII"
+      },
+      "description": {
+        "zh-TW": "第二次世界大戰期間（約 1939–1945 年）。",
+        "en": "The Second World War (about 1939–1945)."
+      }
+    },
+    {
+      "id": "cold-war",
+      "label": {
+        "zh-TW": "冷戰",
+        "en": "Cold War"
+      },
+      "description": {
+        "zh-TW": "冷戰時期（約 1945–1991 年）。",
+        "en": "The Cold War period (about 1945–1991)."
+      }
+    },
+    {
+      "id": "modern",
+      "label": {
+        "zh-TW": "現代",
+        "en": "Modern"
+      },
+      "description": {
+        "zh-TW": "約 1991 年至今。",
+        "en": "From about 1991 to the present."
+      }
+    }
+  ],
+  "categories": [
+    {
+      "id": "basic-flight",
+      "label": {
+        "zh-TW": "基礎飛行",
+        "en": "Basic flight"
+      },
+      "description": {
+        "zh-TW": "飛行訓練中的基本動作與原理。",
+        "en": "Fundamental maneuvers and principles from flight training."
+      }
+    },
+    {
+      "id": "aerobatics",
+      "label": {
+        "zh-TW": "特技飛行",
+        "en": "Aerobatics"
+      },
+      "description": {
+        "zh-TW": "特技飛行與飛行表演中的動作。",
+        "en": "Figures flown in aerobatics and air displays."
+      }
+    },
+    {
+      "id": "ww2-history",
+      "label": {
+        "zh-TW": "二戰航空史",
+        "en": "WWII aviation history"
+      },
+      "description": {
+        "zh-TW": "第二次世界大戰相關的航空歷史。",
+        "en": "Aviation history related to the Second World War."
+      }
+    },
+    {
+      "id": "cold-war-history",
+      "label": {
+        "zh-TW": "冷戰航空史",
+        "en": "Cold War aviation history"
+      },
+      "description": {
+        "zh-TW": "冷戰時期的航空歷史與技術發展。",
+        "en": "Aviation history and technology of the Cold War period."
+      }
+    },
+    {
+      "id": "modern-concepts",
+      "label": {
+        "zh-TW": "現代航空概念",
+        "en": "Modern aviation concepts"
+      },
+      "description": {
+        "zh-TW": "現代航空器設計與飛行的概念。",
+        "en": "Concepts in modern aircraft design and flight."
+      }
+    },
+    {
+      "id": "formation",
+      "label": {
+        "zh-TW": "編隊歷史",
+        "en": "Formation history"
+      },
+      "description": {
+        "zh-TW": "編隊的形式與歷史，包括儀式與表演編隊。",
+        "en": "Formation arrangements and their history, including ceremonial and display formations."
+      }
+    }
+  ],
+  "licenses": [
+    {
+      "id": "MIT",
+      "name": "MIT License",
+      "url": "https://opensource.org/license/mit"
+    },
+    {
+      "id": "CC-BY-4.0",
+      "name": "Creative Commons Attribution 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "CC-BY-SA-4.0",
+      "name": "Creative Commons Attribution-ShareAlike 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "id": "CC0-1.0",
+      "name": "Creative Commons Zero 1.0",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "public-domain",
+      "name": "Public domain (state the basis in \"source\")"
+    }
+  ]
+}

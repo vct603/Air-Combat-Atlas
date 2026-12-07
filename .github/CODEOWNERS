@@ -1,0 +1,20 @@
+# Code owners request reviews automatically (spec §2: one repository, work split by directory).
+# Today a single maintainer owns everything. When teams exist in the GitHub Organization,
+# replace the lines below with the commented team assignments. Order matters: the last
+# matching pattern wins.
+
+*                        @vct603
+
+# --- Planned teams (uncomment after creating them in the Organization) ---
+# *                        @air-combat-atlas/maintainers
+# /src/data/               @air-combat-atlas/content-reviewers
+# /src/locales/            @air-combat-atlas/content-reviewers
+# /public/thumbnails/      @air-combat-atlas/content-reviewers
+# /public/illustrations/   @air-combat-atlas/content-reviewers
+# /public/animations/      @air-combat-atlas/maintainers
+# /public/models/          @air-combat-atlas/maintainers
+# /src/engine/             @air-combat-atlas/maintainers
+# /.github/                @air-combat-atlas/owners
+# /docs/GOVERNANCE.md      @air-combat-atlas/owners
+# /docs/MAINTAINERS.md     @air-combat-atlas/owners
+# /LICENSE                 @air-combat-atlas/owners

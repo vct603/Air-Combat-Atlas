@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "barrel-roll",
+  "slug": "barrel-roll",
+  "name": {
+    "zh-TW": "桶滾",
+    "en": "Barrel roll"
+  },
+  "aliases": [
+    "桶形滾轉"
+  ],
+  "eras": [
+    "pre-ww2",
+    "modern"
+  ],
+  "categories": [
+    "aerobatics"
+  ],
+  "tags": [
+    "滾轉",
+    "roll",
+    "螺旋路徑"
+  ],
+  "description": {
+    "zh-TW": "桶滾結合了筋斗與滾轉：飛機一邊滾轉一邊持續拉起機頭，飛行路徑像是繞著一個假想圓桶的外側螺旋前進，最後回到與進入時相近的姿態。",
+    "en": "A barrel roll combines a loop and a roll: the aircraft rolls while continuously pitching, so its path spirals around the outside of an imaginary barrel before it returns to an attitude similar to its entry."
+  },
+  "history": {
+    "zh-TW": "部分電子遊戲與流行文化把快速的副翼滾轉稱為「桶滾」，但兩者的飛行路徑並不相同：副翼滾轉大致沿直線前進，桶滾則有明顯的螺旋路徑。",
+    "en": "Some video games and popular culture call a quick aileron roll a \"barrel roll\", but the two are different: an aileron roll stays roughly on a straight line, while a barrel roll follows a clearly helical path."
+  },
+  "principles": {
+    "zh-TW": "與副翼滾轉不同，桶滾在整個過程中維持正的負載因數，飛行路徑偏離原本的直線。\n\n示意動畫以固定的滾轉與俯仰角速度合成螺旋路徑；實際操作的速度與幅度依機型與飛行員而異。",
+    "en": "Unlike an aileron roll, a barrel roll keeps a positive load factor throughout, and the path moves away from the original line.\n\nThe animation combines constant roll and pitch rates into a helical path; real speeds and sizes depend on the aircraft and the pilot."
+  },
+  "thumbnail": {
+    "src": "thumbnails/barrel-roll.webp",
+    "alt": {
+      "zh-TW": "桶滾的 3D 示意圖：飛機沿螺旋路徑前進並完成一次滾轉。",
+      "en": "3D illustration of a barrel roll: the aircraft follows a helical path while completing one roll."
+    }
+  },
+  "animation": {
+    "id": "barrel-roll",
+    "thumbnailTime": 4.5
+  },
+  "aircraft": [
+    "generic-prop",
+    "generic-jet",
+    "generic-trainer"
+  ],
+  "annotations": [
+    {
+      "id": "inverted-top",
+      "start": 4.0,
+      "end": 5.0,
+      "text": {
+        "zh-TW": "在螺旋最高處附近倒飛通過",
+        "en": "Passing inverted near the top of the helix"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    }
+  ],
+  "related": [
+    "aileron-roll",
+    "loop"
+  ],
+  "glossaryTerms": [
+    "roll",
+    "pitch",
+    "load-factor"
+  ],
+  "references": [],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "animation",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "scripts/animation-recipes/barrel-roll.json"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Rendered by scripts/generate-thumbnails.ts"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 「遊戲與現實」說明需確認用語是否精確；需補充特技飛行教材或規則類來源。"
+}

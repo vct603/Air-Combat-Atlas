@@ -1,0 +1,146 @@
+@import 'tailwindcss';
+
+/* Class-based dark mode (toggled by the preferences store). */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/*
+ * Design tokens — see docs/DESIGN_SYSTEM.md. Semantic colours switch with the theme; all
+ * text/background pairs meet WCAG AA contrast.
+ */
+:root {
+  --aca-canvas: #f6f8fa;
+  --aca-surface: #ffffff;
+  --aca-surface-2: #eef2f6;
+  --aca-border: #d4dbe2;
+  --aca-text: #18212b;
+  --aca-muted: #4f5b69;
+  --aca-accent: #0b62bd;
+  --aca-accent-strong: #08498d;
+  --aca-on-accent: #ffffff;
+  --aca-warning-bg: #fff4d6;
+  --aca-warning-text: #5c4300;
+  --aca-danger: #b42318;
+  --aca-success: #1a7f37;
+}
+
+.dark {
+  --aca-canvas: #0d1117;
+  --aca-surface: #151b23;
+  --aca-surface-2: #1c2430;
+  --aca-border: #2d3846;
+  --aca-text: #e6edf3;
+  --aca-muted: #9ba8b6;
+  --aca-accent: #58a6ff;
+  --aca-accent-strong: #8cc4ff;
+  --aca-on-accent: #0d1117;
+  --aca-warning-bg: #3a2e0b;
+  --aca-warning-text: #f5d98b;
+  --aca-danger: #ff7b72;
+  --aca-success: #3fb950;
+}
+
+@theme inline {
+  --color-canvas: var(--aca-canvas);
+  --color-surface: var(--aca-surface);
+  --color-surface-2: var(--aca-surface-2);
+  --color-line: var(--aca-border);
+  --color-ink: var(--aca-text);
+  --color-muted: var(--aca-muted);
+  --color-accent: var(--aca-accent);
+  --color-accent-strong: var(--aca-accent-strong);
+  --color-on-accent: var(--aca-on-accent);
+  --color-warning-bg: var(--aca-warning-bg);
+  --color-warning-ink: var(--aca-warning-text);
+  --color-danger: var(--aca-danger);
+  --color-success: var(--aca-success);
+  --font-sans:
+    system-ui, -apple-system, 'Segoe UI', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei',
+    'Helvetica Neue', Arial, sans-serif;
+  --font-mono: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+}
+
+@layer base {
+  html {
+    background: var(--aca-canvas);
+    color: var(--aca-text);
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply min-h-screen font-sans antialiased;
+    line-height: 1.6;
+  }
+  :focus-visible {
+    outline: 2px solid var(--aca-accent);
+    outline-offset: 2px;
+  }
+  ::selection {
+    background: color-mix(in srgb, var(--aca-accent) 25%, transparent);
+  }
+}
+
+/* Users can request reduced motion in Settings; honour it everywhere. */
+.reduce-motion *,
+.reduce-motion *::before,
+.reduce-motion *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+  scroll-behavior: auto !important;
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex min-h-9 items-center justify-center gap-1.5 rounded-md border border-line bg-surface px-3 text-sm font-medium text-ink transition-colors hover:bg-surface-2 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .btn-primary {
+    @apply border-accent bg-accent text-on-accent hover:bg-accent-strong hover:border-accent-strong;
+  }
+  .btn-icon {
+    @apply inline-flex size-9 items-center justify-center rounded-md border border-transparent text-ink transition-colors hover:bg-surface-2 aria-pressed:border-line aria-pressed:bg-surface-2 disabled:opacity-50;
+  }
+  .chip {
+    @apply inline-flex min-h-8 items-center gap-1 rounded-full border border-line bg-surface px-3 text-sm text-ink transition-colors hover:border-accent aria-pressed:border-accent aria-pressed:bg-accent aria-pressed:text-on-accent;
+  }
+  .input {
+    @apply w-full rounded-md border border-line bg-surface px-3 py-2 text-sm text-ink placeholder:text-muted;
+  }
+  .card {
+    @apply rounded-lg border border-line bg-surface;
+  }
+  .link {
+    @apply text-accent underline decoration-1 underline-offset-2 hover:text-accent-strong;
+  }
+  .prose-aca {
+    @apply max-w-none text-[0.975rem] leading-7;
+  }
+  .prose-aca p,
+  .prose-aca ul,
+  .prose-aca ol,
+  .prose-aca blockquote {
+    @apply my-3;
+  }
+  .prose-aca ul {
+    @apply list-disc pl-6;
+  }
+  .prose-aca ol {
+    @apply list-decimal pl-6;
+  }
+  .prose-aca h2 {
+    @apply mt-8 mb-3 text-xl font-semibold;
+  }
+  .prose-aca h3 {
+    @apply mt-6 mb-2 text-lg font-semibold;
+  }
+  .prose-aca h4 {
+    @apply mt-4 mb-2 font-semibold;
+  }
+  .prose-aca a {
+    @apply text-accent underline underline-offset-2;
+  }
+  .prose-aca code {
+    @apply rounded bg-surface-2 px-1 py-0.5 font-mono text-[0.9em];
+  }
+  .prose-aca blockquote {
+    @apply border-l-4 border-line pl-4 text-muted;
+  }
+}

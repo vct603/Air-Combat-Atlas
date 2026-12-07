@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "id": "pugachev-cobra",
+  "slug": "pugachev-cobra",
+  "name": {
+    "zh-TW": "普加喬夫眼鏡蛇",
+    "en": "Pugachev's Cobra"
+  },
+  "aliases": [
+    "眼鏡蛇機動",
+    "Cobra maneuver",
+    "Cobra"
+  ],
+  "eras": [
+    "cold-war",
+    "modern"
+  ],
+  "categories": [
+    "aerobatics",
+    "modern-concepts"
+  ],
+  "tags": [
+    "大攻角",
+    "high alpha",
+    "過失速"
+  ],
+  "description": {
+    "zh-TW": "普加喬夫眼鏡蛇是一種動態減速機動：飛機在大致水平的飛行中迅速把機頭拉起超過垂直，短暫以極大攻角前進，再把機頭放回，期間飛行路徑的變化相對較小。",
+    "en": "Pugachev's Cobra is a dynamic deceleration maneuver: in roughly level flight the aircraft rapidly raises its nose past the vertical, travels briefly at a very high angle of attack, then lowers the nose again, while its flight path changes relatively little."
+  },
+  "history": {
+    "zh-TW": "名稱來自蘇聯試飛員維克多·普加喬夫（Viktor Pugachev）。一般資料指出，他於 1989 年巴黎航空展駕駛 Su-27 公開表演此動作，使其廣為人知。",
+    "en": "It is named after the Soviet test pilot Viktor Pugachev. Common accounts state that he made it widely known by flying it in a Su-27 at the 1989 Paris Air Show."
+  },
+  "principles": {
+    "zh-TW": "此動作展示機頭指向與飛行路徑可以暫時大幅分離：攻角遠超過一般的臨界攻角時，機翼的氣動特性明顯改變，飛機主要依靠慣性前進。\n\n動畫以「路徑大致保持、姿態轉動」示意，並非氣動力模擬。",
+    "en": "It shows that the direction the nose points and the flight path can temporarily separate by a large angle: far beyond the normal critical angle of attack the wing behaves very differently, and the aircraft carries on largely by momentum.\n\nThe animation keeps the path roughly constant while rotating the attitude; it is not an aerodynamic simulation."
+  },
+  "thumbnail": {
+    "src": "thumbnails/pugachev-cobra.webp",
+    "alt": {
+      "zh-TW": "普加喬夫眼鏡蛇的 3D 示意圖：飛機機頭拉起超過垂直後恢復，路徑大致水平。",
+      "en": "3D illustration of Pugachev's Cobra: the nose rises past vertical and returns while the path stays roughly level."
+    }
+  },
+  "animation": {
+    "id": "pugachev-cobra",
+    "thumbnailTime": 3.4
+  },
+  "aircraft": [
+    "generic-jet"
+  ],
+  "annotations": [
+    {
+      "id": "nose-up",
+      "start": 2.6,
+      "end": 5.0,
+      "text": {
+        "zh-TW": "機頭超過垂直，路徑仍大致水平",
+        "en": "Nose past vertical while the path stays roughly level"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    }
+  ],
+  "related": [],
+  "glossaryTerms": [
+    "angle-of-attack",
+    "stall"
+  ],
+  "references": [],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "animation",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "scripts/animation-recipes/pugachev-cobra.json"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Rendered by scripts/generate-thumbnails.ts"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 1989 年巴黎航空展與 Su-27 需以可靠來源核對；內容僅限歷史與原理，不加入戰術用途的推測。"
+}

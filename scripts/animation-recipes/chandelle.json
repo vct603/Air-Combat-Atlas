@@ -1,0 +1,17 @@
+{
+  "id": "chandelle",
+  "groundClearance": 15,
+  "tracks": [
+    {
+      "id": "aircraft",
+      "segments": [
+        { "duration": 2, "speed": 34 },
+        { "duration": 1.2, "roll": 30, "ease": "smooth" },
+        { "duration": 4, "turn": 86, "pitch": 14, "speedTo": 26 },
+        { "duration": 4, "turn": 87, "roll": -30, "speedTo": 18 },
+        { "duration": 1.5, "pitch": -10, "ease": "smooth", "speedTo": 20 },
+        { "duration": 1.5 }
+      ]
+    }
+  ]
+}
