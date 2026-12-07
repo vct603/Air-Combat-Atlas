@@ -26,6 +26,10 @@ jobs:
   build:
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    permissions:
+      contents: read
+      # configure-pages reads the Pages site settings (base path and URL).
+      pages: read
     outputs:
       sha: ${{ steps.rev.outputs.sha }}
     steps:
