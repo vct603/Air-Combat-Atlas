@@ -37,6 +37,9 @@ All notable changes to this project are documented here (Keep a Changelog, Seman
 
 ### 變更 Changed
 
+- 部署流程可選擇部署預覽版（含草稿）：手動執行時選 `content: preview`，或設定變數 `ACA_DEPLOY_CONTENT=preview`；預覽版加上 `noindex` 並禁止爬取。
+  The deploy workflow can publish a preview build (drafts included) via the `content` input or the `ACA_DEPLOY_CONTENT` variable; preview builds are marked noindex.
+
 - 搜尋排序改為：完全符合的名稱或別名優先，其次是開頭符合、包含，最後才是模糊比對（例如搜尋「筋斗」時「筋斗」排第一）。
   Search ranking now puts exact name or alias matches first, then prefix and substring matches, then fuzzy matches.
 

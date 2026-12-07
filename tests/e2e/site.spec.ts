@@ -121,6 +121,11 @@ test.describe('site', () => {
     await expect(page.locator('html')).toHaveClass(/dark/)
   })
 
+  test('preview builds are hidden from search engines', async ({ page }) => {
+    await page.goto('/')
+    await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', /noindex/)
+  })
+
   test('static pages and 404 render', async ({ page }) => {
     for (const path of ['/glossary', '/about', '/changelog', '/contributors']) {
       await page.goto(path)

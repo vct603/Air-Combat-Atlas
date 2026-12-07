@@ -12,7 +12,17 @@ export default defineConfig(({ command }) => {
 
   return {
     base,
-    plugins: [react(), tailwindcss(), acaContent({ mode: contentMode })],
+    plugins: [
+      react(),
+      tailwindcss(),
+      acaContent({ mode: contentMode }),
+      {
+        // Preview builds contain unreviewed drafts: keep them out of search engines.
+        name: 'aca-preview-noindex',
+        transformIndexHtml: (html) =>
+          contentMode === 'preview' ? html.replace('</head>', '    <meta name="robots" content="noindex, nofollow" />\n  </head>') : html,
+      },
+    ],
     define: {
       __ACA_CONTENT_MODE__: JSON.stringify(contentMode),
       __ACA_BUILD_TIME__: JSON.stringify(new Date().toISOString()),

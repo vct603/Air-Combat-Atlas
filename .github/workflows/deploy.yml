@@ -1,4 +1,9 @@
-# Deploys the published site to GitHub Pages after every merge to main (spec §2, §12).
+# Deploys the site to GitHub Pages after every merge to main (spec §2, §12).
+#
+# Content: production deploys ship only `published` entries. A `preview` deploy (drafts
+# included, a warning on every page, hidden from search engines) can be chosen with the
+# `content` input of a manual run, or for every push with the repository variable
+# ACA_DEPLOY_CONTENT=preview. See docs/HANDOVER.md §3.
 #
 # Rollback: run this workflow manually ("Run workflow") with `ref` set to an earlier commit
 # SHA or release tag; it rebuilds and redeploys that version. Every run also keeps the built
@@ -14,6 +19,12 @@ on:
         description: Commit SHA, tag or branch to deploy (leave empty for main)
         required: false
         default: ''
+      content:
+        description: Content to deploy (preview includes unreviewed drafts and is public)
+        required: false
+        type: choice
+        options: [published, preview]
+        default: published
 
 permissions:
   contents: read
@@ -32,6 +43,9 @@ jobs:
       pages: read
     outputs:
       sha: ${{ steps.rev.outputs.sha }}
+    env:
+      # Manual input first, then the repository variable, then production.
+      CONTENT_MODE: ${{ inputs.content || vars.ACA_DEPLOY_CONTENT || 'published' }}
     steps:
       - uses: actions/checkout@v7
         with:
@@ -46,10 +60,14 @@ jobs:
       - run: npm ci
       - id: pages
         uses: actions/configure-pages@v5
-      - name: Build (published content only)
+      - name: Check content mode
+        run: |
+          case "$CONTENT_MODE" in published|preview) echo "Deploying $CONTENT_MODE content" ;; *) echo "Invalid content mode: $CONTENT_MODE"; exit 1 ;; esac
+          if [ "$CONTENT_MODE" = preview ]; then echo "::warning::Preview deploy: unreviewed drafts will be public (marked noindex)."; fi
+      - name: Build
         run: npm run build
         env:
-          ACA_CONTENT_MODE: published
+          ACA_CONTENT_MODE: ${{ env.CONTENT_MODE }}
           ACA_BASE_PATH: ${{ steps.pages.outputs.base_path }}/
           ACA_SITE_URL: ${{ steps.pages.outputs.base_url }}
           ACA_REPOSITORY: ${{ github.repository }}
@@ -62,7 +80,7 @@ jobs:
       - name: Keep a downloadable copy for rollback
         uses: actions/upload-artifact@v7
         with:
-          name: site-${{ steps.rev.outputs.sha }}
+          name: site-${{ env.CONTENT_MODE }}-${{ steps.rev.outputs.sha }}
           path: dist
           retention-days: 90
 

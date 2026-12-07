@@ -4,6 +4,7 @@
  * Writes an index.html for every known route so deep links work without server rewrites,
  * with a route-specific <title> and description for link previews and search engines.
  * Also writes 404.html (SPA fallback), .nojekyll and, when ACA_SITE_URL is set, sitemap.xml.
+ * Preview builds get a robots.txt that disallows crawling (their pages also carry noindex).
  */
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
@@ -57,6 +58,7 @@ for (const entry of manifest.entries) {
 
 writeFileSync(join(dist, '404.html'), page(null))
 writeFileSync(join(dist, '.nojekyll'), '')
+if (manifest.mode === 'preview') writeFileSync(join(dist, 'robots.txt'), 'User-agent: *\nDisallow: /\n')
 
 const siteUrl = process.env.ACA_SITE_URL?.replace(/\/+$/, '')
 if (siteUrl && manifest.mode === 'published') {

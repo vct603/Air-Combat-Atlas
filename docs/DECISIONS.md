@@ -54,6 +54,9 @@ React Three Fiber 9 的 peer 範圍為 React < 19.4，因此鎖定 `~19.3.1`。�
 ### A-014 動畫產生器的速度方向與目標姿態（已決定）
 為了呈現側滑、失速、尾滑、尾旋等「機頭方向與運動方向不同」的動作，配方新增 `velocity: keep | blend | world` 與 `toAttitude`。這屬於離線產生工具，不影響網站引擎；既有 11 個動畫輸出完全不變（以 `--check` 驗證）。
 
+### A-015 暫時公開部署預覽版（暫定）
+專案負責人要求在條目審核前先於 GitHub Pages 看到 100 個草稿，因此部署流程新增 `content: preview` 選項與 `ACA_DEPLOY_CONTENT` 變數。預覽版每頁顯示草稿警示、加上 `noindex` 與禁止爬取的 robots.txt；推送到 main 的預設部署仍是正式內容。後果：未審核的內容可被任何人看到；一旦有條目發布，應改回正式部署。
+
 ### A-011 Repository 使用 SHA-256 物件格式（已決定，限制）
 GitHub 上的 repository 以 SHA-256 建立，無法改回 SHA-1。`actions/checkout@v5` 無法取出 SHA-256 commit（錯誤：`couldn't find remote ref`），因此工作流程使用 `actions/checkout@v7`。本機需要支援 SHA-256 的較新版 Git；部分第三方整合工具可能尚不支援 SHA-256 repository。
 

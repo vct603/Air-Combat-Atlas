@@ -40,7 +40,16 @@ ACA_BASE_PATH=/Air-Combat-Atlas/ npm run build
 
 1. Repository **Settings → Pages → Source** 選 **GitHub Actions**（只需設定一次）。
 2. 合併到 `main` 後，`Deploy` 工作流程自動建置（只含 `published` 內容）並部署。
-3. 工作流程頁面會顯示網址；每次部署也保留 `site-<commit>` artifact 90 天。
+3. 工作流程頁面會顯示網址；每次部署也保留 `site-<內容模式>-<commit>` artifact 90 天。
+
+### 預覽部署（含草稿）
+
+正式部署只包含 `published` 條目。在條目通過審核之前，若想讓大家在網路上看到草稿：
+
+- **單次**：Actions → `Deploy` → **Run workflow**，`content` 選 `preview`。
+- **每次合併都部署預覽版**：在 Repository **Settings → Secrets and variables → Actions → Variables** 新增 `ACA_DEPLOY_CONTENT=preview`；刪除這個變數即恢復正式部署。
+
+預覽版每一頁都有「草稿、請勿引用」橫幅，並加上 `noindex` 讓搜尋引擎不收錄，但網址仍然公開，任何人都能看到未審核的內容。之後只要有條目發布，就應改回正式部署（決策紀錄 A-015）。
 
 ### 其他靜態主機
 
@@ -50,8 +59,8 @@ ACA_BASE_PATH=/Air-Combat-Atlas/ npm run build
 
 任選其一：
 
-1. **重新部署舊版本**：Actions → `Deploy` → **Run workflow**，在 `ref` 填入要回復的 commit SHA 或版本標籤。
-2. **使用保留的產物**：下載該次部署的 `site-<sha>` artifact 或 Release 中的站點壓縮檔，上傳到主機。
+1. **重新部署舊版本**：Actions → `Deploy` → **Run workflow**，在 `ref` 填入要回復的 commit SHA 或版本標籤（`content` 依需要選 `published` 或 `preview`）。
+2. **使用保留的產物**：下載該次部署的 `site-<內容模式>-<sha>` artifact 或 Release 中的站點壓縮檔，上傳到主機。
 3. **回復程式**：對有問題的合併建立 revert PR，合併後自動重新部署。
 
 回復後在 Issue 中記錄原因與處理經過。
