@@ -45,5 +45,8 @@ React Three Fiber 9 的 peer 範圍為 React < 19.4，因此鎖定 `~19.3.1`。�
 ### A-009 每個路由產生 index.html（已決定）
 為了讓任何靜態主機都能開啟深層連結（不需改寫規則），建置後為每個路由與已發布條目產生帶有標題與描述的 `index.html`，並以 `404.html` 作為備援。
 
+### A-011 Repository 使用 SHA-256 物件格式（已決定，限制）
+GitHub 上的 repository 以 SHA-256 建立，無法改回 SHA-1。`actions/checkout@v5` 無法取出 SHA-256 commit（錯誤：`couldn't find remote ref`），因此工作流程使用 `actions/checkout@v7`。本機需要支援 SHA-256 的較新版 Git；部分第三方整合工具可能尚不支援 SHA-256 repository。
+
 ### A-010 示範內容一律為草稿（已決定）
 本次建置的 12 個條目與 12 個名詞由 AI 協助起草，來源不完整，未經人工審核，因此全部維持 `draft`、`aiAssisted: true`，並在 `reviewNotes` 註明待辦。依規格，AI 文字不能取代來源，也不得把未完成事項標記為完成。

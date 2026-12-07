@@ -28,6 +28,11 @@ All notable changes to this project are documented here (Keep a Changelog, Seman
 - 內容驗證、縮圖產生、靜態部署路由腳本；單元測試與瀏覽器測試；CI、部署與發行工作流程；治理與交接文件。
   Content validation, thumbnail generation and static-route scripts; unit and browser tests; CI, deploy and release workflows; governance and handover documents.
 
+### 修正 Fixed
+
+- CI 與部署改用 `actions/checkout@v7` 等新版 actions：本 repository 為 SHA-256 格式，舊版 checkout 無法取出 commit。
+  Workflows use `actions/checkout@v7` (and current setup-node, upload-artifact, deploy-pages); older checkout cannot fetch SHA-256 commits.
+
 ### 已知限制 Known limitations
 
 - 所有示範條目皆為 **AI 協作草稿**（`draft`），尚未經人工審核，不會出現在正式網站。

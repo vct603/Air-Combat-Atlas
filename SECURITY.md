@@ -26,5 +26,5 @@ We aim to respond within 14 days; this is a volunteer project.
 
 ## 已知限制 Known limitations
 
-- GitHub Actions 目前以主版本標籤引用（例如 `actions/checkout@v5`），尚未固定到 commit SHA。
+- GitHub Actions 目前以主版本標籤引用（例如 `actions/checkout@v7`），尚未固定到 commit SHA。
 - 尚未設定 Content Security Policy 標頭（GitHub Pages 無法自訂標頭）；若改用可設定標頭的主機，建議加入 CSP。

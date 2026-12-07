@@ -72,6 +72,7 @@ ACA_BASE_PATH=/Air-Combat-Atlas/ npm run build
 
 | 症狀 | 可能原因與處理 |
 | --- | --- |
+| CI 在 checkout 步驟失敗：`couldn't find remote ref` | repository 是 SHA-256 格式，`actions/checkout` 需 v7 以上（DECISIONS A-011） |
 | CI 的內容驗證失敗 | 看 job summary 中的報告；`npm run validate` 在本機重現 |
 | `generate:animations --check` 失敗 | 配方變了但沒重新產生：`npm run generate:animations` 後提交 |
 | 縮圖產生失敗 | 需要 Playwright Chromium：`npx playwright install chromium`；沒有 GPU 時使用軟體 WebGL（腳本已設定） |
