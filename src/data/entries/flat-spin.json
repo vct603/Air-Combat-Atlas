@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "id": "flat-spin",
+  "slug": "flat-spin",
+  "name": {
+    "zh-TW": "水平尾旋",
+    "en": "Flat spin"
+  },
+  "aliases": [
+    "平尾旋",
+    "flat spin"
+  ],
+  "eras": [
+    "pre-ww2",
+    "modern"
+  ],
+  "categories": [
+    "aerobatics"
+  ],
+  "tags": [
+    "尾旋",
+    "spin",
+    "失速",
+    "stall"
+  ],
+  "description": {
+    "zh-TW": "水平尾旋是機頭接近水平、旋轉軸靠近飛機重心附近的尾旋型態。飛機像落葉般幾乎垂直地旋轉下降，旋轉速度通常較快，且往往比一般尾旋更難改出。",
+    "en": "A flat spin is a spin mode in which the nose is close to the horizon and the rotation axis passes near the aircraft's centre of gravity. The aircraft spins down almost vertically like a falling leaf, usually rotating faster, and is often harder to recover than a normal spin."
+  },
+  "history": {
+    "zh-TW": "",
+    "en": ""
+  },
+  "principles": {
+    "zh-TW": "當尾旋中的機頭抬高、攻角變得極大時，尾翅與方向舵可能被機身與水平尾翼遮蔽，控制面效能下降，使改出困難。重心位置、旋轉時的慣性力矩與發動機推力都會影響是否進入水平尾旋。部分特技機可以進入並改出水平尾旋，但許多飛機嚴格禁止。",
+    "en": "When the nose rises during a spin and the angle of attack becomes very large, the fin and rudder can be blanked by the fuselage and tailplane, so the controls lose effectiveness and recovery becomes difficult. The centre-of-gravity position, inertial moments in the rotation and engine thrust all affect whether a flat spin develops. Some aerobatic aircraft are cleared to enter and recover from flat spins; many aircraft prohibit them."
+  },
+  "thumbnail": {
+    "src": "thumbnails/flat-spin.webp",
+    "alt": {
+      "zh-TW": "水平尾旋的 3D 示意圖：機頭接近水平，飛機繞垂直軸快速旋轉並垂直下降。",
+      "en": "3D illustration of a flat spin: nose near the horizon, the aircraft rotates quickly about a vertical axis while dropping straight down."
+    }
+  },
+  "animation": {
+    "id": "flat-spin",
+    "thumbnailTime": 7.1
+  },
+  "aircraft": [
+    "generic-trainer",
+    "generic-prop",
+    "generic-jet"
+  ],
+  "annotations": [
+    {
+      "id": "flatten",
+      "start": 2.1,
+      "end": 4.8,
+      "text": {
+        "zh-TW": "失速後機頭抬高，轉為水平姿態旋轉",
+        "en": "After the stall the nose rises into a flat attitude"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "flat",
+      "start": 5.0,
+      "end": 9.3,
+      "text": {
+        "zh-TW": "旋轉軸靠近重心，幾乎垂直下降",
+        "en": "The axis passes near the CG; the descent is almost vertical"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "recovery",
+      "start": 9.5,
+      "end": 11.7,
+      "text": {
+        "zh-TW": "壓低機頭、停止旋轉",
+        "en": "Lower the nose and stop the rotation"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "pull-out",
+      "start": 11.9,
+      "end": 14.8,
+      "text": {
+        "zh-TW": "拉起改出",
+        "en": "Pull out"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    }
+  ],
+  "related": [
+    "spin",
+    "inverted-spin"
+  ],
+  "glossaryTerms": [
+    "stall",
+    "angle-of-attack",
+    "yaw"
+  ],
+  "references": [
+    {
+      "id": "faa-afh-8083-3c",
+      "author": "Federal Aviation Administration",
+      "title": "Airplane Flying Handbook (FAA-H-8083-3C)",
+      "year": 2021,
+      "publication": "U.S. Department of Transportation, Federal Aviation Administration",
+      "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/airplane_handbook",
+      "claim": "尾旋相關章節提及水平尾旋及其危險性（需核對頁次） / The spin material mentions flat spins and their hazards (page to be verified)"
+    }
+  ],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "animation",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "scripts/animation-recipes/flat-spin.json"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Rendered by scripts/generate-thumbnails.ts"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 FAA 手冊是否明確描述水平尾旋需核對。 年代分類為暫定，需內容審核者確認。"
+}

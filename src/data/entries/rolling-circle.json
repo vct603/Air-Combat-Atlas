@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "id": "rolling-circle",
+  "slug": "rolling-circle",
+  "name": {
+    "zh-TW": "滾轉圓周",
+    "en": "Rolling circle"
+  },
+  "aliases": [
+    "rolling turn",
+    "滾轉轉彎",
+    "滾轉盤旋"
+  ],
+  "eras": [
+    "cold-war",
+    "modern"
+  ],
+  "categories": [
+    "aerobatics"
+  ],
+  "tags": [
+    "滾轉",
+    "roll",
+    "轉彎",
+    "turn"
+  ],
+  "description": {
+    "zh-TW": "滾轉圓周是在完成 360° 水平轉彎的同時連續滾轉數圈的動作，例如一圈轉彎中滾轉四次。它要求滾轉與轉彎完全同步，被視為難度很高的精確動作。",
+    "en": "A rolling circle combines a 360° level turn with several continuous rolls — for example four rolls in one circle. Roll and turn must stay perfectly synchronised, so it is regarded as one of the most demanding precision figures."
+  },
+  "history": {
+    "zh-TW": "",
+    "en": ""
+  },
+  "principles": {
+    "zh-TW": "一般轉彎靠傾斜的升力轉向；滾轉圓周中坡度不斷變化，飛行員必須隨坡度切換以升降舵或方向舵提供轉向力：正飛時拉桿、側立時用方向舵、倒飛時推桿，才能讓航跡維持在同一個水平圓上。",
+    "en": "A normal turn uses tilted lift; in a rolling circle the bank keeps changing, so the pilot must keep switching between elevator and rudder to supply the turning force — pulling when upright, rudder in knife-edge, pushing when inverted — to keep the path on one level circle."
+  },
+  "thumbnail": {
+    "src": "thumbnails/rolling-circle.webp",
+    "alt": {
+      "zh-TW": "滾轉圓周的 3D 示意圖：飛機在一個水平圓上邊轉彎邊連續滾轉。",
+      "en": "3D illustration of a rolling circle: the aircraft rolls continuously while flying around a level circle."
+    }
+  },
+  "animation": {
+    "id": "rolling-circle",
+    "thumbnailTime": 6.0
+  },
+  "aircraft": [
+    "generic-prop",
+    "generic-trainer",
+    "generic-jet"
+  ],
+  "annotations": [
+    {
+      "id": "rolling",
+      "start": 2.1,
+      "end": 15.9,
+      "text": {
+        "zh-TW": "360° 水平轉彎中連續滾轉",
+        "en": "Rolling continuously through a 360° level turn"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    }
+  ],
+  "related": [
+    "steep-turn",
+    "aileron-roll",
+    "level-turn"
+  ],
+  "glossaryTerms": [
+    "roll",
+    "turn-rate-and-radius",
+    "bank-angle"
+  ],
+  "references": [
+    {
+      "id": "fai-aresti-catalogue",
+      "author": "Fédération Aéronautique Internationale (FAI), Aerobatics Commission (CIVA)",
+      "title": "Aresti Aerobatic Catalogue (FAI Aerobatics Catalogue)",
+      "year": null,
+      "publication": "FAI / CIVA; edition and figure numbers to be verified",
+      "claim": "競賽特技飛行動作目錄，收錄此類動作及其標記方式（版本與編號待核對） / Competition aerobatics catalogue that includes this figure family and its notation (edition and figure numbers to be verified)"
+    }
+  ],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "animation",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "scripts/animation-recipes/rolling-circle.json"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Rendered by scripts/generate-thumbnails.ts"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 年代分類為暫定，需內容審核者確認。"
+}

@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "snap-roll",
+  "slug": "snap-roll",
+  "name": {
+    "zh-TW": "急滾",
+    "en": "Snap roll"
+  },
+  "aliases": [
+    "flick roll",
+    "快滾",
+    "急速滾轉"
+  ],
+  "eras": [
+    "pre-ww2",
+    "modern"
+  ],
+  "categories": [
+    "aerobatics"
+  ],
+  "tags": [
+    "自轉",
+    "autorotation",
+    "滾轉",
+    "roll"
+  ],
+  "description": {
+    "zh-TW": "急滾是讓飛機在極短時間內快速滾轉一圈的動作。它不是靠副翼「轉」出來，而是刻意讓一側機翼比另一側更深地失速，使飛機進入類似水平尾旋的自轉。英國常稱為 flick roll。",
+    "en": "A snap roll is a very rapid full roll. Rather than being driven by the ailerons, it comes from deliberately stalling one wing more deeply than the other so the aircraft autorotates, much like a horizontal spin. In Britain it is often called a flick roll."
+  },
+  "history": {
+    "zh-TW": "",
+    "en": ""
+  },
+  "principles": {
+    "zh-TW": "急滾的基礎是失速與偏航的組合：突然帶桿使攻角超過臨界值，同時以方向舵造成偏航，使兩側機翼的升力差距擴大而自轉。它在原理上與尾旋相同，只是發生在接近水平的航跡上，並在一圈後立即改出。\n\n示意動畫把航跡簡化為直線，實際急滾會有短暫的航跡偏移。",
+    "en": "A snap roll combines a stall with yaw: an abrupt pitch input takes the angle of attack beyond the critical angle while rudder yaws the aircraft, so the two wings produce very different lift and the aircraft autorotates. In principle it is the same as a spin, flown on a roughly horizontal path and stopped after one rotation.\n\nThe animation simplifies the path to a straight line; a real snap roll briefly disturbs the flight path."
+  },
+  "thumbnail": {
+    "src": "thumbnails/snap-roll.webp",
+    "alt": {
+      "zh-TW": "急滾的 3D 示意圖：飛機在直線航跡上快速自轉一圈。",
+      "en": "3D illustration of a snap roll: the aircraft autorotates rapidly through one turn on a straight path."
+    }
+  },
+  "animation": {
+    "id": "snap-roll"
+  },
+  "aircraft": [
+    "generic-prop",
+    "generic-trainer",
+    "generic-jet"
+  ],
+  "annotations": [
+    {
+      "id": "snap",
+      "start": 2.1,
+      "end": 3.15,
+      "text": {
+        "zh-TW": "突然帶桿並偏航，一側機翼失速而快速自轉",
+        "en": "Abrupt pitch and yaw stall one wing and the aircraft autorotates"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "recover",
+      "start": 3.35,
+      "end": 6.1,
+      "text": {
+        "zh-TW": "一圈後立即停止自轉並恢復平飛",
+        "en": "The rotation is stopped after one turn"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    }
+  ],
+  "related": [
+    "spin",
+    "aileron-roll",
+    "avalanche"
+  ],
+  "glossaryTerms": [
+    "stall",
+    "angle-of-attack",
+    "yaw",
+    "roll"
+  ],
+  "references": [
+    {
+      "id": "fai-aresti-catalogue",
+      "author": "Fédération Aéronautique Internationale (FAI), Aerobatics Commission (CIVA)",
+      "title": "Aresti Aerobatic Catalogue (FAI Aerobatics Catalogue)",
+      "year": null,
+      "publication": "FAI / CIVA; edition and figure numbers to be verified",
+      "claim": "競賽特技飛行動作目錄，收錄此類動作及其標記方式（版本與編號待核對） / Competition aerobatics catalogue that includes this figure family and its notation (edition and figure numbers to be verified)"
+    }
+  ],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "animation",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "scripts/animation-recipes/snap-roll.json"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Rendered by scripts/generate-thumbnails.ts"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 年代分類為暫定，需內容審核者確認。"
+}

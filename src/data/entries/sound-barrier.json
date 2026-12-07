@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "id": "sound-barrier",
+  "slug": "sound-barrier",
+  "name": {
+    "zh-TW": "突破音障",
+    "en": "Breaking the sound barrier"
+  },
+  "aliases": [
+    "sound barrier",
+    "supersonic flight",
+    "超音速飛行",
+    "音障"
+  ],
+  "eras": [
+    "cold-war"
+  ],
+  "categories": [
+    "cold-war-history"
+  ],
+  "tags": [
+    "超音速",
+    "supersonic",
+    "馬赫",
+    "Mach"
+  ],
+  "description": {
+    "zh-TW": "音障是指飛機接近音速時阻力急遽增加、操縱出現異常的現象，早期曾被認為難以跨越。1947 年 10 月 14 日，查克·葉格駕駛貝爾 X-1 完成一般公認的首次有人駕駛水平超音速飛行。",
+    "en": "The \"sound barrier\" refers to the sharp rise in drag and the control problems that appear as an aircraft approaches the speed of sound, once thought hard to pass. On 14 October 1947 Chuck Yeager flew the Bell X-1 on what is generally recognised as the first crewed supersonic flight in level flight."
+  },
+  "history": {
+    "zh-TW": "X-1 由 B-29 母機空中投放，以火箭發動機加速；機身外形參考了步槍子彈。是否有更早的超音速飛行（例如俯衝中）仍有爭議，應並列可靠說法。",
+    "en": "The X-1 was air-launched from a B-29 mother ship and accelerated by a rocket engine; its fuselage shape was based on a rifle bullet. Claims of earlier supersonic flights, for example in dives, are disputed and should be presented side by side with reliable sources."
+  },
+  "principles": {
+    "zh-TW": "飛機接近音速時，機翼上方部分氣流先達到超音速並形成震波，造成震波阻力與氣流分離，壓力中心後移，可能導致機頭下沉或控制面失效。超音速時，壓力波無法傳到飛機前方，在飛機周圍形成錐形的震波（馬赫錐）。",
+    "en": "Near the speed of sound, part of the flow over the wing goes supersonic and forms shock waves, causing wave drag and flow separation; the centre of pressure moves aft, which can pitch the nose down or make controls ineffective. Above the speed of sound, pressure waves cannot travel ahead of the aircraft and pile up into a cone-shaped shock — the Mach cone."
+  },
+  "thumbnail": {
+    "src": "thumbnails/sound-barrier.svg",
+    "alt": {
+      "zh-TW": "突破音障的靜態圖解：超音速飛機後方的壓力波疊合成馬赫錐。",
+      "en": "Static illustration of supersonic flight: pressure waves behind a supersonic aircraft pile up into a Mach cone."
+    }
+  },
+  "animation": null,
+  "aircraft": [],
+  "annotations": [],
+  "related": [
+    "sonic-boom",
+    "area-rule",
+    "early-jet-aircraft"
+  ],
+  "glossaryTerms": [
+    "airspeed"
+  ],
+  "references": [
+    {
+      "id": "yeager-janos-1985",
+      "author": "Chuck Yeager and Leo Janos",
+      "title": "Yeager: An Autobiography",
+      "year": 1985,
+      "publication": "Bantam Books",
+      "claim": "葉格對 1947 年 X-1 超音速飛行的自述 / Yeager's own account of the 1947 X-1 supersonic flight"
+    }
+  ],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Original SVG illustration"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 較早超音速飛行的爭議需以不同來源並列。"
+}

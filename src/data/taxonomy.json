@@ -70,6 +70,17 @@
       }
     },
     {
+      "id": "ww1-history",
+      "label": {
+        "zh-TW": "一戰航空史",
+        "en": "WWI aviation history"
+      },
+      "description": {
+        "zh-TW": "第一次世界大戰相關的航空歷史。",
+        "en": "Aviation history related to the First World War."
+      }
+    },
+    {
       "id": "ww2-history",
       "label": {
         "zh-TW": "二戰航空史",

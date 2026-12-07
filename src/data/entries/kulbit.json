@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "id": "kulbit",
+  "slug": "kulbit",
+  "name": {
+    "zh-TW": "庫爾比特",
+    "en": "Kulbit"
+  },
+  "aliases": [
+    "Kulbit",
+    "筋斗翻滾",
+    "後空翻機動",
+    "somersault"
+  ],
+  "eras": [
+    "modern"
+  ],
+  "categories": [
+    "aerobatics",
+    "modern-concepts"
+  ],
+  "tags": [
+    "超機動",
+    "supermaneuverability",
+    "向量推力",
+    "thrust vectoring"
+  ],
+  "description": {
+    "zh-TW": "庫爾比特（俄語「翻筋斗」之意）是讓戰機在極小半徑內翻一整圈的失速後機動，看起來像飛機在原地做後空翻。它通常由具備向量推力的戰機在航展中展示。",
+    "en": "The kulbit (Russian for \"somersault\") is a post-stall maneuver in which a fighter flips through a full circle in a very small radius, looking like a backflip almost in place. It is usually shown at air shows by fighters with thrust vectoring."
+  },
+  "history": {
+    "zh-TW": "1990 年代起，俄羅斯具向量推力的蘇愷戰機在國際航展上展示這類動作。首次展示的機型、時間與飛行員需以可靠來源核對。",
+    "en": "From the 1990s Russian Sukhoi fighters with thrust vectoring showed this kind of maneuver at international air shows. The first aircraft, date and pilot need to be checked against reliable sources."
+  },
+  "principles": {
+    "zh-TW": "一般飛機在攻角超過臨界值後會失速，控制面也逐漸失效。向量推力讓發動機噴流可以偏轉，即使在失速後的低速、大攻角狀態，仍能直接產生俯仰力矩，使飛機繞重心翻轉。這屬於「超機動性」的展示。",
+    "en": "Ordinary aircraft stall beyond the critical angle of attack and their control surfaces lose effectiveness. Thrust vectoring deflects the engine exhaust, so even at low speed and very high angles of attack after the stall it can still produce a pitching moment that flips the aircraft about its centre of gravity — a display of supermaneuverability."
+  },
+  "thumbnail": {
+    "src": "thumbnails/kulbit.webp",
+    "alt": {
+      "zh-TW": "庫爾比特的 3D 示意圖：戰機在幾乎原地的位置翻轉一整圈。",
+      "en": "3D illustration of a kulbit: the fighter flips through a full circle almost in place."
+    }
+  },
+  "animation": {
+    "id": "kulbit",
+    "thumbnailTime": 3.6
+  },
+  "aircraft": [
+    "generic-jet"
+  ],
+  "annotations": [
+    {
+      "id": "somersault",
+      "start": 2.6,
+      "end": 5.4,
+      "text": {
+        "zh-TW": "以極小半徑翻一整圈",
+        "en": "A full somersault in a very small radius"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "exit",
+      "start": 5.6,
+      "end": 7.9,
+      "text": {
+        "zh-TW": "恢復原方向並加速",
+        "en": "Back on the original heading, accelerating"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    }
+  ],
+  "related": [
+    "pugachev-cobra",
+    "herbst-maneuver",
+    "supermaneuverability",
+    "thrust-vectoring"
+  ],
+  "glossaryTerms": [
+    "angle-of-attack",
+    "stall",
+    "pitch"
+  ],
+  "references": [],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "animation",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "scripts/animation-recipes/kulbit.json"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Rendered by scripts/generate-thumbnails.ts"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 需補充航展紀錄或技術文獻來源。 尚無可引用來源，需補充。"
+}

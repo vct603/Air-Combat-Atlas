@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "supermaneuverability",
+  "slug": "supermaneuverability",
+  "name": {
+    "zh-TW": "超機動性",
+    "en": "Supermaneuverability"
+  },
+  "aliases": [
+    "post-stall maneuverability",
+    "失速後機動性",
+    "PST"
+  ],
+  "eras": [
+    "cold-war",
+    "modern"
+  ],
+  "categories": [
+    "modern-concepts"
+  ],
+  "tags": [
+    "失速後",
+    "post-stall",
+    "向量推力",
+    "thrust vectoring"
+  ],
+  "description": {
+    "zh-TW": "超機動性是指飛機在超過臨界攻角（失速後）的狀態下，仍能受控地改變姿態與航向的能力。普加喬夫眼鏡蛇、庫爾比特與赫伯斯特機動都是常被提及的例子。",
+    "en": "Supermaneuverability is the ability to change attitude and direction under control beyond the critical angle of attack, in the post-stall regime. Pugachev's Cobra, the kulbit and the Herbst maneuver are often cited examples."
+  },
+  "history": {
+    "zh-TW": "德國工程師沃夫岡·赫伯斯特在 1970–80 年代提出以失速後機動能力設計戰機的概念；X-31 驗證機與蘇愷系列戰機的展示讓這個概念廣為人知。其實際價值至今仍有討論。",
+    "en": "The German engineer Wolfgang Herbst promoted designing fighters for post-stall maneuvering in the 1970s and 1980s; demonstrations by the X-31 and Sukhoi fighters made the idea widely known. Its practical value is still debated."
+  },
+  "principles": {
+    "zh-TW": "失速後機翼升力下降、控制面失效，一般飛機難以控制。超機動性需要足夠的推力重量比、能在大攻角下工作的發動機進氣，以及向量推力或特殊的氣動設計與飛控軟體。",
+    "en": "Beyond the stall, wing lift falls and control surfaces lose authority, so most aircraft become hard to control. Supermaneuverability needs a high thrust-to-weight ratio, engine intakes that work at high angles of attack, and thrust vectoring or special aerodynamic and flight-control design."
+  },
+  "thumbnail": {
+    "src": "thumbnails/supermaneuverability.svg",
+    "alt": {
+      "zh-TW": "超機動性的靜態圖解：戰機機頭抬到接近垂直，而運動方向仍接近水平。",
+      "en": "Static illustration of supermaneuverability: the fighter's nose points almost straight up while it still moves nearly horizontally."
+    }
+  },
+  "animation": null,
+  "aircraft": [],
+  "annotations": [],
+  "related": [
+    "thrust-vectoring",
+    "pugachev-cobra",
+    "kulbit",
+    "herbst-maneuver"
+  ],
+  "glossaryTerms": [
+    "angle-of-attack",
+    "stall"
+  ],
+  "references": [
+    {
+      "id": "herbst-1980",
+      "author": "W. B. Herbst",
+      "title": "Future Fighter Technologies",
+      "year": 1980,
+      "publication": "Journal of Aircraft, vol. 17, no. 8 (volume and pages to be verified)",
+      "claim": "提出失速後機動的戰機設計概念（卷期頁次需核對） / Proposes fighter design for post-stall maneuvering (volume and pages to be verified)"
+    }
+  ],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Original SVG illustration"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 「實際價值有爭議」的敘述需以不同立場的來源並列。"
+}

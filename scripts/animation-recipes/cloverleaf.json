@@ -1,0 +1,36 @@
+{
+  "id": "cloverleaf",
+  "groundClearance": 12,
+  "tracks": [
+    {
+      "id": "aircraft",
+      "segments": [
+        { "duration": 1.5, "speed": 30 },
+        { "duration": 1.15, "pitch": 90 },
+        { "duration": 1.0 },
+        { "duration": 2.3, "pitch": 180 },
+        { "duration": 1.0, "roll": 90, "ease": "smooth" },
+        { "duration": 1.15, "pitch": 90 },
+        { "duration": 0.6 },
+        { "duration": 1.15, "pitch": 90 },
+        { "duration": 1.0 },
+        { "duration": 2.3, "pitch": 180 },
+        { "duration": 1.0, "roll": 90, "ease": "smooth" },
+        { "duration": 1.15, "pitch": 90 },
+        { "duration": 0.6 },
+        { "duration": 1.15, "pitch": 90 },
+        { "duration": 1.0 },
+        { "duration": 2.3, "pitch": 180 },
+        { "duration": 1.0, "roll": 90, "ease": "smooth" },
+        { "duration": 1.15, "pitch": 90 },
+        { "duration": 0.6 },
+        { "duration": 1.15, "pitch": 90 },
+        { "duration": 1.0 },
+        { "duration": 2.3, "pitch": 180 },
+        { "duration": 1.0, "roll": 90, "ease": "smooth" },
+        { "duration": 1.15, "pitch": 90 },
+        { "duration": 0.6 }
+      ]
+    }
+  ]
+}

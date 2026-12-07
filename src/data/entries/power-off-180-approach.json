@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "id": "power-off-180-approach",
+  "slug": "power-off-180-approach",
+  "name": {
+    "zh-TW": "無動力 180° 精準進場",
+    "en": "Power-off 180° accuracy approach"
+  },
+  "aliases": [
+    "power-off 180",
+    "power-off accuracy approach",
+    "180 度無動力進場"
+  ],
+  "eras": [
+    "modern"
+  ],
+  "categories": [
+    "basic-flight"
+  ],
+  "tags": [
+    "進場",
+    "approach",
+    "落地",
+    "landing"
+  ],
+  "description": {
+    "zh-TW": "無動力 180° 精準進場是在順風邊與預定著陸點平行處收油門，以滑翔方式轉彎 180° 進場，並在指定點附近接地的訓練。它模擬發動機失效時判斷滑翔距離的能力。",
+    "en": "The power-off 180° accuracy approach starts on the downwind leg abeam a chosen landing spot: power is reduced to idle, and the aircraft glides through a 180° turn to land on or close to that spot. It practises judging gliding distance as after an engine failure."
+  },
+  "history": {
+    "zh-TW": "",
+    "en": ""
+  },
+  "principles": {
+    "zh-TW": "無動力時，飛機的滑翔比決定能飛多遠。飛行員以轉彎時機、航線寬度與阻力裝置調整滑翔路徑，而不能靠增加推力修正。示意動畫不含風的影響。",
+    "en": "Without power, the glide ratio determines how far the aircraft can go. The pilot manages the glide path by the timing of the turn, the pattern width and drag devices rather than by adding power. The animation does not include wind."
+  },
+  "thumbnail": {
+    "src": "thumbnails/power-off-180-approach.webp",
+    "alt": {
+      "zh-TW": "無動力 180° 進場的 3D 示意圖：順風邊收油門後滑翔轉彎 180°，對準跑道落地。",
+      "en": "3D illustration of a power-off 180° approach: power off on downwind, a gliding 180° turn and a landing on the runway."
+    }
+  },
+  "animation": {
+    "id": "power-off-180-approach",
+    "thumbnailTime": 6.0
+  },
+  "aircraft": [
+    "generic-trainer",
+    "generic-prop",
+    "generic-jet"
+  ],
+  "annotations": [
+    {
+      "id": "abeam",
+      "start": 0.1,
+      "end": 2.9,
+      "text": {
+        "zh-TW": "在順風邊與著陸點平行處收油門",
+        "en": "Power off abeam the landing spot on downwind"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "glide-turn",
+      "start": 3.1,
+      "end": 10.1,
+      "text": {
+        "zh-TW": "無動力滑翔轉彎 180°",
+        "en": "A gliding 180° turn"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "land",
+      "start": 10.3,
+      "end": 15.9,
+      "text": {
+        "zh-TW": "對準跑道，在指定點附近接地",
+        "en": "Line up and touch down near the spot"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    }
+  ],
+  "related": [
+    "traffic-pattern",
+    "steep-spiral",
+    "soft-field-landing"
+  ],
+  "glossaryTerms": [
+    "airspeed",
+    "bank-angle"
+  ],
+  "references": [
+    {
+      "id": "faa-afh-8083-3c",
+      "author": "Federal Aviation Administration",
+      "title": "Airplane Flying Handbook (FAA-H-8083-3C)",
+      "year": 2021,
+      "publication": "U.S. Department of Transportation, Federal Aviation Administration",
+      "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/airplane_handbook",
+      "claim": "說明無動力精準進場的訓練目的 / Describes the purpose of power-off accuracy approaches"
+    }
+  ],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "animation",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "scripts/animation-recipes/power-off-180-approach.json"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Rendered by scripts/generate-thumbnails.ts"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 此條目為補足缺口而新增的候選項目，請審核者確認收錄必要性。 示意動畫未模擬風的影響。 本站只作一般說明，不提供操作程序；學飛請依核准教材與教官指導。"
+}

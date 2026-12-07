@@ -1,0 +1,18 @@
+{
+  "id": "wingover",
+  "groundClearance": 14,
+  "tracks": [
+    {
+      "id": "aircraft",
+      "segments": [
+        { "duration": 2, "speed": 30 },
+        { "duration": 1.2, "pitch": 30, "ease": "smooth", "speedTo": 26 },
+        { "duration": 2.6, "toAttitude": { "heading": 60, "pitch": 25, "roll": 60 }, "ease": "smooth", "speedTo": 16 },
+        { "duration": 2.0, "toAttitude": { "heading": 120, "pitch": -20, "roll": 70 }, "ease": "smooth", "speedTo": 18 },
+        { "duration": 2.6, "toAttitude": { "heading": 180, "pitch": -25, "roll": 0 }, "ease": "smooth", "speedTo": 28 },
+        { "duration": 1.2, "pitch": 25, "ease": "smooth" },
+        { "duration": 1.5 }
+      ]
+    }
+  ]
+}

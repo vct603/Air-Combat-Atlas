@@ -1,0 +1,16 @@
+{
+  "id": "descent",
+  "groundClearance": 15,
+  "tracks": [
+    {
+      "id": "aircraft",
+      "segments": [
+        { "duration": 2, "speed": 26 },
+        { "duration": 1.2, "pitch": -9, "ease": "smooth", "speedTo": 28 },
+        { "duration": 6 },
+        { "duration": 1.2, "pitch": 9, "ease": "smooth", "speedTo": 26 },
+        { "duration": 2 }
+      ]
+    }
+  ]
+}

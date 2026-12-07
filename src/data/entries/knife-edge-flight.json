@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "id": "knife-edge-flight",
+  "slug": "knife-edge-flight",
+  "name": {
+    "zh-TW": "刀鋒飛行",
+    "en": "Knife-edge flight"
+  },
+  "aliases": [
+    "knife edge",
+    "刀刃飛行",
+    "側立飛行"
+  ],
+  "eras": [
+    "modern"
+  ],
+  "categories": [
+    "aerobatics"
+  ],
+  "tags": [
+    "側滑",
+    "sideslip",
+    "方向舵",
+    "rudder"
+  ],
+  "description": {
+    "zh-TW": "刀鋒飛行是飛機滾轉至約 90° 坡度、機翼與地面垂直，仍沿直線維持高度飛行的動作。此時機翼幾乎不提供向上的升力，需要靠機身側面與方向舵撐住飛機。",
+    "en": "In knife-edge flight the aircraft is rolled to about 90° of bank, wings vertical, yet keeps flying straight and holds its height. The wings provide almost no upward lift, so the fuselage side and the rudder must hold the aircraft up."
+  },
+  "history": {
+    "zh-TW": "",
+    "en": ""
+  },
+  "principles": {
+    "zh-TW": "坡度 90° 時，機翼升力是水平方向，無法抵抗重力。飛行員以大量方向舵讓機頭稍微朝上，使氣流以一個角度吹向機身側面，產生向上的側向力；同時常需要副翼與升降舵修正交叉耦合。並非所有飛機都有足夠的方向舵或機身側面積維持刀鋒飛行。",
+    "en": "At 90° of bank the wing's lift is horizontal and cannot oppose gravity. The pilot uses a large rudder input to point the nose slightly up so the air meets the fuselage side at an angle and produces an upward side force, usually with aileron and elevator to correct cross-coupling. Not every aircraft has enough rudder or side area to sustain knife-edge flight."
+  },
+  "thumbnail": {
+    "src": "thumbnails/knife-edge-flight.webp",
+    "alt": {
+      "zh-TW": "刀鋒飛行的 3D 示意圖：飛機側立 90° 沿直線飛行。",
+      "en": "3D illustration of knife-edge flight: the aircraft flies straight with its wings vertical."
+    }
+  },
+  "animation": {
+    "id": "knife-edge-flight",
+    "thumbnailTime": 5.0
+  },
+  "aircraft": [
+    "generic-prop",
+    "generic-trainer",
+    "generic-jet"
+  ],
+  "annotations": [
+    {
+      "id": "roll-in",
+      "start": 2.1,
+      "end": 3.1,
+      "text": {
+        "zh-TW": "滾轉至 90° 坡度",
+        "en": "Roll to 90° of bank"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "knife-edge",
+      "start": 3.3,
+      "end": 6.7,
+      "text": {
+        "zh-TW": "方向舵撐住機頭，機身側面提供向上的力",
+        "en": "Rudder holds the nose up; the fuselage side supplies lift"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "roll-out",
+      "start": 7.5,
+      "end": 10.5,
+      "text": {
+        "zh-TW": "滾回水平",
+        "en": "Roll back to level"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    }
+  ],
+  "related": [
+    "point-roll",
+    "slow-roll",
+    "sideslip"
+  ],
+  "glossaryTerms": [
+    "yaw",
+    "bank-angle",
+    "lift"
+  ],
+  "references": [],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "animation",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "scripts/animation-recipes/knife-edge-flight.json"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Rendered by scripts/generate-thumbnails.ts"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 競賽目錄是否以獨立動作收錄刀鋒飛行需查證。 尚無可引用來源，需補充。"
+}

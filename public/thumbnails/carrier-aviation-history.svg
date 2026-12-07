@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480" role="img" aria-labelledby="title">
+  <title id="title">Aircraft carrier deck — static illustration</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e6edf3"/><stop offset="1" stop-color="#d4dee8"/></linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#c3cfdb" stroke-width="1"/></pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="context-stroke"/></marker>
+    <path id="jet" d="M0,-30 L4,-22 L4,-6 L30,4 L30,9 L4,6 L3,20 L12,26 L12,30 L0,28 L-12,30 L-12,26 L-3,20 L-4,6 L-30,9 L-30,4 L-4,-6 L-4,-22 Z"/>
+    <path id="biplane" d="M-3,-26 L3,-26 L3,-14 L32,-14 L32,-3 L3,-3 L3,18 L12,18 L12,25 L-12,25 L-12,18 L-3,18 L-3,-3 L-32,-3 L-32,-14 L-3,-14 Z"/>
+    <path id="bomber" d="M-4,-32 L4,-32 L5,-8 L44,-2 L44,4 L5,4 L4,24 L15,28 L15,33 L-15,33 L-15,28 L-4,24 L-5,4 L-44,4 L-44,-2 L-5,-8 Z M-30,-9 h7 v10 h-7 Z M-17,-10 h7 v10 h-7 Z M10,-10 h7 v10 h-7 Z M23,-9 h7 v10 h-7 Z"/>
+    <path id="side" d="M-46,2 L-40,-5 L-10,-8 L6,-9 L30,-6 L44,-1 L46,2 L30,5 L-36,6 Z M-42,-5 L-50,-22 L-40,-22 L-30,-7 Z M-6,4 L18,4 L-14,16 L-26,16 Z"/>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg)"/>
+  <rect width="640" height="480" fill="url(#grid)" opacity="0.6"/>
+  <rect x="0" y="0" width="640" height="480" fill="#7ea6c8" opacity="0.35"/>
+  <path d="M140 140 L560 140 L600 200 L560 260 L140 260 L110 200 Z" fill="#9aa5b1" stroke="#33404d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+  <rect x="430" y="104" width="70" height="36" rx="4" fill="#6c7884" stroke="#33404d" stroke-width="2"/>
+  <path d="M170 150 V250" fill="none" stroke="#f2f2e9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+  <path d="M190 150 V250" fill="none" stroke="#f2f2e9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+  <path d="M210 150 V250" fill="none" stroke="#f2f2e9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+  <path d="M150 200 H560" fill="none" stroke="#f2f2e9" stroke-width="2" stroke-dasharray="12 10" opacity="0.8"/>
+  <path d="M20 200 H130" fill="none" stroke="#0b6bcb" stroke-width="3" stroke-dasharray="6 6" opacity="0.7" marker-end="url(#arrow)"/>
+  <use href="#jet" transform="translate(70 200) rotate(90) scale(0.9)" fill="#f7f9fb" stroke="#0b6bcb" stroke-width="2.22" stroke-linejoin="round"/>
+  <use href="#jet" transform="translate(380 200) rotate(90) scale(0.8)" fill="#f7f9fb" stroke="#0b6bcb" stroke-width="2.50" stroke-linejoin="round" opacity="0.85"/>
+  <use href="#jet" transform="translate(470 220) rotate(90) scale(0.8)" fill="#f7f9fb" stroke="#0b6bcb" stroke-width="2.50" stroke-linejoin="round" opacity="0.85"/>
+</svg>

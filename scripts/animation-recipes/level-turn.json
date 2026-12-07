@@ -1,0 +1,16 @@
+{
+  "id": "level-turn",
+  "groundClearance": 25,
+  "tracks": [
+    {
+      "id": "aircraft",
+      "segments": [
+        { "duration": 2, "speed": 26 },
+        { "duration": 1.2, "roll": 25, "ease": "smooth" },
+        { "duration": 9, "turn": 180 },
+        { "duration": 1.2, "roll": -25, "ease": "smooth" },
+        { "duration": 2 }
+      ]
+    }
+  ]
+}

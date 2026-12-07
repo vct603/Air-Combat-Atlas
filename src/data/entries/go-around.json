@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "id": "go-around",
+  "slug": "go-around",
+  "name": {
+    "zh-TW": "重飛",
+    "en": "Go-around"
+  },
+  "aliases": [
+    "rejected landing",
+    "balked landing",
+    "復飛",
+    "中止落地"
+  ],
+  "eras": [
+    "modern"
+  ],
+  "categories": [
+    "basic-flight"
+  ],
+  "tags": [
+    "進場",
+    "approach",
+    "安全",
+    "safety"
+  ],
+  "description": {
+    "zh-TW": "重飛是在進場或落地過程中放棄落地，加大推力爬升重新進入航線。遇到不穩定進場、跑道上有障礙或其他狀況時，及早決定重飛是重要的安全觀念。",
+    "en": "A go-around abandons the landing during the approach or flare: the pilot applies power, climbs away and re-enters the pattern. Deciding early to go around — for an unstable approach, an obstructed runway or other problems — is a key safety habit."
+  },
+  "history": {
+    "zh-TW": "",
+    "en": ""
+  },
+  "principles": {
+    "zh-TW": "重飛時飛機處於低速、低高度、阻力裝置放下的狀態，推力增加會帶來明顯的抬頭力矩與方向偏移，必須控制好姿態，先建立正爬升，再依序收起阻力裝置。具體程序依機型而定。",
+    "en": "At the start of a go-around the aircraft is slow, low and in a high-drag configuration; adding power produces a strong nose-up moment and yaw that must be controlled. The aircraft is established in a positive climb before drag devices are retracted in sequence; exact procedures depend on the type."
+  },
+  "thumbnail": {
+    "src": "thumbnails/go-around.webp",
+    "alt": {
+      "zh-TW": "重飛的 3D 示意圖：進場下降中拉起機頭，轉為爬升離開。",
+      "en": "3D illustration of a go-around: during the approach descent the nose rises and the aircraft climbs away."
+    }
+  },
+  "animation": {
+    "id": "go-around",
+    "thumbnailTime": 4.5
+  },
+  "aircraft": [
+    "generic-trainer",
+    "generic-prop",
+    "generic-jet"
+  ],
+  "annotations": [
+    {
+      "id": "approach",
+      "start": 0.1,
+      "end": 3.9,
+      "text": {
+        "zh-TW": "進場下降中決定重飛",
+        "en": "Decide to go around during the approach"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "pitch-up",
+      "start": 4.1,
+      "end": 5.4,
+      "text": {
+        "zh-TW": "加大推力並抬起機頭",
+        "en": "Apply power and raise the nose"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "climb",
+      "start": 5.6,
+      "end": 12.4,
+      "text": {
+        "zh-TW": "建立正爬升，重新進入航線",
+        "en": "Establish a positive climb and rejoin the pattern"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    }
+  ],
+  "related": [
+    "traffic-pattern",
+    "climb",
+    "crosswind-landing"
+  ],
+  "glossaryTerms": [
+    "pitch",
+    "airspeed"
+  ],
+  "references": [
+    {
+      "id": "faa-afh-8083-3c",
+      "author": "Federal Aviation Administration",
+      "title": "Airplane Flying Handbook (FAA-H-8083-3C)",
+      "year": 2021,
+      "publication": "U.S. Department of Transportation, Federal Aviation Administration",
+      "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/airplane_handbook",
+      "claim": "說明重飛（中止落地）的時機與一般要點 / Describes when to go around and its general considerations"
+    }
+  ],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "animation",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "scripts/animation-recipes/go-around.json"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Rendered by scripts/generate-thumbnails.ts"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 本站只作一般說明，不提供操作程序；學飛請依核准教材與教官指導。"
+}

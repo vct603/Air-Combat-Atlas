@@ -1,0 +1,17 @@
+{
+  "id": "spiral-dive",
+  "groundClearance": 15,
+  "tracks": [
+    {
+      "id": "aircraft",
+      "segments": [
+        { "duration": 2, "speed": 24 },
+        { "duration": 2.0, "toAttitude": { "heading": 40, "pitch": -12, "roll": 50 }, "ease": "smooth" },
+        { "duration": 6, "turn": 540, "speedTo": 40 },
+        { "duration": 1.4, "toAttitude": { "heading": 600, "pitch": -12, "roll": 0 }, "ease": "smooth" },
+        { "duration": 1.6, "pitch": 12, "ease": "smooth", "speedTo": 30 },
+        { "duration": 2 }
+      ]
+    }
+  ]
+}

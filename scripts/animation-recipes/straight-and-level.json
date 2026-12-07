@@ -1,0 +1,12 @@
+{
+  "id": "straight-and-level",
+  "groundClearance": 25,
+  "tracks": [
+    {
+      "id": "aircraft",
+      "segments": [
+        { "duration": 10, "speed": 26 }
+      ]
+    }
+  ]
+}

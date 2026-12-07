@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "wasp-pilots",
+  "slug": "wasp-pilots",
+  "name": {
+    "zh-TW": "女子空軍勤務飛行員",
+    "en": "Women Airforce Service Pilots (WASP)"
+  },
+  "aliases": [
+    "WASP",
+    "WASPs",
+    "女子航空勤務飛行員"
+  ],
+  "eras": [
+    "ww2"
+  ],
+  "categories": [
+    "ww2-history"
+  ],
+  "tags": [
+    "女性飛行員",
+    "women aviators",
+    "轉場飛行",
+    "ferrying"
+  ],
+  "description": {
+    "zh-TW": "女子空軍勤務飛行員（WASP）是二戰期間美國的女性民間飛行員組織，負責轉場運送軍機、拖靶、試飛與訓練支援等任務，讓更多男性飛行員能投入作戰。",
+    "en": "The Women Airforce Service Pilots (WASP) were American civilian women pilots in the Second World War who ferried military aircraft, towed targets, flight-tested aircraft and supported training, freeing more male pilots for combat."
+  },
+  "history": {
+    "zh-TW": "WASP 於 1943 年由賈桂琳·考克蘭（Jacqueline Cochran）主持的訓練計畫與南希·哈克尼斯·洛夫（Nancy Harkness Love）的女子轉場中隊合併而成，有一千多名女性完成訓練，38 人殉職。組織於 1944 年 12 月解散；成員直到 1977 年才獲承認退伍軍人身分，2009 年獲頒國會金質獎章。",
+    "en": "The WASP was formed in 1943 by merging the training programme led by Jacqueline Cochran with Nancy Harkness Love's women's ferrying squadron. More than a thousand women completed training and 38 died in service. The organisation was disbanded in December 1944; members were recognised as veterans only in 1977 and received the Congressional Gold Medal in 2009."
+  },
+  "principles": {
+    "zh-TW": "轉場飛行要求飛行員快速適應各種機型與天氣，從訓練機到重型轟炸機都可能駕駛。這些任務的組織方式也展示了後勤飛行對空中力量的重要性。",
+    "en": "Ferrying required pilots to adapt quickly to many aircraft types and weather, flying anything from trainers to heavy bombers. The way these duties were organised also shows how important logistical flying is to air power."
+  },
+  "thumbnail": {
+    "src": "thumbnails/wasp-pilots.svg",
+    "alt": {
+      "zh-TW": "WASP 的靜態圖解：機場之間的轉場航線與飛機，右下角為飛行徽章。",
+      "en": "Static illustration of WASP: ferry routes and aircraft between airfields, with pilot wings in the corner."
+    }
+  },
+  "animation": null,
+  "aircraft": [],
+  "annotations": [],
+  "related": [
+    "air-transport-auxiliary"
+  ],
+  "glossaryTerms": [],
+  "references": [
+    {
+      "id": "merryman-1998",
+      "author": "Molly Merryman",
+      "title": "Clipped Wings: The Rise and Fall of the Women Airforce Service Pilots (WASPs) of World War II",
+      "year": 1998,
+      "publication": "New York University Press",
+      "claim": "WASP 的成立、任務與解散的歷史研究 / A history of the WASP's creation, service and disbandment"
+    }
+  ],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Original SVG illustration"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 人數等數據需以來源核對。"
+}

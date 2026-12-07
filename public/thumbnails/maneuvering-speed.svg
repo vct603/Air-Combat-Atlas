@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480" role="img" aria-labelledby="title">
+  <title id="title">Airspeed indicator with maneuvering speed mark — static illustration</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e6edf3"/><stop offset="1" stop-color="#d4dee8"/></linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#c3cfdb" stroke-width="1"/></pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="context-stroke"/></marker>
+    <path id="jet" d="M0,-30 L4,-22 L4,-6 L30,4 L30,9 L4,6 L3,20 L12,26 L12,30 L0,28 L-12,30 L-12,26 L-3,20 L-4,6 L-30,9 L-30,4 L-4,-6 L-4,-22 Z"/>
+    <path id="biplane" d="M-3,-26 L3,-26 L3,-14 L32,-14 L32,-3 L3,-3 L3,18 L12,18 L12,25 L-12,25 L-12,18 L-3,18 L-3,-3 L-32,-3 L-32,-14 L-3,-14 Z"/>
+    <path id="bomber" d="M-4,-32 L4,-32 L5,-8 L44,-2 L44,4 L5,4 L4,24 L15,28 L15,33 L-15,33 L-15,28 L-4,24 L-5,4 L-44,4 L-44,-2 L-5,-8 Z M-30,-9 h7 v10 h-7 Z M-17,-10 h7 v10 h-7 Z M10,-10 h7 v10 h-7 Z M23,-9 h7 v10 h-7 Z"/>
+    <path id="side" d="M-46,2 L-40,-5 L-10,-8 L6,-9 L30,-6 L44,-1 L46,2 L30,5 L-36,6 Z M-42,-5 L-50,-22 L-40,-22 L-30,-7 Z M-6,4 L18,4 L-14,16 L-26,16 Z"/>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg)"/>
+  <rect width="640" height="480" fill="url(#grid)" opacity="0.6"/>
+  <circle cx="320" cy="240" r="170" fill="#f7f9fb" stroke="#33404d" stroke-width="6"/>
+  <path d="M190.1 315.0 A150 150 0 0 1 395.0 110.1" fill="none" stroke="#9aa5b1" stroke-width="10"/>
+  <path d="M182.1 264.3 A140 140 0 0 1 451.6 192.1" fill="none" stroke="#009e73" stroke-width="12"/>
+  <path d="M451.6 192.1 A140 140 0 0 1 427.2 330.0" fill="none" stroke="#e69f00" stroke-width="12"/>
+  <path d="M446 346 L416 320" fill="none" stroke="#c0392b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+  <path d="M177 322 L190 315" fill="none" stroke="#33404d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+  <path d="M159 274 L173 271" fill="none" stroke="#33404d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+  <path d="M156 223 L171 224" fill="none" stroke="#33404d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+  <path d="M169 173 L183 179" fill="none" stroke="#33404d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+  <path d="M197 130 L209 140" fill="none" stroke="#33404d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+  <path d="M237 97 L245 110" fill="none" stroke="#33404d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+  <path d="M286 79 L289 93" fill="none" stroke="#33404d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+  <path d="M337 76 L336 91" fill="none" stroke="#33404d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+  <path d="M387 89 L381 103" fill="none" stroke="#33404d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+  <path d="M430 117 L420 129" fill="none" stroke="#33404d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+  <path d="M463 157 L450 165" fill="none" stroke="#33404d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+  <path d="M481 206 L467 209" fill="none" stroke="#33404d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+  <path d="M484 257 L469 256" fill="none" stroke="#33404d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+  <path d="M471 307 L457 301" fill="none" stroke="#33404d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+  <path d="M443 350 L431 340" fill="none" stroke="#33404d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+  <path d="M381 73 l-10 -14 h20 Z" transform="rotate(380 381 73)" fill="#d55e00"/>
+  <path d="M320 240 L361 127" fill="none" stroke="#d55e00" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+  <circle cx="320" cy="240" r="12" fill="#33404d"/>
+</svg>

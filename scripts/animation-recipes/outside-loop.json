@@ -1,0 +1,14 @@
+{
+  "id": "outside-loop",
+  "groundClearance": 12,
+  "tracks": [
+    {
+      "id": "aircraft",
+      "segments": [
+        { "duration": 2, "speed": 30 },
+        { "duration": 9, "pitch": -360 },
+        { "duration": 2 }
+      ]
+    }
+  ]
+}

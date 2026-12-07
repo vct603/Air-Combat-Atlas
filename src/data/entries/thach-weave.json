@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "id": "thach-weave",
+  "slug": "thach-weave",
+  "name": {
+    "zh-TW": "薩奇剪",
+    "en": "Thach weave"
+  },
+  "aliases": [
+    "beam defense position",
+    "Thach weave",
+    "薩奇交叉"
+  ],
+  "eras": [
+    "ww2"
+  ],
+  "categories": [
+    "ww2-history",
+    "formation"
+  ],
+  "tags": [
+    "雙機",
+    "pair",
+    "海軍航空",
+    "naval aviation"
+  ],
+  "description": {
+    "zh-TW": "薩奇剪是二戰初期美國海軍飛行員約翰·薩奇（John S. \"Jimmy\" Thach）構想的雙機（或雙小隊）互相掩護方式：兩機並排飛行，必要時相互交叉轉向，使從背後接近的敵機暴露在另一架的前方。",
+    "en": "The Thach weave was a mutual-support technique devised early in the Second World War by US Navy aviator John S. \"Jimmy\" Thach: two aircraft (or two sections) flew side by side and, when necessary, turned across each other so that an enemy approaching one from behind was brought in front of the other."
+  },
+  "history": {
+    "zh-TW": "薩奇在 1941 年以火柴棒在桌上推演構想，原稱「橫向防禦位置」（beam defense position）。1942 年 6 月中途島海戰時首次在實戰中使用，之後在美國海軍廣泛流傳。細節需以來源核對。",
+    "en": "Thach worked out the idea in 1941 using matchsticks on a table, originally calling it the \"beam defense position\". It was first used in combat at the Battle of Midway in June 1942 and spread widely through the US Navy. Details need checking against sources."
+  },
+  "principles": {
+    "zh-TW": "其核心概念是「互相掩護」：單架飛機難以同時看顧後方，兩架飛機保持足夠橫向間距，就能彼此觀察對方後方的空域。本條目只介紹這個概念的歷史，不提供戰術指引。",
+    "en": "The core idea is mutual support: a single aircraft cannot watch its own tail, but two aircraft with enough lateral spacing can each watch the airspace behind the other. This entry covers only the history of the idea, not tactical guidance."
+  },
+  "thumbnail": {
+    "src": "thumbnails/thach-weave.svg",
+    "alt": {
+      "zh-TW": "薩奇剪的靜態圖解：兩架並排的飛機，其航跡以虛線交叉編織。",
+      "en": "Static illustration of the Thach weave: two aircraft side by side, their dashed paths weaving across each other."
+    }
+  },
+  "animation": null,
+  "aircraft": [],
+  "annotations": [],
+  "related": [
+    "finger-four",
+    "loose-deuce",
+    "carrier-aviation-history"
+  ],
+  "glossaryTerms": [],
+  "references": [
+    {
+      "id": "lundstrom-1984",
+      "author": "John B. Lundstrom",
+      "title": "The First Team: Pacific Naval Air Combat from Pearl Harbor to Midway",
+      "year": 1984,
+      "publication": "Naval Institute Press",
+      "claim": "記述薩奇構想此方式及其在 1942 年的首次使用 / Describes Thach devising the weave and its first use in 1942"
+    }
+  ],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Original SVG illustration"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 涉及戰鬥史：內容維持在歷史敘述層次，不提供戰術或作戰指引；需兩位審核者確認。"
+}

@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "id": "high-altitude-flight",
+  "slug": "high-altitude-flight",
+  "name": {
+    "zh-TW": "高空飛行",
+    "en": "High-altitude flight"
+  },
+  "aliases": [
+    "high altitude operations",
+    "高空作業",
+    "高空飛行生理"
+  ],
+  "eras": [
+    "ww2",
+    "cold-war",
+    "modern"
+  ],
+  "categories": [
+    "basic-flight",
+    "cold-war-history"
+  ],
+  "tags": [
+    "缺氧",
+    "hypoxia",
+    "增壓",
+    "pressurization"
+  ],
+  "description": {
+    "zh-TW": "高空飛行面對空氣稀薄、氣溫低與氣壓低的環境：人體容易缺氧，飛機需要增壓座艙或供氧設備，發動機與機翼的性能也會改變。",
+    "en": "High-altitude flight means thin, cold, low-pressure air: people become hypoxic, aircraft need pressurised cabins or supplemental oxygen, and engine and wing performance change."
+  },
+  "history": {
+    "zh-TW": "二戰時期的高空轟炸與偵察使增壓座艙與供氧技術快速發展；冷戰時期的高空偵察機把飛行高度推向更高，飛行員需要穿著壓力衣。相關機型與年代需以來源核對。",
+    "en": "High-altitude bombing and reconnaissance in the Second World War drove rapid progress in pressurisation and oxygen equipment; Cold War reconnaissance aircraft flew higher still, with pilots in pressure suits. Aircraft and dates need checking against sources."
+  },
+  "principles": {
+    "zh-TW": "高度增加時氧氣分壓下降，人體會出現判斷力下降等缺氧症狀，且常不易自覺；「有效意識時間」隨高度增加而急遽縮短。座艙增壓讓客艙維持在較低的「座艙高度」，一旦失壓就需要緊急下降。",
+    "en": "As altitude increases, the partial pressure of oxygen falls and hypoxia impairs judgement, often without the person noticing; the \"time of useful consciousness\" shrinks rapidly with height. Pressurisation keeps the cabin at a lower \"cabin altitude\", and a loss of pressure calls for an emergency descent."
+  },
+  "thumbnail": {
+    "src": "thumbnails/high-altitude-flight.svg",
+    "alt": {
+      "zh-TW": "高空飛行的靜態圖解：由淺到深的大氣分層中，飛機在高空拖曳凝結尾。",
+      "en": "Static illustration of high-altitude flight: an aircraft trailing a contrail high in atmospheric layers that darken with height."
+    }
+  },
+  "animation": null,
+  "aircraft": [],
+  "annotations": [],
+  "related": [
+    "emergency-descent",
+    "sound-barrier"
+  ],
+  "glossaryTerms": [],
+  "references": [
+    {
+      "id": "faa-phak-8083-25c",
+      "author": "Federal Aviation Administration",
+      "title": "Pilot's Handbook of Aeronautical Knowledge (FAA-H-8083-25C)",
+      "year": 2023,
+      "publication": "U.S. Department of Transportation, Federal Aviation Administration",
+      "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak",
+      "claim": "說明高空缺氧與座艙增壓 / Explains hypoxia at altitude and cabin pressurisation"
+    }
+  ],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Original SVG illustration"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 歷史段落需補來源。"
+}

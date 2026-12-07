@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "aerial-refueling",
+  "slug": "aerial-refueling",
+  "name": {
+    "zh-TW": "空中加油",
+    "en": "Aerial refueling"
+  },
+  "aliases": [
+    "air-to-air refueling",
+    "inflight refueling",
+    "AAR",
+    "空中受油"
+  ],
+  "eras": [
+    "pre-ww2",
+    "cold-war",
+    "modern"
+  ],
+  "categories": [
+    "cold-war-history",
+    "modern-concepts"
+  ],
+  "tags": [
+    "加油機",
+    "tanker",
+    "航程",
+    "range"
+  ],
+  "description": {
+    "zh-TW": "空中加油是由加油機在飛行中把燃料輸送給另一架飛機，以延長航程或滯空時間。主要有「伸縮管」（flying boom）與「軟管錐套」（probe and drogue）兩種方式。",
+    "en": "Aerial refueling transfers fuel from a tanker to another aircraft in flight, extending range or endurance. The two main systems are the flying boom and the probe-and-drogue."
+  },
+  "history": {
+    "zh-TW": "1923 年美國陸軍航空隊以兩架 DH-4B 完成早期的空中加油試驗；1929 年「問號號」以多次空中加油創下滯空紀錄。軟管錐套由英國的 Flight Refuelling 公司發展，伸縮管則由波音在 1950 年代前後發展。",
+    "en": "In 1923 the US Army Air Service made early air-to-air refueling trials with two DH-4B aircraft; in 1929 the \"Question Mark\" set an endurance record using repeated refueling. The probe-and-drogue system was developed by Britain's Flight Refuelling company, and the flying boom by Boeing around the 1950s."
+  },
+  "principles": {
+    "zh-TW": "兩架飛機必須以相同速度、高度與航向保持近距離編隊。伸縮管由加油機上的操作員把管子插入受油機的受油口；軟管錐套則由受油機飛行員把受油探管插入拖曳的錐套。",
+    "en": "The two aircraft must hold close formation at the same speed, height and heading. With a flying boom, an operator on the tanker steers the boom into the receiver's receptacle; with probe and drogue, the receiver pilot flies a probe into a trailing basket."
+  },
+  "thumbnail": {
+    "src": "thumbnails/aerial-refueling.svg",
+    "alt": {
+      "zh-TW": "空中加油的靜態圖解：大型加油機以伸縮管連接後方的受油機。",
+      "en": "Static illustration of aerial refueling: a large tanker connected by a flying boom to a receiver behind it."
+    }
+  },
+  "animation": null,
+  "aircraft": [],
+  "annotations": [],
+  "related": [
+    "berlin-airlift",
+    "missing-man-formation"
+  ],
+  "glossaryTerms": [
+    "airspeed"
+  ],
+  "references": [
+    {
+      "id": "smith-1998",
+      "author": "Richard K. Smith",
+      "title": "Seventy-Five Years of Inflight Refueling: Highlights, 1923–1998",
+      "year": 1998,
+      "publication": "Air Force History and Museums Program",
+      "claim": "記述 1923 年以來空中加油的發展里程碑 / Milestones of inflight refueling since 1923"
+    }
+  ],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Original SVG illustration"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。"
+}

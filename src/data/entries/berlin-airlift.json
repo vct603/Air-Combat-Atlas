@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "id": "berlin-airlift",
+  "slug": "berlin-airlift",
+  "name": {
+    "zh-TW": "柏林空運",
+    "en": "Berlin Airlift"
+  },
+  "aliases": [
+    "Operation Vittles",
+    "Operation Plainfare",
+    "柏林空橋",
+    "Luftbrücke"
+  ],
+  "eras": [
+    "cold-war"
+  ],
+  "categories": [
+    "cold-war-history"
+  ],
+  "tags": [
+    "運輸機",
+    "transport",
+    "人道救援",
+    "humanitarian"
+  ],
+  "description": {
+    "zh-TW": "柏林空運是 1948–1949 年蘇聯封鎖西柏林的陸路與水路交通後，美、英等國以運輸機持續運送糧食、燃料與物資給西柏林居民的大規模空運行動。",
+    "en": "The Berlin Airlift (1948–1949) was the large-scale operation in which the United States, Britain and their partners flew food, fuel and supplies to West Berlin after the Soviet Union blockaded the city's road, rail and canal routes."
+  },
+  "history": {
+    "zh-TW": "封鎖於 1948 年 6 月開始，1949 年 5 月解除，空運一直持續到同年 9 月。美方代號「糧秣行動」（Operation Vittles），英方為「平原補給行動」（Operation Plainfare）；運輸機經由三條空中走廊飛往滕珀爾霍夫、加圖等機場，總運量超過兩百萬噸。美國飛行員蓋爾·哈爾佛森向孩童空投糖果，被稱為「糖果轟炸機」。",
+    "en": "The blockade began in June 1948 and was lifted in May 1949, but flights continued until September 1949. The US called it Operation Vittles and Britain Operation Plainfare; aircraft flew three air corridors to Tempelhof, Gatow and other airfields, delivering more than two million tons in total. The American pilot Gail Halvorsen dropped sweets to children and became known as the \"Candy Bomber\"."
+  },
+  "principles": {
+    "zh-TW": "空運的關鍵是流量管理：運輸機以固定高度與間隔在走廊中排隊飛行，若無法落地就直接返航、不再盤旋等待，以維持穩定的起降節奏。這套作法影響了後來的空中交通管理與大規模空運。",
+    "en": "The key was flow management: transports flew the corridors at fixed heights and intervals, and an aircraft that could not land returned to base rather than holding, keeping a steady landing rate. The approach influenced later air traffic management and large airlifts."
+  },
+  "thumbnail": {
+    "src": "thumbnails/berlin-airlift.svg",
+    "alt": {
+      "zh-TW": "柏林空運的靜態圖解：三條空中走廊上的運輸機匯集到一座城市。",
+      "en": "Static illustration of the Berlin Airlift: transport aircraft on three air corridors converging on a city."
+    }
+  },
+  "animation": null,
+  "aircraft": [],
+  "annotations": [],
+  "related": [
+    "aerial-refueling",
+    "trail-formation"
+  ],
+  "glossaryTerms": [],
+  "references": [
+    {
+      "id": "miller-2000",
+      "author": "Roger G. Miller",
+      "title": "To Save a City: The Berlin Airlift, 1948–1949",
+      "year": 2000,
+      "publication": "Texas A&M University Press",
+      "claim": "美國空軍史觀點的柏林空運完整記述 / A full account of the Berlin Airlift from the US Air Force history programme"
+    },
+    {
+      "id": "cherny-2008",
+      "author": "Andrei Cherny",
+      "title": "The Candy Bombers: The Untold Story of the Berlin Airlift and America's Finest Hour",
+      "year": 2008,
+      "publication": "G. P. Putnam's Sons",
+      "claim": "記述柏林空運與「糖果轟炸機」的故事 / Narrative history of the airlift including the \"Candy Bomber\""
+    }
+  ],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Original SVG illustration"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 總運量等數據需以來源核對。"
+}

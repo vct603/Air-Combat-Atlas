@@ -1,0 +1,58 @@
+{
+  "id": "bomb-burst",
+  "groundClearance": 15,
+  "tracks": [
+    {
+      "id": "lead",
+      "label": {"zh-TW": "1 號機", "en": "Lead"},
+      "start": {"position": [0, 0, 0]},
+      "segments": [
+        { "duration": 2.5, "speed": 28 },
+        { "duration": 1.6, "pitch": 90, "ease": "smooth" },
+        { "duration": 1.4 },
+        { "duration": 0.9 },
+        { "duration": 2.6, "pitch": 120, "speedTo": 24 },
+        { "duration": 2 }
+      ]
+    },
+    {
+      "id": "left",
+      "label": {"zh-TW": "2 號機", "en": "Left wing"},
+      "start": {"position": [-9, -1, 7]},
+      "segments": [
+        { "duration": 2.5, "speed": 28 },
+        { "duration": 1.6, "pitch": 90, "ease": "smooth" },
+        { "duration": 1.4 },
+        { "duration": 0.9, "roll": -90, "ease": "smooth" },
+        { "duration": 2.6, "pitch": 120, "speedTo": 24 },
+        { "duration": 2 }
+      ]
+    },
+    {
+      "id": "right",
+      "label": {"zh-TW": "3 號機", "en": "Right wing"},
+      "start": {"position": [9, -1, 7]},
+      "segments": [
+        { "duration": 2.5, "speed": 28 },
+        { "duration": 1.6, "pitch": 90, "ease": "smooth" },
+        { "duration": 1.4 },
+        { "duration": 0.9, "roll": 90, "ease": "smooth" },
+        { "duration": 2.6, "pitch": 120, "speedTo": 24 },
+        { "duration": 2 }
+      ]
+    },
+    {
+      "id": "slot",
+      "label": {"zh-TW": "4 號機", "en": "Slot"},
+      "start": {"position": [0, -2, 14]},
+      "segments": [
+        { "duration": 2.5, "speed": 28 },
+        { "duration": 1.6, "pitch": 90, "ease": "smooth" },
+        { "duration": 1.4 },
+        { "duration": 0.9, "roll": 180, "ease": "smooth" },
+        { "duration": 2.6, "pitch": 120, "speedTo": 24 },
+        { "duration": 2 }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "id": "low-observability",
+  "slug": "low-observability",
+  "name": {
+    "zh-TW": "低可偵測性（匿蹤）",
+    "en": "Low observability (stealth)"
+  },
+  "aliases": [
+    "stealth",
+    "匿蹤技術",
+    "隱形技術",
+    "LO"
+  ],
+  "eras": [
+    "cold-war",
+    "modern"
+  ],
+  "categories": [
+    "modern-concepts"
+  ],
+  "tags": [
+    "雷達",
+    "radar",
+    "設計",
+    "design"
+  ],
+  "description": {
+    "zh-TW": "低可偵測性（俗稱匿蹤）是降低飛機被雷達、紅外線、聲音與目視偵測距離的設計方法。最廣為人知的是以外形與材料降低雷達回波。",
+    "en": "Low observability (\"stealth\") is the design discipline of reducing the distance at which an aircraft can be detected by radar, infrared, sound and sight. The best-known part is reducing radar returns through shaping and materials."
+  },
+  "history": {
+    "zh-TW": "美國的 Have Blue 驗證機於 1977 年試飛，發展出 F-117；之後的 B-2 與 F-22 等機型採用了不同的低可偵測設計。細節需以來源核對。",
+    "en": "The US Have Blue demonstrator flew in 1977 and led to the F-117; later aircraft such as the B-2 and F-22 used different low-observable designs. Details need checking against sources."
+  },
+  "principles": {
+    "zh-TW": "雷達接收的是被目標反射回來的能量。把機身表面設計成把能量反射到少數方向而不是回到雷達，並使用吸收雷達波的材料，就能縮小雷達截面積。低可偵測性只是延後被偵測，而非完全看不見。",
+    "en": "Radar detects energy reflected back from a target. Shaping the surfaces to reflect energy into a few directions away from the radar, and using radar-absorbent materials, reduces the radar cross-section. Low observability delays detection; it does not make an aircraft invisible."
+  },
+  "thumbnail": {
+    "src": "thumbnails/low-observability.svg",
+    "alt": {
+      "zh-TW": "低可偵測性的靜態圖解：多面體外形的飛機把入射的雷達波反射到其他方向。",
+      "en": "Static illustration of low observability: a faceted aircraft reflects incoming radar waves away in other directions."
+    }
+  },
+  "animation": null,
+  "aircraft": [],
+  "annotations": [],
+  "related": [
+    "area-rule",
+    "fly-by-wire"
+  ],
+  "glossaryTerms": [],
+  "references": [
+    {
+      "id": "aronstein-piccirillo-1997",
+      "author": "David C. Aronstein and Albert C. Piccirillo",
+      "title": "Have Blue and the F-117A: Evolution of the 'Stealth Fighter'",
+      "year": 1997,
+      "publication": "American Institute of Aeronautics and Astronautics",
+      "claim": "記述 Have Blue 與 F-117A 的發展歷程 / History of the Have Blue and F-117A development"
+    }
+  ],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Original SVG illustration"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。"
+}

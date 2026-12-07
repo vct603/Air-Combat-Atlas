@@ -1,0 +1,16 @@
+{
+  "id": "steep-spiral",
+  "groundClearance": 15,
+  "tracks": [
+    {
+      "id": "aircraft",
+      "segments": [
+        { "duration": 2, "speed": 22 },
+        { "duration": 1.2, "roll": 45, "pitch": -6, "ease": "smooth" },
+        { "duration": 12, "turn": 1080 },
+        { "duration": 1.2, "roll": -45, "pitch": 6, "ease": "smooth" },
+        { "duration": 2 }
+      ]
+    }
+  ]
+}

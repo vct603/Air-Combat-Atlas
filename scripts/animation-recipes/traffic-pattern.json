@@ -1,0 +1,30 @@
+{
+  "id": "traffic-pattern",
+  "groundClearance": 3,
+  "tracks": [
+    {
+      "id": "aircraft",
+      "segments": [
+        { "duration": 3, "speed": 1, "speedTo": 20 },
+        { "duration": 1.0, "pitch": 8, "ease": "smooth" },
+        { "duration": 4.5 },
+        { "duration": 2.2, "toAttitude": { "heading": -45.0, "pitch": 6, "roll": -20 }, "ease": "linear" },
+        { "duration": 2.2, "toAttitude": { "heading": -90, "pitch": 6, "roll": 0 }, "ease": "linear" },
+        { "duration": 2.5 },
+        { "duration": 0.8, "pitch": -6, "ease": "smooth" },
+        { "duration": 2.2, "toAttitude": { "heading": -135.0, "pitch": 0, "roll": -20 }, "ease": "linear" },
+        { "duration": 2.2, "toAttitude": { "heading": -180, "pitch": 0, "roll": 0 }, "ease": "linear" },
+        { "duration": 7 },
+        { "duration": 1.0, "pitch": -4, "ease": "smooth" },
+        { "duration": 2.2, "toAttitude": { "heading": -225.0, "pitch": -4, "roll": -20 }, "ease": "linear" },
+        { "duration": 2.2, "toAttitude": { "heading": -270, "pitch": -4, "roll": 0 }, "ease": "linear" },
+        { "duration": 3.3 },
+        { "duration": 2.2, "toAttitude": { "heading": -315.0, "pitch": -4, "roll": -20 }, "ease": "linear" },
+        { "duration": 2.2, "toAttitude": { "heading": -360, "pitch": -4, "roll": 0 }, "ease": "linear" },
+        { "duration": 3 },
+        { "duration": 1.6, "toAttitude": { "heading": 0, "pitch": 3, "roll": 0 }, "ease": "smooth", "velocity": "world", "direction": [0, -0.02, -1], "speedTo": 14 },
+        { "duration": 2.5, "toAttitude": { "heading": 0, "pitch": 0, "roll": 0 }, "ease": "smooth", "velocity": "world", "direction": [0, 0, -1], "speedTo": 2 }
+      ]
+    }
+  ]
+}

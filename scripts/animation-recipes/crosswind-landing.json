@@ -1,0 +1,16 @@
+{
+  "id": "crosswind-landing",
+  "groundClearance": 3,
+  "tracks": [
+    {
+      "id": "aircraft",
+      "start": {"heading": -14, "pitch": -3},
+      "segments": [
+        { "duration": 4, "speed": 22, "velocity": "world", "direction": [0, -0.06, -1] },
+        { "duration": 1.6, "toAttitude": { "heading": 0, "pitch": -1, "roll": -8 }, "ease": "smooth", "velocity": "world", "direction": [0, -0.05, -1], "speedTo": 19 },
+        { "duration": 1.6, "toAttitude": { "heading": 0, "pitch": 4, "roll": -3 }, "ease": "smooth", "velocity": "world", "direction": [0, -0.02, -1], "speedTo": 16 },
+        { "duration": 3, "toAttitude": { "heading": 0, "pitch": 0, "roll": 0 }, "ease": "smooth", "velocity": "world", "direction": [0, 0, -1], "speedTo": 3 }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "id": "chain-home",
+  "slug": "chain-home",
+  "name": {
+    "zh-TW": "本土鏈雷達",
+    "en": "Chain Home radar"
+  },
+  "aliases": [
+    "Chain Home",
+    "CH radar",
+    "本土鏈",
+    "鏈式本土雷達"
+  ],
+  "eras": [
+    "pre-ww2",
+    "ww2"
+  ],
+  "categories": [
+    "ww2-history"
+  ],
+  "tags": [
+    "雷達",
+    "radar",
+    "防空",
+    "air defence"
+  ],
+  "description": {
+    "zh-TW": "本土鏈是二戰前夕英國沿海岸建立的早期預警雷達網，能在敵機越過海峽前偵測其距離、方位與大約高度，是不列顛空戰中英國防空系統的「眼睛」。",
+    "en": "Chain Home was the early-warning radar network Britain built along its coast just before the Second World War. It could detect the range, bearing and approximate height of aircraft before they crossed the Channel, acting as the \"eyes\" of Britain's air defence in the Battle of Britain."
+  },
+  "history": {
+    "zh-TW": "1935 年羅伯特·沃森-瓦特（Robert Watson-Watt）團隊的實驗證明可以用無線電波偵測飛機，之後英國迅速建設沿海雷達站，以高大的發射與接收天線塔為特徵。建站數量與完成時間需以來源核對。",
+    "en": "In 1935 experiments by Robert Watson-Watt's team showed that aircraft could be detected by radio waves; Britain then rapidly built coastal stations recognisable by their tall transmitting and receiving towers. The number of stations and completion dates need checking against sources."
+  },
+  "principles": {
+    "zh-TW": "發射站送出無線電脈衝，遇到飛機後反射回來；從回波的時間差可以算出距離，從不同天線的訊號強弱比較可以估計方位與高度。本土鏈的波長較長、精度有限，因此需要與目視觀測哨和指揮系統結合。",
+    "en": "The station transmitted radio pulses that reflected off aircraft; the time delay of the echo gave the range, and comparing signal strengths on different aerials gave estimates of bearing and height. With its long wavelength Chain Home was relatively imprecise, so it was combined with visual observers and a command system."
+  },
+  "thumbnail": {
+    "src": "thumbnails/chain-home.svg",
+    "alt": {
+      "zh-TW": "本土鏈雷達的靜態圖解：海岸上的高大天線塔向外發射無線電波，遠方有來襲的飛機。",
+      "en": "Static illustration of Chain Home: tall towers on the coast send out radio waves towards distant incoming aircraft."
+    }
+  },
+  "animation": null,
+  "aircraft": [],
+  "annotations": [],
+  "related": [
+    "dowding-system",
+    "battle-of-britain"
+  ],
+  "glossaryTerms": [],
+  "references": [
+    {
+      "id": "bungay-2000",
+      "author": "Stephen Bungay",
+      "title": "The Most Dangerous Enemy: A History of the Battle of Britain",
+      "year": 2000,
+      "publication": "Aurum Press",
+      "claim": "說明雷達在英國防空系統與不列顛空戰中的角色 / Explains radar's role in Britain's air defence and the Battle of Britain"
+    }
+  ],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Original SVG illustration"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 涉及戰鬥史：內容維持在歷史敘述層次，不提供戰術或作戰指引；需兩位審核者確認。"
+}

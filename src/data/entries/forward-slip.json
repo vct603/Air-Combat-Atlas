@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "id": "forward-slip",
+  "slug": "forward-slip",
+  "name": {
+    "zh-TW": "前滑",
+    "en": "Forward slip"
+  },
+  "aliases": [
+    "slip",
+    "前側滑",
+    "側滑下降"
+  ],
+  "eras": [
+    "modern"
+  ],
+  "categories": [
+    "basic-flight"
+  ],
+  "tags": [
+    "進場",
+    "approach",
+    "側滑",
+    "slip"
+  ],
+  "description": {
+    "zh-TW": "前滑是在不增加速度的情況下加大下降率的方法：一側機翼放低，同時反向踩方向舵，讓機頭偏離航跡方向，機身側面迎風增加阻力。常用於沒有襟翼或進場偏高時。",
+    "en": "A forward slip steepens the descent without gaining speed: one wing is lowered while opposite rudder yaws the nose away from the flight path, so the fuselage side meets the airflow and adds drag. It is used when flaps are unavailable or the approach is too high."
+  },
+  "history": {
+    "zh-TW": "",
+    "en": ""
+  },
+  "principles": {
+    "zh-TW": "交叉操縱使飛機以側面迎著氣流飛行，阻力大增，在相同空速下的下降角因此變陡。前滑時機頭不對準航跡，與機頭對準跑道的「側滑」用途不同。各機型對帶襟翼前滑可能有限制。",
+    "en": "Crossed controls make the aircraft fly partly sideways, greatly increasing drag and steepening the descent at the same airspeed. In a forward slip the nose does not point along the path, unlike a sideslip in which the nose stays aligned with the runway. Some aircraft restrict slipping with flaps extended."
+  },
+  "thumbnail": {
+    "src": "thumbnails/forward-slip.webp",
+    "alt": {
+      "zh-TW": "前滑的 3D 示意圖：飛機一側機翼放低、機頭偏向一側，以較陡角度下降。",
+      "en": "3D illustration of a forward slip: one wing low and the nose yawed aside, the aircraft descends more steeply."
+    }
+  },
+  "animation": {
+    "id": "forward-slip",
+    "thumbnailTime": 5.4
+  },
+  "aircraft": [
+    "generic-trainer",
+    "generic-prop",
+    "generic-jet"
+  ],
+  "annotations": [
+    {
+      "id": "cross-controls",
+      "start": 2.1,
+      "end": 3.3,
+      "text": {
+        "zh-TW": "一側機翼放低、反向踩舵",
+        "en": "Lower one wing with opposite rudder"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "slip",
+      "start": 3.5,
+      "end": 7.3,
+      "text": {
+        "zh-TW": "機頭偏離航跡，以較陡角度下降",
+        "en": "Nose off the path, descending more steeply"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "recover",
+      "start": 7.5,
+      "end": 10.7,
+      "text": {
+        "zh-TW": "回正，恢復正常下降",
+        "en": "Straighten out to a normal descent"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    }
+  ],
+  "related": [
+    "sideslip",
+    "crosswind-landing",
+    "descent"
+  ],
+  "glossaryTerms": [
+    "yaw",
+    "bank-angle",
+    "coordinated-flight"
+  ],
+  "references": [
+    {
+      "id": "faa-afh-8083-3c",
+      "author": "Federal Aviation Administration",
+      "title": "Airplane Flying Handbook (FAA-H-8083-3C)",
+      "year": 2021,
+      "publication": "U.S. Department of Transportation, Federal Aviation Administration",
+      "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/airplane_handbook",
+      "claim": "說明前滑與側滑的差異與用途 / Describes forward slips and sideslips and their uses"
+    }
+  ],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "animation",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "scripts/animation-recipes/forward-slip.json"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Rendered by scripts/generate-thumbnails.ts"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 本站只作一般說明，不提供操作程序；學飛請依核准教材與教官指導。"
+}

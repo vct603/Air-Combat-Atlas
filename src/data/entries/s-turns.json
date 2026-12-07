@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "s-turns",
+  "slug": "s-turns",
+  "name": {
+    "zh-TW": "S 形轉彎",
+    "en": "S-turns"
+  },
+  "aliases": [
+    "S-turns across a road",
+    "S 轉",
+    "S 型轉彎"
+  ],
+  "eras": [
+    "modern"
+  ],
+  "categories": [
+    "basic-flight"
+  ],
+  "tags": [
+    "地面參考機動",
+    "ground reference maneuver"
+  ],
+  "description": {
+    "zh-TW": "S 形轉彎是以地面上一條直線（如道路）為參考，在兩側各飛一個大小相同的半圓，連起來像字母 S。每次越過參考線時機翼正好水平，然後反向壓坡度。",
+    "en": "S-turns use a straight line on the ground, such as a road, as a reference: the aircraft flies equal half circles on either side, together forming an S. The wings are level exactly as the aircraft crosses the line, then the bank is reversed."
+  },
+  "history": {
+    "zh-TW": "",
+    "en": ""
+  },
+  "principles": {
+    "zh-TW": "和繞點轉彎相同，有風時需依地速變化調整坡度，才能讓兩個半圓大小相同。示意動畫不含風的影響。",
+    "en": "As with turns around a point, the bank must vary with groundspeed in a wind so the two half circles match. The animation does not include wind."
+  },
+  "thumbnail": {
+    "src": "thumbnails/s-turns.webp",
+    "alt": {
+      "zh-TW": "S 形轉彎的 3D 示意圖：兩個方向相反、大小相同的半圓相連。",
+      "en": "3D illustration of S-turns: two equal half circles in opposite directions joined together."
+    }
+  },
+  "animation": {
+    "id": "s-turns",
+    "thumbnailTime": 6.0
+  },
+  "aircraft": [
+    "generic-trainer",
+    "generic-prop",
+    "generic-jet"
+  ],
+  "annotations": [
+    {
+      "id": "first-half",
+      "start": 2.1,
+      "end": 8.9,
+      "text": {
+        "zh-TW": "在參考線一側飛半圓",
+        "en": "A half circle on one side of the reference line"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "reverse",
+      "start": 9.1,
+      "end": 10.5,
+      "text": {
+        "zh-TW": "越過參考線時反轉坡度",
+        "en": "Reverse the bank crossing the line"
+      },
+      "anchor": {
+        "type": "path",
+        "track": "aircraft",
+        "time": 9.8
+      }
+    },
+    {
+      "id": "second-half",
+      "start": 10.7,
+      "end": 19.5,
+      "text": {
+        "zh-TW": "在另一側完成另一個半圓",
+        "en": "The other half circle on the opposite side"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    }
+  ],
+  "related": [
+    "turns-around-a-point",
+    "rectangular-course",
+    "eights-on-pylons"
+  ],
+  "glossaryTerms": [
+    "bank-angle",
+    "coordinated-flight"
+  ],
+  "references": [
+    {
+      "id": "faa-afh-8083-3c",
+      "author": "Federal Aviation Administration",
+      "title": "Airplane Flying Handbook (FAA-H-8083-3C)",
+      "year": 2021,
+      "publication": "U.S. Department of Transportation, Federal Aviation Administration",
+      "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/airplane_handbook",
+      "claim": "說明 S 形轉彎與風的修正 / Describes S-turns and wind correction"
+    }
+  ],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "animation",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "scripts/animation-recipes/s-turns.json"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Rendered by scripts/generate-thumbnails.ts"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 示意動畫未模擬風的影響。 本站只作一般說明，不提供操作程序；學飛請依核准教材與教官指導。"
+}

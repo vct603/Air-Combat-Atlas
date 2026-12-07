@@ -1,0 +1,14 @@
+{
+  "id": "rolling-circle",
+  "groundClearance": 25,
+  "tracks": [
+    {
+      "id": "aircraft",
+      "segments": [
+        { "duration": 2, "speed": 26 },
+        { "duration": 14, "turn": 360, "roll": 1440 },
+        { "duration": 2 }
+      ]
+    }
+  ]
+}

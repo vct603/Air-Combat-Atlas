@@ -1,0 +1,16 @@
+{
+  "id": "climb",
+  "groundClearance": 15,
+  "tracks": [
+    {
+      "id": "aircraft",
+      "segments": [
+        { "duration": 2, "speed": 28 },
+        { "duration": 1.2, "pitch": 14, "ease": "smooth", "speedTo": 24 },
+        { "duration": 6 },
+        { "duration": 1.2, "pitch": -14, "ease": "smooth", "speedTo": 27 },
+        { "duration": 2 }
+      ]
+    }
+  ]
+}

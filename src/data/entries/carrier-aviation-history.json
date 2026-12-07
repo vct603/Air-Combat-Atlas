@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "carrier-aviation-history",
+  "slug": "carrier-aviation-history",
+  "name": {
+    "zh-TW": "航艦航空發展",
+    "en": "Carrier aviation history"
+  },
+  "aliases": [
+    "naval aviation",
+    "aircraft carrier",
+    "航空母艦發展",
+    "艦載航空"
+  ],
+  "eras": [
+    "pre-ww2",
+    "ww2"
+  ],
+  "categories": [
+    "ww2-history"
+  ],
+  "tags": [
+    "航空母艦",
+    "aircraft carrier",
+    "海軍航空",
+    "naval aviation"
+  ],
+  "description": {
+    "zh-TW": "航艦航空是讓飛機從海上的艦艇起飛與降落的技術與作戰方式。從早期在巡洋艦上搭建的臨時甲板，發展到全通甲板的航空母艦，並在二戰太平洋戰場成為海戰的主角。",
+    "en": "Carrier aviation is the technology and practice of operating aircraft from ships at sea. It grew from temporary platforms built on cruisers to flush-deck aircraft carriers, which became the centre of naval warfare in the Pacific in the Second World War."
+  },
+  "history": {
+    "zh-TW": "1910 年尤金·伊利（Eugene Ely）首次從美艦伯明罕號起飛，1911 年在賓夕法尼亞號上降落。英國的百眼巨人號（HMS Argus）是早期的全通甲板航艦；1922 年日本的鳳翔號與美國的蘭利號陸續服役。1942 年的珊瑚海與中途島海戰是由航艦艦載機決定勝負的著名例子。",
+    "en": "In 1910 Eugene Ely flew off USS Birmingham, and in 1911 he landed on USS Pennsylvania. Britain's HMS Argus was an early flush-deck carrier; in 1922 Japan's Hōshō and the US Langley entered service. The battles of the Coral Sea and Midway in 1942 are famous examples decided by carrier aircraft."
+  },
+  "principles": {
+    "zh-TW": "甲板長度有限，因此需要攔阻索讓飛機在短距離內停下，並以逆風航行、後來加上彈射器縮短起飛距離。艦載機也需要強化起落架與可摺疊機翼。",
+    "en": "With a short deck, arresting wires stop landing aircraft quickly, while steaming into the wind — and later catapults — shorten takeoffs. Carrier aircraft also need strengthened landing gear and folding wings."
+  },
+  "thumbnail": {
+    "src": "thumbnails/carrier-aviation-history.svg",
+    "alt": {
+      "zh-TW": "航艦航空的靜態圖解：俯視的航空母艦甲板、艦島與攔阻索，一架飛機正在進場。",
+      "en": "Static illustration of carrier aviation: a carrier deck seen from above with its island and arresting wires, an aircraft on approach."
+    }
+  },
+  "animation": null,
+  "aircraft": [],
+  "annotations": [],
+  "related": [
+    "thach-weave",
+    "topgun-history"
+  ],
+  "glossaryTerms": [],
+  "references": [
+    {
+      "id": "friedman-1983",
+      "author": "Norman Friedman",
+      "title": "U.S. Aircraft Carriers: An Illustrated Design History",
+      "year": 1983,
+      "publication": "Naval Institute Press",
+      "claim": "美國航空母艦的設計發展史 / Design history of US aircraft carriers"
+    },
+    {
+      "id": "lundstrom-1984",
+      "author": "John B. Lundstrom",
+      "title": "The First Team: Pacific Naval Air Combat from Pearl Harbor to Midway",
+      "year": 1984,
+      "publication": "Naval Institute Press",
+      "claim": "記述 1941–1942 年太平洋航艦航空作戰 / Account of Pacific carrier air operations in 1941–1942"
+    }
+  ],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Original SVG illustration"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 各艦服役年份需以來源核對；海戰敘述需維持歷史層次。"
+}

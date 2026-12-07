@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "id": "tailslide",
+  "slug": "tailslide",
+  "name": {
+    "zh-TW": "尾滑",
+    "en": "Tailslide"
+  },
+  "aliases": [
+    "tail slide",
+    "鐘形機動",
+    "Bell maneuver",
+    "鐘式機動",
+    "Kolokol"
+  ],
+  "eras": [
+    "cold-war",
+    "modern"
+  ],
+  "categories": [
+    "aerobatics"
+  ],
+  "tags": [
+    "垂直機動",
+    "vertical",
+    "低速",
+    "low speed"
+  ],
+  "description": {
+    "zh-TW": "尾滑是在垂直爬升中讓速度降到零，飛機短暫向後滑落，接著機頭翻下轉為俯衝再改出的動作。俄羅斯航展中以噴射機表演的「鐘形機動」（Kolokol）屬於同一類動作，本條目將其視為別名。",
+    "en": "In a tailslide the aircraft climbs vertically until its speed falls to zero, slides briefly backwards, then the nose falls through into a dive and the aircraft pulls out. The \"Bell\" (Kolokol) shown by jets at Russian air shows belongs to the same family, so it is treated here as an alias."
+  },
+  "history": {
+    "zh-TW": "尾滑是競賽特技飛行目錄中的正式動作類別，機頭朝座艙罩或機腹方向翻落分屬不同變化。「鐘形機動」一名常與蘇聯／俄羅斯戰機的航展表演連結，兩者是否完全等同需以來源確認。",
+    "en": "The tailslide is a recognised family in competition aerobatics, with separate variations depending on whether the nose falls towards the canopy or the wheels. The name \"Bell\" is usually associated with Soviet and Russian jet displays; whether the two are exactly equivalent needs to be confirmed against sources."
+  },
+  "principles": {
+    "zh-TW": "垂直爬升時，重力持續使飛機減速，最終速度歸零。向後滑落時氣流從機尾方向吹來，飛機的方向安定性會使機頭向下翻轉，轉為俯衝。向後的氣流也會對控制面造成很大負荷，因此這是需要嚴格限制與訓練的動作。",
+    "en": "In a vertical climb gravity steadily slows the aircraft until its speed reaches zero. As it slides backwards, air flows from the tail end and the aircraft's directional stability swings the nose down into a dive. Reverse airflow also loads the control surfaces heavily, which is why the figure is tightly restricted and trained."
+  },
+  "thumbnail": {
+    "src": "thumbnails/tailslide.webp",
+    "alt": {
+      "zh-TW": "尾滑的 3D 示意圖：垂直爬升至速度歸零、向後滑落、機頭翻下後改出。",
+      "en": "3D illustration of a tailslide: a vertical climb to zero speed, a backward slide, the nose falling through and a pull-out."
+    }
+  },
+  "animation": {
+    "id": "tailslide",
+    "thumbnailTime": 7.6
+  },
+  "aircraft": [
+    "generic-prop",
+    "generic-trainer",
+    "generic-jet"
+  ],
+  "annotations": [
+    {
+      "id": "vertical",
+      "start": 2.1,
+      "end": 5.7,
+      "text": {
+        "zh-TW": "拉成垂直爬升，速度逐漸歸零",
+        "en": "Pull to vertical; speed decays to zero"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "slide",
+      "start": 5.9,
+      "end": 8.1,
+      "text": {
+        "zh-TW": "速度歸零後向後滑落",
+        "en": "At zero speed the aircraft slides backwards"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "nose-drop",
+      "start": 8.3,
+      "end": 10.9,
+      "text": {
+        "zh-TW": "機頭翻落轉為俯衝",
+        "en": "The nose falls through into a dive"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "recover",
+      "start": 11.1,
+      "end": 14.0,
+      "text": {
+        "zh-TW": "拉起改出",
+        "en": "Pull out"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    }
+  ],
+  "related": [
+    "hammerhead",
+    "torque-roll",
+    "pugachev-cobra"
+  ],
+  "glossaryTerms": [
+    "airspeed",
+    "pitch"
+  ],
+  "references": [
+    {
+      "id": "fai-aresti-catalogue",
+      "author": "Fédération Aéronautique Internationale (FAI), Aerobatics Commission (CIVA)",
+      "title": "Aresti Aerobatic Catalogue (FAI Aerobatics Catalogue)",
+      "year": null,
+      "publication": "FAI / CIVA; edition and figure numbers to be verified",
+      "claim": "競賽特技飛行動作目錄，收錄此類動作及其標記方式（版本與編號待核對） / Competition aerobatics catalogue that includes this figure family and its notation (edition and figure numbers to be verified)"
+    }
+  ],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "animation",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "scripts/animation-recipes/tailslide.json"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Rendered by scripts/generate-thumbnails.ts"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 「鐘形機動」併入本條目為別名，需審核者確認是否妥當。 年代分類為暫定，需內容審核者確認。"
+}

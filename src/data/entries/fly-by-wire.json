@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "id": "fly-by-wire",
+  "slug": "fly-by-wire",
+  "name": {
+    "zh-TW": "線傳飛控",
+    "en": "Fly-by-wire"
+  },
+  "aliases": [
+    "FBW",
+    "fly by wire",
+    "電傳操縱",
+    "數位飛控"
+  ],
+  "eras": [
+    "cold-war",
+    "modern"
+  ],
+  "categories": [
+    "modern-concepts"
+  ],
+  "tags": [
+    "飛控",
+    "flight control",
+    "電腦",
+    "computer"
+  ],
+  "description": {
+    "zh-TW": "線傳飛控是以電子訊號取代傳統鋼索或連桿，把駕駛桿的操縱輸入傳給飛控電腦，再由電腦驅動致動器移動控制面的系統。它讓飛機可以採用原本難以人工駕駛的設計，並加入保護與穩定功能。",
+    "en": "Fly-by-wire replaces mechanical cables and rods with electrical signals: the pilot's stick inputs go to flight-control computers, which command actuators that move the control surfaces. It allows designs that would be hard to fly by hand and adds protection and stability functions."
+  },
+  "history": {
+    "zh-TW": "美國 NASA 以改裝的 F-8 進行數位線傳飛控研究，於 1972 年首飛；協和號客機使用類比式線傳飛控；F-16 是早期採用線傳飛控的量產戰鬥機；空中巴士 A320 則把數位線傳飛控帶入民航客機。",
+    "en": "NASA's digital fly-by-wire research aircraft, a modified F-8, first flew in 1972; Concorde used an analogue fly-by-wire system; the F-16 was an early production fighter with fly-by-wire; and the Airbus A320 brought digital fly-by-wire to airliners."
+  },
+  "principles": {
+    "zh-TW": "飛控電腦根據駕駛輸入與感測器（姿態、速度、加速度等）計算控制面指令，可以自動抑制不想要的運動，也能限制攻角或負載，避免超出飛機限制。為了可靠，系統通常有多套冗餘。",
+    "en": "The flight-control computers combine pilot inputs with sensor data (attitude, speed, acceleration) to compute surface commands, automatically damping unwanted motion and limiting angle of attack or load to keep within the aircraft's limits. For reliability, systems usually have several redundant channels."
+  },
+  "thumbnail": {
+    "src": "thumbnails/fly-by-wire.svg",
+    "alt": {
+      "zh-TW": "線傳飛控的靜態圖解：駕駛桿的訊號經電腦傳到致動器，再驅動機翼控制面。",
+      "en": "Static illustration of fly-by-wire: signals from the stick pass through a computer to an actuator that moves a wing control surface."
+    }
+  },
+  "animation": null,
+  "aircraft": [],
+  "annotations": [],
+  "related": [
+    "relaxed-stability",
+    "supermaneuverability"
+  ],
+  "glossaryTerms": [
+    "angle-of-attack",
+    "load-factor"
+  ],
+  "references": [
+    {
+      "id": "tomayko-2000",
+      "author": "James E. Tomayko",
+      "title": "Computers Take Flight: A History of NASA's Pioneering Digital Fly-By-Wire Project (NASA SP-2000-4224)",
+      "year": 2000,
+      "publication": "National Aeronautics and Space Administration, NASA History Office",
+      "claim": "記述 NASA F-8 數位線傳飛控計畫的歷史 / History of NASA's F-8 digital fly-by-wire programme"
+    }
+  ],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Original SVG illustration"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 協和號、F-16 與 A320 的敘述需補來源。"
+}

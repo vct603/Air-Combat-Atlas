@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "id": "combat-box",
+  "slug": "combat-box",
+  "name": {
+    "zh-TW": "戰鬥箱型編隊",
+    "en": "Combat box"
+  },
+  "aliases": [
+    "combat box formation",
+    "戰鬥箱",
+    "箱型編隊"
+  ],
+  "eras": [
+    "ww2"
+  ],
+  "categories": [
+    "ww2-history",
+    "formation"
+  ],
+  "tags": [
+    "轟炸機",
+    "bomber",
+    "編隊",
+    "formation"
+  ],
+  "description": {
+    "zh-TW": "戰鬥箱型編隊是二戰期間美國陸軍航空軍重轟炸機採用的編隊方式，把多架轟炸機在水平與垂直方向錯開排列，形成立體的「箱子」，以集中各機的防禦火力並維持隊形。",
+    "en": "The combat box was a formation used by US Army Air Forces heavy bombers in the Second World War, staggering many bombers horizontally and vertically into a three-dimensional \"box\" to concentrate their defensive fire and keep the formation together."
+  },
+  "history": {
+    "zh-TW": "此編隊一般與柯蒂斯·李梅（Curtis LeMay）在 1942–1943 年於第八航空軍的實驗相關，之後持續演變。具體的編隊型式與人物貢獻需以來源核對。",
+    "en": "The combat box is usually associated with Curtis LeMay's experiments with the Eighth Air Force in 1942–1943 and continued to evolve afterwards. Specific layouts and individual contributions need checking against sources."
+  },
+  "principles": {
+    "zh-TW": "立體錯開讓各機的射界較少被友機遮擋，也降低空中碰撞的風險；代價是編隊需要高度紀律，且大型編隊轉彎緩慢。本條目只描述編隊的歷史與幾何概念，不涉及作戰運用。",
+    "en": "Staggering in three dimensions kept friendly aircraft out of each other's fields of fire and reduced collision risk, at the cost of strict discipline and slow turns for a large formation. This entry describes only the formation's history and geometry, not its operational use."
+  },
+  "thumbnail": {
+    "src": "thumbnails/combat-box.svg",
+    "alt": {
+      "zh-TW": "戰鬥箱型編隊的靜態圖解：三組轟炸機以不同高度錯開排列，以影子位置表示高低。",
+      "en": "Static illustration of a combat box: three groups of bombers staggered at different heights, their shadows showing high and low."
+    }
+  },
+  "animation": null,
+  "aircraft": [],
+  "annotations": [],
+  "related": [
+    "vic-formation",
+    "big-wing",
+    "finger-four"
+  ],
+  "glossaryTerms": [],
+  "references": [
+    {
+      "id": "craven-cate-1949",
+      "author": "Wesley Frank Craven and James Lea Cate (eds.)",
+      "title": "The Army Air Forces in World War II, Volume Two: Europe: Torch to Pointblank, August 1942 to December 1943",
+      "year": 1949,
+      "publication": "University of Chicago Press",
+      "claim": "美國陸軍航空軍官方戰史中有關 1942–1943 年歐洲轟炸作戰的記述（需核對頁次） / Official AAF history of 1942–1943 European bombing operations (pages to be verified)"
+    }
+  ],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Original SVG illustration"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 涉及戰鬥史：內容維持在歷史敘述層次，不提供戰術或作戰指引；需兩位審核者確認。"
+}

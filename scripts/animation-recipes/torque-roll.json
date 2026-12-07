@@ -1,0 +1,20 @@
+{
+  "id": "torque-roll",
+  "groundClearance": 12,
+  "tracks": [
+    {
+      "id": "aircraft",
+      "segments": [
+        { "duration": 2, "speed": 30 },
+        { "duration": 1.5, "pitch": 90, "ease": "smooth" },
+        { "duration": 2.2, "speedTo": 3 },
+        { "duration": 0.6, "speedTo": 0.2, "velocity": "keep" },
+        { "duration": 2.8, "roll": -540, "velocity": "world", "direction": [0, -1, 0], "speed": 0.2, "speedTo": 5 },
+        { "duration": 1.4, "toAttitude": { "heading": 0, "pitch": -88, "roll": 0 }, "ease": "smooth", "velocity": "world", "direction": [0, -1, 0], "speedTo": 9 },
+        { "duration": 1.2, "speedTo": 18 },
+        { "duration": 1.6, "pitch": 88, "ease": "smooth" },
+        { "duration": 1.5 }
+      ]
+    }
+  ]
+}

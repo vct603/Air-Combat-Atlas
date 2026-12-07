@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "id": "steep-spiral",
+  "slug": "steep-spiral",
+  "name": {
+    "zh-TW": "大坡度螺旋下降",
+    "en": "Steep spiral"
+  },
+  "aliases": [
+    "steep spiral",
+    "螺旋下降"
+  ],
+  "eras": [
+    "modern"
+  ],
+  "categories": [
+    "basic-flight"
+  ],
+  "tags": [
+    "地面參考機動",
+    "ground reference maneuver",
+    "下降",
+    "descent"
+  ],
+  "description": {
+    "zh-TW": "大坡度螺旋下降是繞地面參考點、以固定半徑盤旋滑翔下降數圈的訓練機動，用來練習在失去動力等情況下，於某一地點上空安全地消耗高度。與失控的螺旋俯衝不同，它全程保持固定空速並受控制。",
+    "en": "The steep spiral is a training maneuver in which the aircraft glides down in several turns of constant radius around a ground reference point, practising how to lose height safely over a chosen spot, for example after a power loss. Unlike an uncontrolled spiral dive, airspeed is held constant and the maneuver stays under control."
+  },
+  "history": {
+    "zh-TW": "",
+    "en": ""
+  },
+  "principles": {
+    "zh-TW": "與繞點轉彎相同，飛行員需依地速變化調整坡度維持固定半徑；同時以俯仰控制空速。示意動畫不含風的影響。",
+    "en": "As in turns around a point, the pilot varies the bank with groundspeed to keep the radius constant, while using pitch to hold airspeed. The animation does not include wind."
+  },
+  "thumbnail": {
+    "src": "thumbnails/steep-spiral.webp",
+    "alt": {
+      "zh-TW": "大坡度螺旋下降的 3D 示意圖：飛機繞地面參考點以固定半徑盤旋下降三圈。",
+      "en": "3D illustration of a steep spiral: the aircraft descends in three constant-radius turns around a ground reference point."
+    }
+  },
+  "animation": {
+    "id": "steep-spiral",
+    "thumbnailTime": 9.0
+  },
+  "aircraft": [
+    "generic-trainer",
+    "generic-prop",
+    "generic-jet"
+  ],
+  "annotations": [
+    {
+      "id": "enter",
+      "start": 2.1,
+      "end": 3.1,
+      "text": {
+        "zh-TW": "建立坡度並開始滑翔下降",
+        "en": "Roll in and start the gliding descent"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "spiral",
+      "start": 3.3,
+      "end": 15.1,
+      "text": {
+        "zh-TW": "繞參考點等半徑下降",
+        "en": "Constant-radius descent around the point"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "point",
+      "start": 3.3,
+      "end": 15.1,
+      "text": {
+        "zh-TW": "地面參考點",
+        "en": "Ground reference point"
+      },
+      "anchor": {
+        "type": "world",
+        "position": [
+          0.2,
+          0,
+          -0.5
+        ]
+      }
+    }
+  ],
+  "related": [
+    "spiral-dive",
+    "turns-around-a-point",
+    "power-off-180-approach"
+  ],
+  "glossaryTerms": [
+    "bank-angle",
+    "airspeed"
+  ],
+  "references": [
+    {
+      "id": "faa-afh-8083-3c",
+      "author": "Federal Aviation Administration",
+      "title": "Airplane Flying Handbook (FAA-H-8083-3C)",
+      "year": 2021,
+      "publication": "U.S. Department of Transportation, Federal Aviation Administration",
+      "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/airplane_handbook",
+      "claim": "說明大坡度螺旋下降的目的與要點 / Describes the purpose and key points of the steep spiral"
+    }
+  ],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "animation",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "scripts/animation-recipes/steep-spiral.json"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Rendered by scripts/generate-thumbnails.ts"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 此條目為補足缺口而新增的候選項目，請審核者確認收錄必要性。 示意動畫未模擬風的影響。 本站只作一般說明，不提供操作程序；學飛請依核准教材與教官指導。"
+}

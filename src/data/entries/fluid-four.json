@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "fluid-four",
+  "slug": "fluid-four",
+  "name": {
+    "zh-TW": "流動四機",
+    "en": "Fluid four"
+  },
+  "aliases": [
+    "fluid four",
+    "彈性四機"
+  ],
+  "eras": [
+    "cold-war"
+  ],
+  "categories": [
+    "cold-war-history",
+    "formation"
+  ],
+  "tags": [
+    "四機",
+    "four-ship",
+    "編隊",
+    "formation"
+  ],
+  "description": {
+    "zh-TW": "流動四機是韓戰與越戰時期美國空軍常用的四機編隊，由兩個雙機小隊組成，概念上延續了二戰的四指隊形，但在噴射機時代採用更大的間距與更靈活的相對位置。",
+    "en": "Fluid four was a four-aircraft formation widely used by the US Air Force in the Korean and Vietnam wars. Made of two two-aircraft elements, it continued the idea of the Second World War finger-four, with wider spacing and more flexible positions for the jet age."
+  },
+  "history": {
+    "zh-TW": "流動四機在噴射機時代的效果曾受到檢討，部分評論認為僚機的角色過於被動，這也是後來鬆散雙機等概念出現的背景之一。不同觀點需並列可靠來源。",
+    "en": "The effectiveness of fluid four in the jet age was later questioned, with some critics arguing that the wingmen's role was too passive — part of the background to later ideas such as loose deuce. Differing views need to be presented with reliable sources."
+  },
+  "principles": {
+    "zh-TW": "四機由兩個雙機小隊組成，各小隊內有長機與僚機。本條目只介紹編隊的歷史與幾何概念。",
+    "en": "Four aircraft are organised as two elements, each with a leader and a wingman. This entry covers only the formation's history and geometry."
+  },
+  "thumbnail": {
+    "src": "thumbnails/fluid-four.svg",
+    "alt": {
+      "zh-TW": "流動四機的靜態圖解：兩組雙機小隊以較大間距排列。",
+      "en": "Static illustration of fluid four: two two-aircraft elements with wide spacing."
+    }
+  },
+  "animation": null,
+  "aircraft": [],
+  "annotations": [],
+  "related": [
+    "finger-four",
+    "loose-deuce"
+  ],
+  "glossaryTerms": [],
+  "references": [
+    {
+      "id": "shaw-1985",
+      "author": "Robert L. Shaw",
+      "title": "Fighter Combat: Tactics and Maneuvering",
+      "year": 1985,
+      "publication": "Naval Institute Press",
+      "claim": "討論四機編隊概念及其演變（僅引用其歷史描述） / Discusses four-aircraft formation concepts and their evolution (cited for historical description only)"
+    }
+  ],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Original SVG illustration"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 涉及戰鬥史：內容維持在歷史敘述層次，不提供戰術或作戰指引；需兩位審核者確認。"
+}

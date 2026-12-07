@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "sonic-boom",
+  "slug": "sonic-boom",
+  "name": {
+    "zh-TW": "音爆",
+    "en": "Sonic boom"
+  },
+  "aliases": [
+    "sonic boom",
+    "音震",
+    "超音速爆音"
+  ],
+  "eras": [
+    "cold-war",
+    "modern"
+  ],
+  "categories": [
+    "cold-war-history",
+    "modern-concepts"
+  ],
+  "tags": [
+    "超音速",
+    "supersonic",
+    "噪音",
+    "noise"
+  ],
+  "description": {
+    "zh-TW": "音爆是超音速飛機造成的震波掃過地面時，地面上的人聽到的巨大爆裂聲。它不是只在「突破」音速的瞬間發生，而是在整個超音速飛行過程中持續沿地面移動。",
+    "en": "A sonic boom is the loud bang heard on the ground when the shock waves from a supersonic aircraft sweep past. It does not happen only at the moment of \"breaking\" the sound barrier; it travels along the ground for as long as the aircraft flies supersonically."
+  },
+  "history": {
+    "zh-TW": "",
+    "en": ""
+  },
+  "principles": {
+    "zh-TW": "超音速飛機的機頭與機尾各產生一道震波，地面上的壓力因此先急升、再降到低於大氣壓、最後回升，壓力曲線像字母 N，因此常聽到兩聲爆音。由於擾民，多數國家限制在陸地上空進行超音速飛行，協和號因此只在海上超音速巡航。",
+    "en": "A supersonic aircraft produces shocks at the nose and tail, so pressure on the ground jumps up, drops below ambient, then recovers — an N-shaped pressure signature that is often heard as a double bang. Because of the disturbance, most countries restrict supersonic flight over land, which is why Concorde flew supersonically only over the sea."
+  },
+  "thumbnail": {
+    "src": "thumbnails/sonic-boom.svg",
+    "alt": {
+      "zh-TW": "音爆的靜態圖解：超音速飛機的震波錐延伸到地面，左上角為 N 形壓力波。",
+      "en": "Static illustration of a sonic boom: the shock cone of a supersonic aircraft reaching the ground, with an N-shaped pressure wave inset."
+    }
+  },
+  "animation": null,
+  "aircraft": [],
+  "annotations": [],
+  "related": [
+    "sound-barrier",
+    "area-rule"
+  ],
+  "glossaryTerms": [
+    "airspeed"
+  ],
+  "references": [],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Original SVG illustration"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 需補充音爆物理與陸地超音速飛行限制的來源。 尚無可引用來源，需補充。"
+}

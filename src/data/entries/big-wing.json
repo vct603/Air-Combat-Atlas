@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "id": "big-wing",
+  "slug": "big-wing",
+  "name": {
+    "zh-TW": "大聯隊",
+    "en": "Big Wing"
+  },
+  "aliases": [
+    "Duxford Wing",
+    "Big Wing controversy",
+    "大聯隊爭議"
+  ],
+  "eras": [
+    "ww2"
+  ],
+  "categories": [
+    "ww2-history",
+    "formation"
+  ],
+  "tags": [
+    "不列顛空戰",
+    "Battle of Britain",
+    "爭議",
+    "controversy"
+  ],
+  "description": {
+    "zh-TW": "大聯隊是不列顛空戰期間，英國第 12 大隊主張集結多個中隊（通常三到五個）成為大型編隊再出擊的做法，以道格拉斯·巴德（Douglas Bader）領導的達克斯福德聯隊最為知名。它也引發了英國戰鬥機司令部內部的重大爭議。",
+    "en": "The Big Wing was the practice, advocated by No. 12 Group during the Battle of Britain, of assembling several squadrons — usually three to five — into a large formation before engaging; the Duxford Wing led by Douglas Bader is the best known. It sparked a major controversy within RAF Fighter Command."
+  },
+  "history": {
+    "zh-TW": "第 12 大隊指揮官崔佛德·利-馬洛里（Trafford Leigh-Mallory）支持大聯隊；負責倫敦與東南部、承受主要壓力的第 11 大隊指揮官基斯·帕克（Keith Park）則認為集結耗時太久，偏好以較小單位迅速攔截。1940 年底，戰鬥機司令部總司令道丁與帕克相繼被調職，這段爭議至今仍是史學討論的題目，應並列不同觀點。",
+    "en": "No. 12 Group's commander, Trafford Leigh-Mallory, backed the Big Wing; Keith Park, commanding No. 11 Group, which bore the brunt of the fighting over London and the south-east, argued that assembling took too long and preferred rapid interception by smaller units. At the end of 1940 Fighter Command's chief, Dowding, and Park were both moved from their posts. The controversy remains a subject of historical debate, and differing views should be presented side by side."
+  },
+  "principles": {
+    "zh-TW": "這場爭議的核心是時間與集中之間的取捨：大編隊需要時間爬升與會合，但能一次投入較多兵力。本條目只介紹歷史爭議本身，不評論戰術優劣。",
+    "en": "At its heart the dispute was a trade-off between time and concentration: a large formation takes longer to climb and assemble but commits more aircraft at once. This entry presents the historical controversy, not a judgement on tactics."
+  },
+  "thumbnail": {
+    "src": "thumbnails/big-wing.svg",
+    "alt": {
+      "zh-TW": "大聯隊的靜態圖解：五個小隊組成的大型戰鬥機編隊。",
+      "en": "Static illustration of a Big Wing: a large fighter formation made of five groups."
+    }
+  },
+  "animation": null,
+  "aircraft": [],
+  "annotations": [],
+  "related": [
+    "battle-of-britain",
+    "dowding-system",
+    "vic-formation"
+  ],
+  "glossaryTerms": [],
+  "references": [
+    {
+      "id": "bungay-2000",
+      "author": "Stephen Bungay",
+      "title": "The Most Dangerous Enemy: A History of the Battle of Britain",
+      "year": 2000,
+      "publication": "Aurum Press",
+      "claim": "記述大聯隊爭議與相關人物 / Covers the Big Wing controversy and the people involved"
+    }
+  ],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Original SVG illustration"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 涉及戰鬥史：內容維持在歷史敘述層次，不提供戰術或作戰指引；需兩位審核者確認。 爭議觀點需以多方來源並列。"
+}

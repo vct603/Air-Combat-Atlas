@@ -1,0 +1,18 @@
+{
+  "id": "humpty-bump",
+  "groundClearance": 12,
+  "tracks": [
+    {
+      "id": "aircraft",
+      "segments": [
+        { "duration": 2, "speed": 30 },
+        { "duration": 1.5, "pitch": 90, "ease": "smooth" },
+        { "duration": 1.6, "speedTo": 18 },
+        { "duration": 2.2, "pitch": 180 },
+        { "duration": 1.6, "speedTo": 28 },
+        { "duration": 1.5, "pitch": 90, "ease": "smooth" },
+        { "duration": 1.5 }
+      ]
+    }
+  ]
+}

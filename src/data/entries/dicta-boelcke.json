@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "dicta-boelcke",
+  "slug": "dicta-boelcke",
+  "name": {
+    "zh-TW": "波爾克格言",
+    "en": "Dicta Boelcke"
+  },
+  "aliases": [
+    "Dicta Boelcke",
+    "波爾克守則",
+    "波爾克空戰原則"
+  ],
+  "eras": [
+    "pre-ww2"
+  ],
+  "categories": [
+    "ww1-history"
+  ],
+  "tags": [
+    "一戰",
+    "WWI",
+    "人物",
+    "people"
+  ],
+  "description": {
+    "zh-TW": "波爾克格言是第一次世界大戰時期德國飛行員奧斯瓦爾德·波爾克（Oswald Boelcke）整理的空戰原則，被視為最早系統化的戰鬥機飛行員守則之一，影響了後來的飛行員訓練。",
+    "en": "The Dicta Boelcke were air-combat principles compiled by the German First World War pilot Oswald Boelcke. They are regarded as one of the first systematic codes for fighter pilots and influenced later pilot training."
+  },
+  "history": {
+    "zh-TW": "波爾克在 1916 年整理出這些原則，並在組建第 2 戰鬥中隊（Jasta 2）時用於訓練隊員；他於同年 10 月因空中碰撞身亡。格言的確切條文、版本與翻譯需以可靠來源核對。",
+    "en": "Boelcke set out these principles in 1916 and used them to train the pilots of Jagdstaffel 2 (Jasta 2) when he formed it; he died in a mid-air collision in October of that year. The exact wording, versions and translations of the dicta need checking against reliable sources."
+  },
+  "principles": {
+    "zh-TW": "本條目只把格言視為航空史文獻介紹其背景與影響，不列出或詮釋其中的戰術內容。",
+    "en": "This entry treats the dicta as a historical document, presenting their background and influence without listing or interpreting their tactical content."
+  },
+  "thumbnail": {
+    "src": "thumbnails/dicta-boelcke.svg",
+    "alt": {
+      "zh-TW": "波爾克格言的靜態圖解：一份列有八個要點的文件與一架雙翼機。",
+      "en": "Static illustration of the Dicta Boelcke: a document with eight points next to a biplane."
+    }
+  },
+  "animation": null,
+  "aircraft": [],
+  "annotations": [],
+  "related": [
+    "fokker-scourge",
+    "lufbery-circle"
+  ],
+  "glossaryTerms": [],
+  "references": [
+    {
+      "id": "werner-1933",
+      "author": "Johannes Werner (trans. Claud W. Sykes)",
+      "title": "Knight of Germany: Oswald Boelcke, German Ace",
+      "year": 1933,
+      "publication": "John Hamilton (English edition; publisher and year to be verified)",
+      "claim": "波爾克的傳記，記述其經歷與空戰原則（出版資訊需核對） / Biography of Boelcke covering his career and principles (publication details to be verified)"
+    }
+  ],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Original SVG illustration"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 涉及戰鬥史：內容維持在歷史敘述層次，不提供戰術或作戰指引；需兩位審核者確認。 分類「一戰航空史」為本批新增，需審核者確認。"
+}

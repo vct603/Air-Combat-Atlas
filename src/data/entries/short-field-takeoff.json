@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "id": "short-field-takeoff",
+  "slug": "short-field-takeoff",
+  "name": {
+    "zh-TW": "短場起飛",
+    "en": "Short-field takeoff"
+  },
+  "aliases": [
+    "short field takeoff",
+    "短跑道起飛",
+    "obstacle clearance takeoff"
+  ],
+  "eras": [
+    "modern"
+  ],
+  "categories": [
+    "basic-flight"
+  ],
+  "tags": [
+    "起飛",
+    "takeoff"
+  ],
+  "description": {
+    "zh-TW": "短場起飛是在跑道較短、跑道末端又有障礙物時，以最短距離離地並以最大爬升角越過障礙物的起飛方式。越障後再轉為一般的爬升。",
+    "en": "A short-field takeoff gets the aircraft airborne in the shortest distance and climbing at the steepest angle to clear obstacles beyond a short runway, then transitions to a normal climb."
+  },
+  "history": {
+    "zh-TW": "",
+    "en": ""
+  },
+  "principles": {
+    "zh-TW": "最大爬升角對應的空速（通常稱 Vx）讓飛機在單位水平距離內爬得最高，適合越障；最大爬升率空速（Vy）則在單位時間內爬得最多。越障後改用 Vy，可較快到達安全高度。",
+    "en": "The best-angle-of-climb speed (often Vx) gives the most height per unit of horizontal distance, ideal for obstacles; the best-rate speed (Vy) gives the most height per unit of time. After clearing obstacles the pilot changes to Vy to reach a safe height sooner."
+  },
+  "thumbnail": {
+    "src": "thumbnails/short-field-takeoff.webp",
+    "alt": {
+      "zh-TW": "短場起飛的 3D 示意圖：短距離滑跑後以陡角度爬升，再轉為一般爬升。",
+      "en": "3D illustration of a short-field takeoff: a short ground roll, a steep climb, then a normal climb."
+    }
+  },
+  "animation": {
+    "id": "short-field-takeoff",
+    "thumbnailTime": 5.0
+  },
+  "aircraft": [
+    "generic-trainer",
+    "generic-prop",
+    "generic-jet"
+  ],
+  "annotations": [
+    {
+      "id": "roll",
+      "start": 0.1,
+      "end": 3.1,
+      "text": {
+        "zh-TW": "以最短距離加速",
+        "en": "Accelerate in the shortest distance"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "steep-climb",
+      "start": 3.3,
+      "end": 7.4,
+      "text": {
+        "zh-TW": "以最大爬升角越過障礙物",
+        "en": "Climb at the best angle over obstacles"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "normal-climb",
+      "start": 7.6,
+      "end": 11.6,
+      "text": {
+        "zh-TW": "越障後轉為一般爬升",
+        "en": "Then a normal climb"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    }
+  ],
+  "related": [
+    "climb",
+    "power-on-stall",
+    "soft-field-landing"
+  ],
+  "glossaryTerms": [
+    "airspeed",
+    "pitch"
+  ],
+  "references": [
+    {
+      "id": "faa-afh-8083-3c",
+      "author": "Federal Aviation Administration",
+      "title": "Airplane Flying Handbook (FAA-H-8083-3C)",
+      "year": 2021,
+      "publication": "U.S. Department of Transportation, Federal Aviation Administration",
+      "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/airplane_handbook",
+      "claim": "說明短場起飛與最大爬升角 / Describes short-field takeoffs and best-angle climbs"
+    }
+  ],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "animation",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "scripts/animation-recipes/short-field-takeoff.json"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Rendered by scripts/generate-thumbnails.ts"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 本站只作一般說明，不提供操作程序；學飛請依核准教材與教官指導。"
+}

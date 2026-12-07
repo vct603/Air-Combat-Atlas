@@ -1,0 +1,18 @@
+{
+  "id": "knife-edge-flight",
+  "groundClearance": 20,
+  "tracks": [
+    {
+      "id": "aircraft",
+      "segments": [
+        { "duration": 2, "speed": 30 },
+        { "duration": 1.2, "roll": 90, "ease": "smooth", "velocity": "keep" },
+        { "duration": 0.6, "yaw": -8, "ease": "smooth", "velocity": "keep" },
+        { "duration": 3, "velocity": "keep" },
+        { "duration": 0.6, "yaw": 8, "ease": "smooth", "velocity": "keep" },
+        { "duration": 1.2, "roll": -90, "ease": "smooth", "velocity": "keep" },
+        { "duration": 2 }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "aerobatic-display-teams",
+  "slug": "aerobatic-display-teams",
+  "name": {
+    "zh-TW": "飛行表演隊",
+    "en": "Aerobatic display teams"
+  },
+  "aliases": [
+    "display team",
+    "aerobatic team",
+    "特技飛行表演隊",
+    "飛行特技小組"
+  ],
+  "eras": [
+    "pre-ww2",
+    "cold-war",
+    "modern"
+  ],
+  "categories": [
+    "aerobatics",
+    "formation"
+  ],
+  "tags": [
+    "飛行表演",
+    "air display"
+  ],
+  "description": {
+    "zh-TW": "飛行表演隊是以編隊特技飛行公開表演的團隊，多數隸屬各國空軍或海軍，例如美國海軍藍天使、法國巴黎飛行隊、英國紅箭與中華民國空軍雷虎小組。表演通常結合緊密編隊、對衝與拖曳彩煙。",
+    "en": "Aerobatic display teams perform formation aerobatics in public, most belonging to air forces or navies — for example the US Navy Blue Angels, the Patrouille de France, the RAF Red Arrows and the Republic of China Air Force Thunder Tigers. Displays combine close formation, opposing passes and coloured smoke."
+  },
+  "history": {
+    "zh-TW": "編隊特技表演在兩次大戰之間已相當常見，二戰後各國陸續成立常設表演隊，例如藍天使（1946 年）、巴黎飛行隊（1953 年）、雷虎小組（1953 年）、紅箭（1965 年）。各隊成立年份與沿革需以官方資料核對。",
+    "en": "Formation aerobatic displays were common between the world wars, and permanent teams were formed after the Second World War, for example the Blue Angels (1946), the Patrouille de France (1953), the Thunder Tigers (1953) and the Red Arrows (1965). Founding years and histories need checking against official sources."
+  },
+  "principles": {
+    "zh-TW": "表演的「緊密」是相對的：各機依固定參考點保持位置，領隊以平順、可預期的操縱帶領全隊。表演前會依場地、天氣與觀眾線規劃動作與安全距離。",
+    "en": "Close formation relies on each pilot holding position on fixed visual references while the leader flies smooth, predictable inputs. Each display is planned around the venue, the weather and the crowd line, with defined safety distances."
+  },
+  "thumbnail": {
+    "src": "thumbnails/aerobatic-display-teams.svg",
+    "alt": {
+      "zh-TW": "飛行表演隊的靜態圖解：五架飛機排成箭形隊形，拖曳藍、白、橘色彩煙。",
+      "en": "Static illustration of an aerobatic display team: five aircraft in an arrowhead formation trailing blue, white and orange smoke."
+    }
+  },
+  "animation": null,
+  "aircraft": [],
+  "annotations": [],
+  "related": [
+    "bomb-burst",
+    "diamond-formation",
+    "delta-formation",
+    "missing-man-formation"
+  ],
+  "glossaryTerms": [],
+  "references": [],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Original SVG illustration"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 各表演隊成立年份需以官方資料核對並補來源。 尚無可引用來源，需補充。"
+}

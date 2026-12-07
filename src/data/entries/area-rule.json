@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "area-rule",
+  "slug": "area-rule",
+  "name": {
+    "zh-TW": "面積律",
+    "en": "Area rule"
+  },
+  "aliases": [
+    "Whitcomb area rule",
+    "惠特科姆面積律",
+    "可樂瓶機身",
+    "coke-bottle fuselage"
+  ],
+  "eras": [
+    "cold-war"
+  ],
+  "categories": [
+    "cold-war-history"
+  ],
+  "tags": [
+    "空氣動力學",
+    "aerodynamics",
+    "跨音速",
+    "transonic"
+  ],
+  "description": {
+    "zh-TW": "面積律指出：飛機在接近音速時的震波阻力，取決於整機橫截面積沿機身長度的分布。讓截面積變化平滑──例如在機翼所在處把機身「束腰」──可以顯著降低跨音速阻力。",
+    "en": "The area rule states that the wave drag of an aircraft near the speed of sound depends on how its total cross-sectional area is distributed along its length. Making the distribution smooth — for example by \"pinching\" the fuselage where the wings are — markedly reduces transonic drag."
+  },
+  "history": {
+    "zh-TW": "美國國家航空諮詢委員會（NACA）的理查·惠特科姆（Richard Whitcomb）在 1950 年代初期以風洞實驗提出面積律；F-102 戰機重新設計成「可樂瓶」機身後，才順利突破音速。德國在二戰期間的類似研究也常被提及，需以來源核對。",
+    "en": "Richard Whitcomb of the National Advisory Committee for Aeronautics (NACA) established the area rule through wind-tunnel work in the early 1950s; the F-102 fighter went supersonic only after being redesigned with a \"coke-bottle\" fuselage. Similar German wartime work is often mentioned and needs checking against sources."
+  },
+  "principles": {
+    "zh-TW": "震波阻力與截面積分布的「突變」有關：機翼加入的截面積若集中在一處，就像機身突然變粗。把機身在機翼處相應收窄，使整體截面積曲線接近平滑的理想形狀，阻力就會降低。",
+    "en": "Wave drag is linked to abrupt changes in cross-sectional area: wings concentrate extra area in one place, as if the fuselage suddenly grew fatter. Narrowing the fuselage there keeps the total area curve close to a smooth ideal shape and lowers the drag."
+  },
+  "thumbnail": {
+    "src": "thumbnails/area-rule.svg",
+    "alt": {
+      "zh-TW": "面積律的靜態圖解：機翼處收窄的機身，下方為平滑的截面積分布曲線。",
+      "en": "Static illustration of the area rule: a fuselage pinched at the wings, with a smooth cross-sectional area curve below."
+    }
+  },
+  "animation": null,
+  "aircraft": [],
+  "annotations": [],
+  "related": [
+    "sound-barrier",
+    "variable-sweep-wing",
+    "low-observability"
+  ],
+  "glossaryTerms": [],
+  "references": [
+    {
+      "id": "whitcomb-1956",
+      "author": "Richard T. Whitcomb",
+      "title": "A Study of the Zero-Lift Drag-Rise Characteristics of Wing-Body Combinations Near the Speed of Sound (NACA Report 1273)",
+      "year": 1956,
+      "publication": "National Advisory Committee for Aeronautics",
+      "claim": "惠特科姆關於翼身組合跨音速阻力的研究報告 / Whitcomb's report on the transonic drag of wing-body combinations"
+    },
+    {
+      "id": "loftin-1985",
+      "author": "Laurence K. Loftin Jr.",
+      "title": "Quest for Performance: The Evolution of Modern Aircraft (NASA SP-468)",
+      "year": 1985,
+      "publication": "National Aeronautics and Space Administration, Scientific and Technical Information Branch",
+      "claim": "記述面積律在戰機設計上的應用 / Describes the application of the area rule in aircraft design"
+    }
+  ],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Original SVG illustration"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。"
+}

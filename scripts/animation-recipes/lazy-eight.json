@@ -1,0 +1,21 @@
+{
+  "id": "lazy-eight",
+  "groundClearance": 15,
+  "tracks": [
+    {
+      "id": "aircraft",
+      "segments": [
+        { "duration": 2, "speed": 26 },
+        { "duration": 2.6, "toAttitude": { "heading": 45, "pitch": 15, "roll": 15 }, "ease": "linear" },
+        { "duration": 2.6, "toAttitude": { "heading": 90, "pitch": 0, "roll": 30 }, "ease": "linear" },
+        { "duration": 2.6, "toAttitude": { "heading": 135, "pitch": -15, "roll": 15 }, "ease": "linear" },
+        { "duration": 2.6, "toAttitude": { "heading": 180, "pitch": 0, "roll": 0 }, "ease": "linear" },
+        { "duration": 2.6, "toAttitude": { "heading": 135, "pitch": 15, "roll": -15 }, "ease": "linear" },
+        { "duration": 2.6, "toAttitude": { "heading": 90, "pitch": 0, "roll": -30 }, "ease": "linear" },
+        { "duration": 2.6, "toAttitude": { "heading": 45, "pitch": -15, "roll": -15 }, "ease": "linear" },
+        { "duration": 2.6, "toAttitude": { "heading": 0, "pitch": 0, "roll": 0 }, "ease": "linear" },
+        { "duration": 2 }
+      ]
+    }
+  ]
+}

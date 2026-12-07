@@ -258,12 +258,16 @@
         "en": "Slow roll"
       },
       "aliases": [],
-      "eras": [],
+      "eras": [
+        "pre-ww2",
+        "modern"
+      ],
       "categories": [
         "aerobatics"
       ],
-      "status": "candidate",
-      "sensitivity": "normal"
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "slow-roll"
     },
     {
       "id": "snap-roll",
@@ -275,12 +279,16 @@
         "快滾",
         "flick roll"
       ],
-      "eras": [],
+      "eras": [
+        "pre-ww2",
+        "modern"
+      ],
       "categories": [
         "aerobatics"
       ],
-      "status": "candidate",
-      "sensitivity": "normal"
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "snap-roll"
     },
     {
       "id": "point-roll",
@@ -292,12 +300,16 @@
         "hesitation roll",
         "定點滾轉"
       ],
-      "eras": [],
+      "eras": [
+        "cold-war",
+        "modern"
+      ],
       "categories": [
         "aerobatics"
       ],
-      "status": "candidate",
-      "sensitivity": "normal"
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "point-roll"
     },
     {
       "id": "reverse-cuban-eight",
@@ -306,12 +318,16 @@
         "en": "Reverse Cuban eight"
       },
       "aliases": [],
-      "eras": [],
+      "eras": [
+        "cold-war",
+        "modern"
+      ],
       "categories": [
         "aerobatics"
       ],
-      "status": "candidate",
-      "sensitivity": "normal"
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "reverse-cuban-eight"
     },
     {
       "id": "half-cuban-eight",
@@ -320,12 +336,16 @@
         "en": "Half Cuban eight"
       },
       "aliases": [],
-      "eras": [],
+      "eras": [
+        "pre-ww2",
+        "modern"
+      ],
       "categories": [
         "aerobatics"
       ],
-      "status": "candidate",
-      "sensitivity": "normal"
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "half-cuban-eight"
     },
     {
       "id": "tailslide",
@@ -334,12 +354,16 @@
         "en": "Tailslide"
       },
       "aliases": [],
-      "eras": [],
+      "eras": [
+        "cold-war",
+        "modern"
+      ],
       "categories": [
         "aerobatics"
       ],
-      "status": "candidate",
-      "sensitivity": "normal"
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "tailslide"
     },
     {
       "id": "lomcovak",
@@ -350,12 +374,16 @@
       "aliases": [
         "Lomcevak"
       ],
-      "eras": [],
+      "eras": [
+        "cold-war",
+        "modern"
+      ],
       "categories": [
         "aerobatics"
       ],
-      "status": "candidate",
-      "sensitivity": "normal"
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "lomcovak"
     },
     {
       "id": "knife-edge-flight",
@@ -364,12 +392,15 @@
         "en": "Knife-edge flight"
       },
       "aliases": [],
-      "eras": [],
+      "eras": [
+        "modern"
+      ],
       "categories": [
         "aerobatics"
       ],
-      "status": "candidate",
-      "sensitivity": "normal"
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "knife-edge-flight"
     },
     {
       "id": "spin",
@@ -380,13 +411,17 @@
       "aliases": [
         "螺旋"
       ],
-      "eras": [],
+      "eras": [
+        "pre-ww2",
+        "modern"
+      ],
       "categories": [
         "basic-flight",
         "aerobatics"
       ],
-      "status": "candidate",
-      "sensitivity": "normal"
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "spin"
     },
     {
       "id": "flat-spin",
@@ -395,12 +430,16 @@
         "en": "Flat spin"
       },
       "aliases": [],
-      "eras": [],
+      "eras": [
+        "pre-ww2",
+        "modern"
+      ],
       "categories": [
         "aerobatics"
       ],
-      "status": "candidate",
-      "sensitivity": "normal"
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "flat-spin"
     },
     {
       "id": "inverted-spin",
@@ -409,12 +448,16 @@
         "en": "Inverted spin"
       },
       "aliases": [],
-      "eras": [],
+      "eras": [
+        "pre-ww2",
+        "modern"
+      ],
       "categories": [
         "aerobatics"
       ],
-      "status": "candidate",
-      "sensitivity": "normal"
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "inverted-spin"
     },
     {
       "id": "humpty-bump",
@@ -423,12 +466,16 @@
         "en": "Humpty bump"
       },
       "aliases": [],
-      "eras": [],
+      "eras": [
+        "cold-war",
+        "modern"
+      ],
       "categories": [
         "aerobatics"
       ],
-      "status": "candidate",
-      "sensitivity": "normal"
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "humpty-bump"
     },
     {
       "id": "rolling-circle",
@@ -437,12 +484,16 @@
         "en": "Rolling circle"
       },
       "aliases": [],
-      "eras": [],
+      "eras": [
+        "cold-war",
+        "modern"
+      ],
       "categories": [
         "aerobatics"
       ],
-      "status": "candidate",
-      "sensitivity": "normal"
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "rolling-circle"
     },
     {
       "id": "avalanche",
@@ -451,12 +502,16 @@
         "en": "Avalanche"
       },
       "aliases": [],
-      "eras": [],
+      "eras": [
+        "cold-war",
+        "modern"
+      ],
       "categories": [
         "aerobatics"
       ],
-      "status": "candidate",
-      "sensitivity": "normal"
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "avalanche"
     },
     {
       "id": "wingover",
@@ -465,12 +520,16 @@
         "en": "Wingover"
       },
       "aliases": [],
-      "eras": [],
+      "eras": [
+        "pre-ww2",
+        "modern"
+      ],
       "categories": [
         "aerobatics"
       ],
-      "status": "candidate",
-      "sensitivity": "normal"
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "wingover"
     },
     {
       "id": "vertical-roll",
@@ -479,12 +538,16 @@
         "en": "Vertical roll"
       },
       "aliases": [],
-      "eras": [],
+      "eras": [
+        "cold-war",
+        "modern"
+      ],
       "categories": [
         "aerobatics"
       ],
-      "status": "candidate",
-      "sensitivity": "normal"
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "vertical-roll"
     },
     {
       "id": "outside-loop",
@@ -496,12 +559,16 @@
         "inverted loop",
         "負筋斗"
       ],
-      "eras": [],
+      "eras": [
+        "pre-ww2",
+        "modern"
+      ],
       "categories": [
         "aerobatics"
       ],
-      "status": "candidate",
-      "sensitivity": "normal"
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "outside-loop"
     },
     {
       "id": "square-loop",
@@ -510,12 +577,16 @@
         "en": "Square loop"
       },
       "aliases": [],
-      "eras": [],
+      "eras": [
+        "cold-war",
+        "modern"
+      ],
       "categories": [
         "aerobatics"
       ],
-      "status": "candidate",
-      "sensitivity": "normal"
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "square-loop"
     },
     {
       "id": "cloverleaf",
@@ -524,12 +595,16 @@
         "en": "Cloverleaf"
       },
       "aliases": [],
-      "eras": [],
+      "eras": [
+        "pre-ww2",
+        "modern"
+      ],
       "categories": [
         "aerobatics"
       ],
-      "status": "candidate",
-      "sensitivity": "normal"
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "cloverleaf"
     },
     {
       "id": "torque-roll",
@@ -538,12 +613,15 @@
         "en": "Torque roll"
       },
       "aliases": [],
-      "eras": [],
+      "eras": [
+        "modern"
+      ],
       "categories": [
         "aerobatics"
       ],
-      "status": "candidate",
-      "sensitivity": "normal"
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "torque-roll"
     },
     {
       "id": "aresti-notation",
@@ -559,8 +637,9 @@
       "categories": [
         "aerobatics"
       ],
-      "status": "candidate",
-      "sensitivity": "normal"
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "aresti-notation"
     },
     {
       "id": "aerobatic-display-teams",
@@ -569,13 +648,18 @@
         "en": "Aerobatic display teams"
       },
       "aliases": [],
-      "eras": [],
+      "eras": [
+        "pre-ww2",
+        "cold-war",
+        "modern"
+      ],
       "categories": [
         "aerobatics",
         "formation"
       ],
-      "status": "candidate",
-      "sensitivity": "normal"
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "aerobatic-display-teams"
     },
     {
       "id": "kulbit",
@@ -584,13 +668,16 @@
         "en": "Kulbit"
       },
       "aliases": [],
-      "eras": [],
+      "eras": [
+        "modern"
+      ],
       "categories": [
         "aerobatics",
         "modern-concepts"
       ],
-      "status": "candidate",
-      "sensitivity": "normal"
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "kulbit"
     },
     {
       "id": "herbst-maneuver",
@@ -601,12 +688,15 @@
       "aliases": [
         "J-turn"
       ],
-      "eras": [],
+      "eras": [
+        "modern"
+      ],
       "categories": [
         "modern-concepts"
       ],
-      "status": "candidate",
-      "sensitivity": "normal"
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "herbst-maneuver"
     },
     {
       "id": "bell-maneuver",
@@ -620,8 +710,10 @@
         "aerobatics",
         "modern-concepts"
       ],
-      "status": "candidate",
-      "sensitivity": "normal"
+      "status": "merged",
+      "sensitivity": "normal",
+      "target": "tailslide",
+      "notes": "Treated as an alias of the tailslide entry (Russian \"Kolokol\"); reviewers to confirm."
     },
     {
       "id": "thrust-vectoring",
@@ -630,12 +722,16 @@
         "en": "Thrust vectoring"
       },
       "aliases": [],
-      "eras": [],
+      "eras": [
+        "cold-war",
+        "modern"
+      ],
       "categories": [
         "modern-concepts"
       ],
-      "status": "candidate",
-      "sensitivity": "normal"
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "thrust-vectoring"
     },
     {
       "id": "fly-by-wire",
@@ -644,12 +740,16 @@
         "en": "Fly-by-wire"
       },
       "aliases": [],
-      "eras": [],
+      "eras": [
+        "cold-war",
+        "modern"
+      ],
       "categories": [
         "modern-concepts"
       ],
-      "status": "candidate",
-      "sensitivity": "normal"
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "fly-by-wire"
     },
     {
       "id": "relaxed-stability",
@@ -658,12 +758,16 @@
         "en": "Relaxed static stability"
       },
       "aliases": [],
-      "eras": [],
+      "eras": [
+        "cold-war",
+        "modern"
+      ],
       "categories": [
         "modern-concepts"
       ],
-      "status": "candidate",
-      "sensitivity": "normal"
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "relaxed-stability"
     },
     {
       "id": "supermaneuverability",
@@ -672,12 +776,16 @@
         "en": "Supermaneuverability"
       },
       "aliases": [],
-      "eras": [],
+      "eras": [
+        "cold-war",
+        "modern"
+      ],
       "categories": [
         "modern-concepts"
       ],
-      "status": "candidate",
-      "sensitivity": "normal"
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "supermaneuverability"
     },
     {
       "id": "low-observability",
@@ -686,12 +794,16 @@
         "en": "Low observability (stealth)"
       },
       "aliases": [],
-      "eras": [],
+      "eras": [
+        "cold-war",
+        "modern"
+      ],
       "categories": [
         "modern-concepts"
       ],
-      "status": "candidate",
-      "sensitivity": "normal"
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "low-observability"
     },
     {
       "id": "maneuvering-speed",
@@ -702,12 +814,15 @@
       "aliases": [
         "Va"
       ],
-      "eras": [],
+      "eras": [
+        "modern"
+      ],
       "categories": [
         "basic-flight"
       ],
-      "status": "candidate",
-      "sensitivity": "normal"
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "maneuvering-speed"
     },
     {
       "id": "v-n-diagram",
@@ -716,12 +831,15 @@
         "en": "V-n diagram"
       },
       "aliases": [],
-      "eras": [],
+      "eras": [
+        "modern"
+      ],
       "categories": [
         "basic-flight"
       ],
-      "status": "candidate",
-      "sensitivity": "normal"
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "v-n-diagram"
     },
     {
       "id": "straight-and-level",
@@ -730,12 +848,15 @@
         "en": "Straight-and-level flight"
       },
       "aliases": [],
-      "eras": [],
+      "eras": [
+        "modern"
+      ],
       "categories": [
         "basic-flight"
       ],
-      "status": "candidate",
-      "sensitivity": "normal"
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "straight-and-level"
     },
     {
       "id": "climb",
@@ -744,12 +865,15 @@
         "en": "Climb"
       },
       "aliases": [],
-      "eras": [],
+      "eras": [
+        "modern"
+      ],
       "categories": [
         "basic-flight"
       ],
-      "status": "candidate",
-      "sensitivity": "normal"
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "climb"
     },
     {
       "id": "descent",
@@ -758,12 +882,15 @@
         "en": "Descent"
       },
       "aliases": [],
-      "eras": [],
+      "eras": [
+        "modern"
+      ],
       "categories": [
         "basic-flight"
       ],
-      "status": "candidate",
-      "sensitivity": "normal"
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "descent"
     },
     {
       "id": "level-turn",
@@ -772,12 +899,15 @@
         "en": "Level turn"
       },
       "aliases": [],
-      "eras": [],
+      "eras": [
+        "modern"
+      ],
       "categories": [
         "basic-flight"
       ],
-      "status": "candidate",
+      "status": "entry",
       "sensitivity": "normal",
+      "target": "level-turn",
       "notes": "Check overlap with steep-turn before creating."
     },
     {
@@ -787,12 +917,15 @@
         "en": "Lazy eight"
       },
       "aliases": [],
-      "eras": [],
+      "eras": [
+        "modern"
+      ],
       "categories": [
         "basic-flight"
       ],
-      "status": "candidate",
-      "sensitivity": "normal"
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "lazy-eight"
     },
     {
       "id": "power-off-stall",
@@ -801,12 +934,15 @@
         "en": "Power-off stall"
       },
       "aliases": [],
-      "eras": [],
+      "eras": [
+        "modern"
+      ],
       "categories": [
         "basic-flight"
       ],
-      "status": "candidate",
-      "sensitivity": "normal"
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "power-off-stall"
     },
     {
       "id": "power-on-stall",
@@ -815,12 +951,15 @@
         "en": "Power-on stall"
       },
       "aliases": [],
-      "eras": [],
+      "eras": [
+        "modern"
+      ],
       "categories": [
         "basic-flight"
       ],
-      "status": "candidate",
-      "sensitivity": "normal"
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "power-on-stall"
     },
     {
       "id": "slow-flight",
@@ -829,12 +968,15 @@
         "en": "Slow flight"
       },
       "aliases": [],
-      "eras": [],
+      "eras": [
+        "modern"
+      ],
       "categories": [
         "basic-flight"
       ],
-      "status": "candidate",
-      "sensitivity": "normal"
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "slow-flight"
     },
     {
       "id": "forward-slip",
@@ -843,12 +985,15 @@
         "en": "Forward slip"
       },
       "aliases": [],
-      "eras": [],
+      "eras": [
+        "modern"
+      ],
       "categories": [
         "basic-flight"
       ],
-      "status": "candidate",
-      "sensitivity": "normal"
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "forward-slip"
     },
     {
       "id": "sideslip",
@@ -857,12 +1002,15 @@
         "en": "Sideslip"
       },
       "aliases": [],
-      "eras": [],
+      "eras": [
+        "modern"
+      ],
       "categories": [
         "basic-flight"
       ],
-      "status": "candidate",
-      "sensitivity": "normal"
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "sideslip"
     },
     {
       "id": "crosswind-landing",
@@ -871,12 +1019,15 @@
         "en": "Crosswind landing"
       },
       "aliases": [],
-      "eras": [],
+      "eras": [
+        "modern"
+      ],
       "categories": [
         "basic-flight"
       ],
-      "status": "candidate",
-      "sensitivity": "normal"
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "crosswind-landing"
     },
     {
       "id": "go-around",
@@ -885,12 +1036,15 @@
         "en": "Go-around"
       },
       "aliases": [],
-      "eras": [],
+      "eras": [
+        "modern"
+      ],
       "categories": [
         "basic-flight"
       ],
-      "status": "candidate",
-      "sensitivity": "normal"
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "go-around"
     },
     {
       "id": "traffic-pattern",
@@ -899,12 +1053,15 @@
         "en": "Traffic pattern"
       },
       "aliases": [],
-      "eras": [],
+      "eras": [
+        "modern"
+      ],
       "categories": [
         "basic-flight"
       ],
-      "status": "candidate",
-      "sensitivity": "normal"
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "traffic-pattern"
     },
     {
       "id": "turns-around-a-point",
@@ -913,12 +1070,15 @@
         "en": "Turns around a point"
       },
       "aliases": [],
-      "eras": [],
+      "eras": [
+        "modern"
+      ],
       "categories": [
         "basic-flight"
       ],
-      "status": "candidate",
-      "sensitivity": "normal"
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "turns-around-a-point"
     },
     {
       "id": "s-turns",
@@ -927,12 +1087,15 @@
         "en": "S-turns"
       },
       "aliases": [],
-      "eras": [],
+      "eras": [
+        "modern"
+      ],
       "categories": [
         "basic-flight"
       ],
-      "status": "candidate",
-      "sensitivity": "normal"
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "s-turns"
     },
     {
       "id": "rectangular-course",
@@ -941,12 +1104,15 @@
         "en": "Rectangular course"
       },
       "aliases": [],
-      "eras": [],
+      "eras": [
+        "modern"
+      ],
       "categories": [
         "basic-flight"
       ],
-      "status": "candidate",
-      "sensitivity": "normal"
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "rectangular-course"
     },
     {
       "id": "eights-on-pylons",
@@ -955,12 +1121,15 @@
         "en": "Eights on pylons"
       },
       "aliases": [],
-      "eras": [],
+      "eras": [
+        "modern"
+      ],
       "categories": [
         "basic-flight"
       ],
-      "status": "candidate",
-      "sensitivity": "normal"
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "eights-on-pylons"
     },
     {
       "id": "short-field-takeoff",
@@ -969,12 +1138,15 @@
         "en": "Short-field takeoff"
       },
       "aliases": [],
-      "eras": [],
+      "eras": [
+        "modern"
+      ],
       "categories": [
         "basic-flight"
       ],
-      "status": "candidate",
-      "sensitivity": "normal"
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "short-field-takeoff"
     },
     {
       "id": "soft-field-landing",
@@ -983,12 +1155,15 @@
         "en": "Soft-field landing"
       },
       "aliases": [],
-      "eras": [],
+      "eras": [
+        "modern"
+      ],
       "categories": [
         "basic-flight"
       ],
-      "status": "candidate",
-      "sensitivity": "normal"
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "soft-field-landing"
     },
     {
       "id": "spiral-dive",
@@ -997,12 +1172,15 @@
         "en": "Spiral dive"
       },
       "aliases": [],
-      "eras": [],
+      "eras": [
+        "modern"
+      ],
       "categories": [
         "basic-flight"
       ],
-      "status": "candidate",
-      "sensitivity": "normal"
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "spiral-dive"
     },
     {
       "id": "dutch-roll",
@@ -1011,12 +1189,16 @@
         "en": "Dutch roll"
       },
       "aliases": [],
-      "eras": [],
+      "eras": [
+        "cold-war",
+        "modern"
+      ],
       "categories": [
         "basic-flight"
       ],
-      "status": "candidate",
-      "sensitivity": "normal"
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "dutch-roll"
     },
     {
       "id": "high-altitude-flight",
@@ -1025,13 +1207,18 @@
         "en": "High-altitude flight"
       },
       "aliases": [],
-      "eras": [],
+      "eras": [
+        "ww2",
+        "cold-war",
+        "modern"
+      ],
       "categories": [
         "basic-flight",
         "cold-war-history"
       ],
-      "status": "candidate",
-      "sensitivity": "normal"
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "high-altitude-flight"
     },
     {
       "id": "aerial-refueling",
@@ -1041,6 +1228,7 @@
       },
       "aliases": [],
       "eras": [
+        "pre-ww2",
         "cold-war",
         "modern"
       ],
@@ -1048,8 +1236,9 @@
         "cold-war-history",
         "modern-concepts"
       ],
-      "status": "candidate",
-      "sensitivity": "normal"
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "aerial-refueling"
     },
     {
       "id": "sound-barrier",
@@ -1064,8 +1253,9 @@
       "categories": [
         "cold-war-history"
       ],
-      "status": "candidate",
-      "sensitivity": "normal"
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "sound-barrier"
     },
     {
       "id": "sonic-boom",
@@ -1074,13 +1264,17 @@
         "en": "Sonic boom"
       },
       "aliases": [],
-      "eras": [],
+      "eras": [
+        "cold-war",
+        "modern"
+      ],
       "categories": [
         "cold-war-history",
         "modern-concepts"
       ],
-      "status": "candidate",
-      "sensitivity": "normal"
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "sonic-boom"
     },
     {
       "id": "variable-sweep-wing",
@@ -1092,13 +1286,15 @@
         "swing wing"
       ],
       "eras": [
-        "cold-war"
+        "cold-war",
+        "modern"
       ],
       "categories": [
         "cold-war-history"
       ],
-      "status": "candidate",
-      "sensitivity": "normal"
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "variable-sweep-wing"
     },
     {
       "id": "area-rule",
@@ -1113,8 +1309,9 @@
       "categories": [
         "cold-war-history"
       ],
-      "status": "candidate",
-      "sensitivity": "normal"
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "area-rule"
     },
     {
       "id": "berlin-airlift",
@@ -1129,8 +1326,9 @@
       "categories": [
         "cold-war-history"
       ],
-      "status": "candidate",
-      "sensitivity": "normal"
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "berlin-airlift"
     },
     {
       "id": "vic-formation",
@@ -1139,12 +1337,16 @@
         "en": "Vic formation"
       },
       "aliases": [],
-      "eras": [],
+      "eras": [
+        "pre-ww2",
+        "ww2"
+      ],
       "categories": [
         "formation"
       ],
-      "status": "candidate",
-      "sensitivity": "normal"
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "vic-formation"
     },
     {
       "id": "echelon-formation",
@@ -1153,12 +1355,18 @@
         "en": "Echelon formation"
       },
       "aliases": [],
-      "eras": [],
+      "eras": [
+        "pre-ww2",
+        "ww2",
+        "cold-war",
+        "modern"
+      ],
       "categories": [
         "formation"
       ],
-      "status": "candidate",
-      "sensitivity": "normal"
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "echelon-formation"
     },
     {
       "id": "line-abreast",
@@ -1167,12 +1375,17 @@
         "en": "Line abreast"
       },
       "aliases": [],
-      "eras": [],
+      "eras": [
+        "ww2",
+        "cold-war",
+        "modern"
+      ],
       "categories": [
         "formation"
       ],
-      "status": "candidate",
-      "sensitivity": "normal"
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "line-abreast"
     },
     {
       "id": "trail-formation",
@@ -1181,12 +1394,18 @@
         "en": "Trail formation"
       },
       "aliases": [],
-      "eras": [],
+      "eras": [
+        "pre-ww2",
+        "ww2",
+        "cold-war",
+        "modern"
+      ],
       "categories": [
         "formation"
       ],
-      "status": "candidate",
-      "sensitivity": "normal"
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "trail-formation"
     },
     {
       "id": "diamond-formation",
@@ -1195,12 +1414,16 @@
         "en": "Diamond formation"
       },
       "aliases": [],
-      "eras": [],
+      "eras": [
+        "cold-war",
+        "modern"
+      ],
       "categories": [
         "formation"
       ],
-      "status": "candidate",
-      "sensitivity": "normal"
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "diamond-formation"
     },
     {
       "id": "delta-formation",
@@ -1209,12 +1432,16 @@
         "en": "Delta formation"
       },
       "aliases": [],
-      "eras": [],
+      "eras": [
+        "cold-war",
+        "modern"
+      ],
       "categories": [
         "formation"
       ],
-      "status": "candidate",
-      "sensitivity": "normal"
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "delta-formation"
     },
     {
       "id": "bomb-burst",
@@ -1223,13 +1450,17 @@
         "en": "Bomb burst (display)"
       },
       "aliases": [],
-      "eras": [],
+      "eras": [
+        "cold-war",
+        "modern"
+      ],
       "categories": [
         "formation",
         "aerobatics"
       ],
-      "status": "candidate",
-      "sensitivity": "normal"
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "bomb-burst"
     },
     {
       "id": "chain-home",
@@ -1245,8 +1476,9 @@
       "categories": [
         "ww2-history"
       ],
-      "status": "candidate",
-      "sensitivity": "normal"
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "chain-home"
     },
     {
       "id": "early-jet-aircraft",
@@ -1261,8 +1493,9 @@
       "categories": [
         "ww2-history"
       ],
-      "status": "candidate",
-      "sensitivity": "normal"
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "early-jet-aircraft"
     },
     {
       "id": "carrier-aviation-history",
@@ -1278,8 +1511,9 @@
       "categories": [
         "ww2-history"
       ],
-      "status": "candidate",
-      "sensitivity": "normal"
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "carrier-aviation-history"
     },
     {
       "id": "wasp-pilots",
@@ -1294,8 +1528,9 @@
       "categories": [
         "ww2-history"
       ],
-      "status": "candidate",
-      "sensitivity": "normal"
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "wasp-pilots"
     },
     {
       "id": "air-transport-auxiliary",
@@ -1310,8 +1545,9 @@
       "categories": [
         "ww2-history"
       ],
-      "status": "candidate",
-      "sensitivity": "normal"
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "air-transport-auxiliary"
     },
     {
       "id": "combat-box",
@@ -1327,8 +1563,9 @@
         "ww2-history",
         "formation"
       ],
-      "status": "candidate",
+      "status": "entry",
       "sensitivity": "extra-review",
+      "target": "combat-box",
       "notes": "Combat history: keep historical and non-operational (see CONTENT_GUIDELINES)."
     },
     {
@@ -1345,8 +1582,9 @@
         "ww2-history",
         "formation"
       ],
-      "status": "candidate",
+      "status": "entry",
       "sensitivity": "extra-review",
+      "target": "thach-weave",
       "notes": "Combat history: keep historical and non-operational (see CONTENT_GUIDELINES)."
     },
     {
@@ -1360,10 +1598,12 @@
         "pre-ww2"
       ],
       "categories": [
+        "ww1-history",
         "formation"
       ],
-      "status": "candidate",
+      "status": "entry",
       "sensitivity": "extra-review",
+      "target": "lufbery-circle",
       "notes": "Combat history: keep historical and non-operational (see CONTENT_GUIDELINES)."
     },
     {
@@ -1380,8 +1620,9 @@
         "ww2-history",
         "formation"
       ],
-      "status": "candidate",
+      "status": "entry",
       "sensitivity": "extra-review",
+      "target": "big-wing",
       "notes": "Combat history: keep historical and non-operational (see CONTENT_GUIDELINES)."
     },
     {
@@ -1398,8 +1639,9 @@
         "cold-war-history",
         "formation"
       ],
-      "status": "candidate",
+      "status": "entry",
       "sensitivity": "extra-review",
+      "target": "loose-deuce",
       "notes": "Combat history: keep historical and non-operational (see CONTENT_GUIDELINES)."
     },
     {
@@ -1416,8 +1658,9 @@
         "cold-war-history",
         "formation"
       ],
-      "status": "candidate",
+      "status": "entry",
       "sensitivity": "extra-review",
+      "target": "fluid-four",
       "notes": "Combat history: keep historical and non-operational (see CONTENT_GUIDELINES)."
     },
     {
@@ -1433,8 +1676,9 @@
       "categories": [
         "ww2-history"
       ],
-      "status": "candidate",
+      "status": "entry",
       "sensitivity": "extra-review",
+      "target": "battle-of-britain",
       "notes": "Combat history: keep historical and non-operational (see CONTENT_GUIDELINES)."
     },
     {
@@ -1450,8 +1694,9 @@
       "categories": [
         "ww2-history"
       ],
-      "status": "candidate",
+      "status": "entry",
       "sensitivity": "extra-review",
+      "target": "dowding-system",
       "notes": "Combat history: keep historical and non-operational (see CONTENT_GUIDELINES)."
     },
     {
@@ -1464,9 +1709,12 @@
       "eras": [
         "pre-ww2"
       ],
-      "categories": [],
-      "status": "candidate",
+      "categories": [
+        "ww1-history"
+      ],
+      "status": "entry",
       "sensitivity": "extra-review",
+      "target": "dicta-boelcke",
       "notes": "Combat history: keep historical and non-operational (see CONTENT_GUIDELINES)."
     },
     {
@@ -1479,9 +1727,12 @@
       "eras": [
         "pre-ww2"
       ],
-      "categories": [],
-      "status": "candidate",
+      "categories": [
+        "ww1-history"
+      ],
+      "status": "entry",
       "sensitivity": "extra-review",
+      "target": "fokker-scourge",
       "notes": "Combat history: keep historical and non-operational (see CONTENT_GUIDELINES)."
     },
     {
@@ -1498,8 +1749,9 @@
         "cold-war-history",
         "modern-concepts"
       ],
-      "status": "candidate",
+      "status": "entry",
       "sensitivity": "extra-review",
+      "target": "energy-maneuverability-theory",
       "notes": "Combat history: keep historical and non-operational (see CONTENT_GUIDELINES)."
     },
     {
@@ -1515,8 +1767,9 @@
       "categories": [
         "cold-war-history"
       ],
-      "status": "candidate",
+      "status": "entry",
       "sensitivity": "extra-review",
+      "target": "ooda-loop",
       "notes": "Combat history: keep historical and non-operational (see CONTENT_GUIDELINES)."
     },
     {
@@ -1527,13 +1780,15 @@
       },
       "aliases": [],
       "eras": [
-        "cold-war"
+        "cold-war",
+        "modern"
       ],
       "categories": [
         "cold-war-history"
       ],
-      "status": "candidate",
+      "status": "entry",
       "sensitivity": "extra-review",
+      "target": "topgun-history",
       "notes": "Combat history: keep historical and non-operational (see CONTENT_GUIDELINES)."
     },
     {
@@ -1550,9 +1805,64 @@
       "categories": [
         "cold-war-history"
       ],
-      "status": "candidate",
+      "status": "entry",
       "sensitivity": "extra-review",
+      "target": "red-flag-history",
       "notes": "Combat history: keep historical and non-operational (see CONTENT_GUIDELINES)."
+    },
+    {
+      "id": "steep-spiral",
+      "name": {
+        "zh-TW": "大坡度螺旋下降",
+        "en": "Steep spiral"
+      },
+      "aliases": [],
+      "eras": [
+        "modern"
+      ],
+      "categories": [
+        "basic-flight"
+      ],
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "steep-spiral",
+      "notes": "Added in batch 2 to fill a gap in basic training maneuvers (FAA Airplane Flying Handbook); reviewers to confirm inclusion."
+    },
+    {
+      "id": "emergency-descent",
+      "name": {
+        "zh-TW": "緊急下降",
+        "en": "Emergency descent"
+      },
+      "aliases": [],
+      "eras": [
+        "modern"
+      ],
+      "categories": [
+        "basic-flight"
+      ],
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "emergency-descent",
+      "notes": "Added in batch 2 to fill a gap in basic training maneuvers (FAA Airplane Flying Handbook); reviewers to confirm inclusion."
+    },
+    {
+      "id": "power-off-180-approach",
+      "name": {
+        "zh-TW": "無動力 180° 精準進場",
+        "en": "Power-off 180° accuracy approach"
+      },
+      "aliases": [],
+      "eras": [
+        "modern"
+      ],
+      "categories": [
+        "basic-flight"
+      ],
+      "status": "entry",
+      "sensitivity": "normal",
+      "target": "power-off-180-approach",
+      "notes": "Added in batch 2 to fill a gap in basic training maneuvers (FAA Airplane Flying Handbook); reviewers to confirm inclusion."
     }
   ]
 }

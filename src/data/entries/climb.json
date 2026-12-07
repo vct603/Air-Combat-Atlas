@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "climb",
+  "slug": "climb",
+  "name": {
+    "zh-TW": "爬升",
+    "en": "Climb"
+  },
+  "aliases": [
+    "climbing",
+    "上升"
+  ],
+  "eras": [
+    "modern"
+  ],
+  "categories": [
+    "basic-flight"
+  ],
+  "tags": [
+    "基本操作",
+    "fundamentals"
+  ],
+  "description": {
+    "zh-TW": "爬升是讓飛機以穩定的空速持續增加高度。進入爬升時抬起機頭並增加推力，到達目標高度前提早改平，再調回巡航推力。",
+    "en": "A climb gains height at a steady airspeed. The pilot raises the nose and adds power to enter, starts levelling off a little before the target altitude, then reduces to cruise power."
+  },
+  "history": {
+    "zh-TW": "",
+    "en": ""
+  },
+  "principles": {
+    "zh-TW": "飛機能否持續爬升取決於「剩餘推力」：推力扣除阻力後剩下的部分用來增加位能。最大爬升角與最大爬升率對應不同的空速，常用於起飛越障與一般爬升。",
+    "en": "Whether an aircraft can keep climbing depends on excess thrust: what is left after drag goes into gaining potential energy. The best angle and best rate of climb occur at different airspeeds, used respectively for clearing obstacles and for normal climbs."
+  },
+  "thumbnail": {
+    "src": "thumbnails/climb.webp",
+    "alt": {
+      "zh-TW": "爬升的 3D 示意圖：飛機抬起機頭以固定角度爬升後改平。",
+      "en": "3D illustration of a climb: the aircraft raises its nose, climbs at a steady angle and levels off."
+    }
+  },
+  "animation": {
+    "id": "climb"
+  },
+  "aircraft": [
+    "generic-trainer",
+    "generic-prop",
+    "generic-jet"
+  ],
+  "annotations": [
+    {
+      "id": "raise-nose",
+      "start": 2.1,
+      "end": 3.1,
+      "text": {
+        "zh-TW": "抬起機頭建立爬升姿態",
+        "en": "Raise the nose to the climb attitude"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "climb",
+      "start": 3.3,
+      "end": 9.1,
+      "text": {
+        "zh-TW": "以穩定空速爬升",
+        "en": "Climb at a steady airspeed"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "level-off",
+      "start": 9.3,
+      "end": 12.3,
+      "text": {
+        "zh-TW": "到達高度前提早改平",
+        "en": "Level off just before the target altitude"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    }
+  ],
+  "related": [
+    "straight-and-level",
+    "descent",
+    "short-field-takeoff"
+  ],
+  "glossaryTerms": [
+    "airspeed",
+    "pitch"
+  ],
+  "references": [
+    {
+      "id": "faa-afh-8083-3c",
+      "author": "Federal Aviation Administration",
+      "title": "Airplane Flying Handbook (FAA-H-8083-3C)",
+      "year": 2021,
+      "publication": "U.S. Department of Transportation, Federal Aviation Administration",
+      "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/airplane_handbook",
+      "claim": "說明爬升的進入、維持與改平 / Describes entering, maintaining and levelling off from a climb"
+    }
+  ],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "animation",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "scripts/animation-recipes/climb.json"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Rendered by scripts/generate-thumbnails.ts"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 本站只作一般說明，不提供操作程序；學飛請依核准教材與教官指導。"
+}

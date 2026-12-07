@@ -25,6 +25,12 @@ describe('catalogue search', () => {
     expect(top('pugachev cobar')).toBe('pugachev-cobra')
   })
 
+  it('ranks an exact name above aliases that merely contain it', () => {
+    expect(top('Loop')).toBe('loop')
+    expect(top('尾旋')).toBe('spin')
+    expect(index.search('筋斗').slice(1)).toContain('avalanche')
+  })
+
   it('returns everything for an empty query and nothing for nonsense', () => {
     expect(index.search('  ')).toHaveLength(entries.length)
     expect(index.search('zzqxjv')).toEqual([])

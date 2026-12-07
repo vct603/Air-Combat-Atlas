@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "id": "dowding-system",
+  "slug": "dowding-system",
+  "name": {
+    "zh-TW": "道丁系統",
+    "en": "Dowding system"
+  },
+  "aliases": [
+    "Dowding system",
+    "道丁防空系統",
+    "integrated air defence"
+  ],
+  "eras": [
+    "ww2"
+  ],
+  "categories": [
+    "ww2-history"
+  ],
+  "tags": [
+    "防空",
+    "air defence",
+    "指揮管制",
+    "command and control"
+  ],
+  "description": {
+    "zh-TW": "道丁系統是英國皇家空軍戰鬥機司令部在休·道丁（Hugh Dowding）領導下建立的整合防空網：把雷達、目視觀測、過濾室、作戰室與通訊網路連成一體，把來襲資訊迅速轉成戰機的升空與引導指令。",
+    "en": "The Dowding system was the integrated air-defence network built by RAF Fighter Command under Hugh Dowding. It linked radar, visual observers, a filter room, operations rooms and a communications network, turning reports of incoming raids rapidly into orders to launch and direct fighters."
+  },
+  "history": {
+    "zh-TW": "系統在 1930 年代後半建立，總部設於本特利修道院（Bentley Priory）。它在不列顛空戰中發揮了關鍵作用，常被視為現代整合防空與指揮管制系統的先驅。",
+    "en": "The system was built in the late 1930s, with its headquarters at Bentley Priory. It played a key role in the Battle of Britain and is often seen as a forerunner of modern integrated air-defence and command-and-control systems."
+  },
+  "principles": {
+    "zh-TW": "不同來源的報告會互相矛盾或重複，「過濾室」負責整合成一張可信的空情圖，再分發給各大隊與分區作戰室；各分區再以無線電引導戰機。這種把資訊集中整理、分層下達的設計，是系統的核心。",
+    "en": "Reports from different sources could conflict or duplicate each other, so a filter room merged them into one reliable picture, which was passed to group and sector operations rooms; sectors then guided fighters by radio. Centralising information and passing decisions down in layers was the heart of the design."
+  },
+  "thumbnail": {
+    "src": "thumbnails/dowding-system.svg",
+    "alt": {
+      "zh-TW": "道丁系統的靜態圖解：雷達塔與觀測哨的資訊匯入過濾室與作戰室，再分配到各分區與戰鬥機。",
+      "en": "Static illustration of the Dowding system: radar towers and observers feed a filter room and operations room, which pass orders to sectors and fighters."
+    }
+  },
+  "animation": null,
+  "aircraft": [],
+  "annotations": [],
+  "related": [
+    "chain-home",
+    "battle-of-britain",
+    "big-wing"
+  ],
+  "glossaryTerms": [],
+  "references": [
+    {
+      "id": "bungay-2000",
+      "author": "Stephen Bungay",
+      "title": "The Most Dangerous Enemy: A History of the Battle of Britain",
+      "year": 2000,
+      "publication": "Aurum Press",
+      "claim": "詳述道丁系統的組成與運作 / Describes the composition and working of the Dowding system"
+    }
+  ],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Original SVG illustration"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 涉及戰鬥史：內容維持在歷史敘述層次，不提供戰術或作戰指引；需兩位審核者確認。"
+}

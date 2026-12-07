@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "id": "fokker-scourge",
+  "slug": "fokker-scourge",
+  "name": {
+    "zh-TW": "福克災難",
+    "en": "Fokker Scourge"
+  },
+  "aliases": [
+    "Fokker Scourge",
+    "福克之災",
+    "Fokker Eindecker"
+  ],
+  "eras": [
+    "pre-ww2"
+  ],
+  "categories": [
+    "ww1-history"
+  ],
+  "tags": [
+    "一戰",
+    "WWI",
+    "同步射擊",
+    "synchronised gun"
+  ],
+  "description": {
+    "zh-TW": "福克災難是英方對 1915 年中至 1916 年初的稱呼：德國福克 E 型單翼機（Eindecker）配備能穿過螺旋槳射擊的同步機槍後，協約國飛機在西線遭受重大損失的時期。",
+    "en": "The \"Fokker Scourge\" was the British name for the period from mid-1915 to early 1916 when German Fokker E-type monoplanes (Eindecker), armed with a machine gun synchronised to fire through the propeller, inflicted heavy losses on Allied aircraft on the Western Front."
+  },
+  "history": {
+    "zh-TW": "同步裝置讓飛行員可以直接把飛機對準目標射擊，是戰鬥機發展的轉折點。馬克斯·殷麥曼與奧斯瓦爾德·波爾克都曾駕駛福克單翼機。協約國後來以紐波特 11 型、DH.2 等新機型扭轉局勢。損失規模與歷史評價需以來源核對。",
+    "en": "The synchronisation gear let pilots aim the whole aircraft at the target, a turning point in fighter development. Max Immelmann and Oswald Boelcke both flew Fokker monoplanes. The Allies later regained the balance with new types such as the Nieuport 11 and the DH.2. The scale of losses and the historical assessment need checking against sources."
+  },
+  "principles": {
+    "zh-TW": "螺旋槳槳葉會擋住正前方的射擊線。同步（射擊斷續）裝置以機械方式連結發動機與機槍，只在槳葉不在槍口前方時擊發，讓子彈從槳葉之間穿過。",
+    "en": "Propeller blades cross the line of fire straight ahead. A synchronisation (interrupter) gear mechanically links the engine to the gun so it fires only when no blade is in front of the muzzle, sending the rounds between the blades."
+  },
+  "thumbnail": {
+    "src": "thumbnails/fokker-scourge.svg",
+    "alt": {
+      "zh-TW": "福克災難的靜態圖解：單翼機的機槍射擊線穿過螺旋槳旋轉範圍，旁邊為同步裝置的齒輪示意。",
+      "en": "Static illustration of the Fokker Scourge: a monoplane's line of fire passing through the propeller disc, with a gear symbolising the synchronisation mechanism."
+    }
+  },
+  "animation": null,
+  "aircraft": [],
+  "annotations": [],
+  "related": [
+    "dicta-boelcke",
+    "immelmann-turn",
+    "lufbery-circle"
+  ],
+  "glossaryTerms": [],
+  "references": [],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Original SVG illustration"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 涉及戰鬥史：內容維持在歷史敘述層次，不提供戰術或作戰指引；需兩位審核者確認。 分類「一戰航空史」為本批新增，需審核者確認。 尚無可引用來源，需補充。"
+}

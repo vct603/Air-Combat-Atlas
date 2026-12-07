@@ -1,0 +1,16 @@
+{
+  "id": "soft-field-landing",
+  "groundClearance": 3,
+  "tracks": [
+    {
+      "id": "aircraft",
+      "start": {"pitch": -3},
+      "segments": [
+        { "duration": 3, "speed": 20, "velocity": "world", "direction": [0, -0.06, -1] },
+        { "duration": 2.2, "toAttitude": { "heading": 0, "pitch": 7 }, "ease": "smooth", "velocity": "world", "direction": [0, -0.025, -1], "speedTo": 14 },
+        { "duration": 2.5, "toAttitude": { "heading": 0, "pitch": 6 }, "ease": "smooth", "velocity": "world", "direction": [0, 0, -1], "speedTo": 7 },
+        { "duration": 2.5, "toAttitude": { "heading": 0, "pitch": 0 }, "ease": "smooth", "velocity": "world", "direction": [0, 0, -1], "speedTo": 2 }
+      ]
+    }
+  ]
+}

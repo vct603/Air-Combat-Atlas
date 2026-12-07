@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "id": "delta-formation",
+  "slug": "delta-formation",
+  "name": {
+    "zh-TW": "三角隊形",
+    "en": "Delta formation"
+  },
+  "aliases": [
+    "delta",
+    "六機三角隊形",
+    "big delta"
+  ],
+  "eras": [
+    "cold-war",
+    "modern"
+  ],
+  "categories": [
+    "formation"
+  ],
+  "tags": [
+    "編隊",
+    "formation"
+  ],
+  "description": {
+    "zh-TW": "三角隊形是多架飛機排成實心三角形的隊形，例如六機以 1-2-3 排列。它常見於飛行表演的大編隊通場。",
+    "en": "A delta formation arranges several aircraft into a solid triangle, for example six aircraft in rows of one, two and three. It is a common large-formation pass in flying displays."
+  },
+  "history": {
+    "zh-TW": "",
+    "en": ""
+  },
+  "principles": {
+    "zh-TW": "大編隊中每架飛機都以鄰近飛機為參考保持位置，因此位置誤差會沿隊形傳遞；越外側的飛機在轉彎時速度變化越大。",
+    "en": "In a large formation each aircraft holds position on its neighbours, so errors can propagate through the formation, and aircraft on the outside experience larger speed changes in turns."
+  },
+  "thumbnail": {
+    "src": "thumbnails/delta-formation.svg",
+    "alt": {
+      "zh-TW": "三角隊形的靜態圖解：六架飛機排成實心三角形。",
+      "en": "Static illustration of a delta formation: six aircraft arranged as a solid triangle."
+    }
+  },
+  "animation": null,
+  "aircraft": [],
+  "annotations": [],
+  "related": [
+    "diamond-formation",
+    "vic-formation",
+    "aerobatic-display-teams"
+  ],
+  "glossaryTerms": [],
+  "references": [],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Original SVG illustration"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 隊形間距與用途依時代、軍種與表演隊而異，需以來源核對。 尚無可引用來源，需補充。"
+}

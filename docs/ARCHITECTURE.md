@@ -94,7 +94,7 @@ Schema 定義在 `src/schema/`，版本號 `schemaVersion: 1`。所有物件為 
 
 `public/animations/<id>.json`：`fps`、`duration`、`tracks[{ id, label?, keyframes: [t, x, y, z, qx, qy, qz, qw][] }]`、`source`、`license`。座標系：機頭 −Z、機背 +Y、右翼 +X；地面為 y = 0。
 
-動畫由 `scripts/animation-recipes/*.json`（運動學配方：分段的滾轉、俯仰、偏航速率與速度）經 `scripts/generate-animations.ts` 離線積分產生，每段 8 個子步、以 30 fps 重新取樣。CI 會用 `--check` 確認產物與配方一致。網站本身從不執行模擬。
+動畫由 `scripts/animation-recipes/*.json`（運動學配方：分段的滾轉、俯仰、偏航速率、速度、運動方向與目標姿態，見該資料夾 README）經 `scripts/generate-animations.ts` 離線積分產生，每段 8 個子步、以 30 fps 重新取樣。CI 會用 `--check` 確認產物與配方一致。網站本身從不執行模擬。
 
 ## 路由與部署 Routing and hosting
 

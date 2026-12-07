@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "id": "level-turn",
+  "slug": "level-turn",
+  "name": {
+    "zh-TW": "水平轉彎",
+    "en": "Level turn"
+  },
+  "aliases": [
+    "medium-banked turn",
+    "中坡度轉彎",
+    "協調轉彎"
+  ],
+  "eras": [
+    "modern"
+  ],
+  "categories": [
+    "basic-flight"
+  ],
+  "tags": [
+    "轉彎",
+    "turn",
+    "基本操作",
+    "fundamentals"
+  ],
+  "description": {
+    "zh-TW": "水平轉彎是在保持高度的情況下，以固定坡度改變航向。一般訓練以中等坡度（約 20–45°）練習，坡度超過約 45° 的轉彎另以「大坡度轉彎」說明。",
+    "en": "A level turn changes heading at a constant bank angle while holding altitude. Training usually uses medium banks of roughly 20–45°; turns steeper than about 45° are covered under \"steep turn\"."
+  },
+  "history": {
+    "zh-TW": "",
+    "en": ""
+  },
+  "principles": {
+    "zh-TW": "轉彎時升力傾斜，其水平分量讓飛機轉向，垂直分量抵抗重量。因此轉彎中需要比平飛更大的總升力，飛行員要稍微帶桿；方向舵則用來保持協調、避免側滑。",
+    "en": "In a turn the lift is tilted: its horizontal component turns the aircraft while the vertical component supports the weight. Total lift must therefore exceed that in level flight, so the pilot adds a little back pressure, and rudder keeps the turn coordinated without slip."
+  },
+  "thumbnail": {
+    "src": "thumbnails/level-turn.webp",
+    "alt": {
+      "zh-TW": "水平轉彎的 3D 示意圖：飛機以中等坡度轉彎 180°。",
+      "en": "3D illustration of a level turn: the aircraft turns through 180° at a medium bank."
+    }
+  },
+  "animation": {
+    "id": "level-turn"
+  },
+  "aircraft": [
+    "generic-trainer",
+    "generic-prop",
+    "generic-jet"
+  ],
+  "annotations": [
+    {
+      "id": "roll-in",
+      "start": 2.1,
+      "end": 3.1,
+      "text": {
+        "zh-TW": "滾轉建立坡度",
+        "en": "Roll in to the bank angle"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "turn",
+      "start": 3.3,
+      "end": 12.1,
+      "text": {
+        "zh-TW": "保持坡度與高度的協調轉彎",
+        "en": "Coordinated turn at constant bank and height"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "roll-out",
+      "start": 12.3,
+      "end": 15.3,
+      "text": {
+        "zh-TW": "回正機翼恢復直線飛行",
+        "en": "Roll out to straight flight"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    }
+  ],
+  "related": [
+    "steep-turn",
+    "straight-and-level",
+    "turns-around-a-point"
+  ],
+  "glossaryTerms": [
+    "bank-angle",
+    "coordinated-flight",
+    "turn-rate-and-radius",
+    "load-factor"
+  ],
+  "references": [
+    {
+      "id": "faa-afh-8083-3c",
+      "author": "Federal Aviation Administration",
+      "title": "Airplane Flying Handbook (FAA-H-8083-3C)",
+      "year": 2021,
+      "publication": "U.S. Department of Transportation, Federal Aviation Administration",
+      "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/airplane_handbook",
+      "claim": "說明轉彎的力學與協調操作 / Describes the forces in a turn and coordinated control"
+    }
+  ],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "animation",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "scripts/animation-recipes/level-turn.json"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Rendered by scripts/generate-thumbnails.ts"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 與「大坡度轉彎」的分界請審核者確認是否需要合併。 本站只作一般說明，不提供操作程序；學飛請依核准教材與教官指導。"
+}

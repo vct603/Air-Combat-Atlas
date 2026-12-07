@@ -1,0 +1,19 @@
+{
+  "id": "slow-flight",
+  "groundClearance": 20,
+  "tracks": [
+    {
+      "id": "aircraft",
+      "segments": [
+        { "duration": 2, "speed": 26 },
+        { "duration": 1.6, "pitch": 10, "ease": "smooth", "velocity": "keep", "speedTo": 13 },
+        { "duration": 2.5, "velocity": "keep" },
+        { "duration": 1.2, "roll": 12, "ease": "smooth", "velocity": "keep" },
+        { "duration": 3, "turn": 50, "velocity": "keep" },
+        { "duration": 1.2, "roll": -12, "ease": "smooth", "velocity": "keep" },
+        { "duration": 1.6, "pitch": -10, "ease": "smooth", "velocity": "keep", "speedTo": 24 },
+        { "duration": 2 }
+      ]
+    }
+  ]
+}

@@ -35,8 +35,9 @@ describe('HomePage', () => {
 
   it('restores filters from the URL', () => {
     renderAt('/?cat=formation')
-    const names = screen.getAllByRole('link').map((a) => a.textContent)
-    expect(names.length).toBeGreaterThan(0)
-    for (const name of names) expect(name).toMatch(/formation/i)
+    const expected = CONTENT.entries.filter((e) => e.categories.includes('formation'))
+    const hrefs = screen.getAllByRole('link').map((a) => a.getAttribute('href'))
+    expect(expected.length).toBeGreaterThan(0)
+    expect(hrefs.sort()).toEqual(expected.map((e) => `/maneuver/${e.slug}`).sort())
   })
 })

@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "id": "turns-around-a-point",
+  "slug": "turns-around-a-point",
+  "name": {
+    "zh-TW": "繞點轉彎",
+    "en": "Turns around a point"
+  },
+  "aliases": [
+    "turn around a point",
+    "繞定點轉彎"
+  ],
+  "eras": [
+    "modern"
+  ],
+  "categories": [
+    "basic-flight"
+  ],
+  "tags": [
+    "地面參考機動",
+    "ground reference maneuver"
+  ],
+  "description": {
+    "zh-TW": "繞點轉彎是以地面上的一個參考點為圓心，保持固定距離繞飛一圈或多圈的地面參考機動。練習重點是在風的影響下調整坡度，讓地面軌跡維持圓形。",
+    "en": "Turns around a point is a ground-reference maneuver in which the aircraft circles a point on the ground at a constant distance. The skill is adjusting the bank angle for the wind so the ground track stays circular."
+  },
+  "history": {
+    "zh-TW": "",
+    "en": ""
+  },
+  "principles": {
+    "zh-TW": "有風時，順風段地速較快，需要較大坡度才能維持相同半徑；逆風段地速較慢，坡度要減小。示意動畫在無風條件下呈現，因此坡度固定、軌跡為正圓。",
+    "en": "With wind, groundspeed is higher downwind, so a steeper bank is needed to hold the radius, and lower upwind, so the bank is reduced. The animation assumes no wind, so the bank is constant and the track a perfect circle."
+  },
+  "thumbnail": {
+    "src": "thumbnails/turns-around-a-point.webp",
+    "alt": {
+      "zh-TW": "繞點轉彎的 3D 示意圖：飛機以固定半徑繞地面參考點飛行一圈。",
+      "en": "3D illustration of turns around a point: the aircraft circles a ground reference point at constant radius."
+    }
+  },
+  "animation": {
+    "id": "turns-around-a-point",
+    "thumbnailTime": 9.0
+  },
+  "aircraft": [
+    "generic-trainer",
+    "generic-prop",
+    "generic-jet"
+  ],
+  "annotations": [
+    {
+      "id": "enter",
+      "start": 2.1,
+      "end": 3.1,
+      "text": {
+        "zh-TW": "建立坡度進入轉彎",
+        "en": "Roll in to start the circle"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "circle",
+      "start": 3.3,
+      "end": 15.1,
+      "text": {
+        "zh-TW": "與參考點保持固定距離",
+        "en": "Keep a constant distance from the point"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "point",
+      "start": 3.3,
+      "end": 15.1,
+      "text": {
+        "zh-TW": "地面參考點",
+        "en": "Ground reference point"
+      },
+      "anchor": {
+        "type": "world",
+        "position": [
+          0.0,
+          0,
+          0.1
+        ]
+      }
+    }
+  ],
+  "related": [
+    "s-turns",
+    "rectangular-course",
+    "eights-on-pylons"
+  ],
+  "glossaryTerms": [
+    "bank-angle",
+    "turn-rate-and-radius"
+  ],
+  "references": [
+    {
+      "id": "faa-afh-8083-3c",
+      "author": "Federal Aviation Administration",
+      "title": "Airplane Flying Handbook (FAA-H-8083-3C)",
+      "year": 2021,
+      "publication": "U.S. Department of Transportation, Federal Aviation Administration",
+      "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/airplane_handbook",
+      "claim": "說明地面參考機動中的繞點轉彎與風的修正 / Describes turns around a point and wind correction"
+    }
+  ],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "animation",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "scripts/animation-recipes/turns-around-a-point.json"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Rendered by scripts/generate-thumbnails.ts"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 示意動畫未模擬風的影響。 本站只作一般說明，不提供操作程序；學飛請依核准教材與教官指導。"
+}

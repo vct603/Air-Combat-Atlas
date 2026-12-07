@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "id": "humpty-bump",
+  "slug": "humpty-bump",
+  "name": {
+    "zh-TW": "駝峰",
+    "en": "Humpty bump"
+  },
+  "aliases": [
+    "humpty",
+    "駝峰機動",
+    "駝峰筋斗"
+  ],
+  "eras": [
+    "cold-war",
+    "modern"
+  ],
+  "categories": [
+    "aerobatics"
+  ],
+  "tags": [
+    "垂直機動",
+    "vertical",
+    "轉向",
+    "reversal"
+  ],
+  "description": {
+    "zh-TW": "駝峰由垂直爬升線、頂端的小半徑半筋斗與垂直下降線組成，側面看像一個窄長的駝峰。它是競賽與表演中常用的轉向動作，常在垂直線上加入滾轉。",
+    "en": "A humpty bump is a vertical up line, a tight half loop at the top and a vertical down line, tracing a narrow hump when seen from the side. It is a common reversal in competition and display sequences, often with rolls on the vertical lines."
+  },
+  "history": {
+    "zh-TW": "",
+    "en": ""
+  },
+  "principles": {
+    "zh-TW": "頂端的半筋斗通常在較低速度下完成，半徑比普通筋斗小。與失速迴轉不同，駝峰在頂端是以俯仰方向繞過去，而不是以偏航方式轉向，因此下降線會落在爬升線旁邊而不是同一條線上。",
+    "en": "The half loop at the top is flown at lower speed, so its radius is smaller than a normal loop. Unlike a hammerhead, a humpty goes over the top in pitch rather than pivoting in yaw, so the down line sits beside the up line rather than on it."
+  },
+  "thumbnail": {
+    "src": "thumbnails/humpty-bump.webp",
+    "alt": {
+      "zh-TW": "駝峰的 3D 示意圖：垂直爬升、頂端小半筋斗、垂直下降後改出。",
+      "en": "3D illustration of a humpty bump: vertical climb, tight half loop at the top, vertical descent and pull-out."
+    }
+  },
+  "animation": {
+    "id": "humpty-bump",
+    "thumbnailTime": 6.2
+  },
+  "aircraft": [
+    "generic-prop",
+    "generic-trainer",
+    "generic-jet"
+  ],
+  "annotations": [
+    {
+      "id": "up-line",
+      "start": 2.1,
+      "end": 5.0,
+      "text": {
+        "zh-TW": "拉成垂直爬升線",
+        "en": "Pull onto a vertical up line"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "top",
+      "start": 5.2,
+      "end": 7.2,
+      "text": {
+        "zh-TW": "頂端做小半徑半筋斗",
+        "en": "A tight half loop over the top"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "down-line",
+      "start": 7.4,
+      "end": 11.8,
+      "text": {
+        "zh-TW": "垂直下降後拉起改出",
+        "en": "Vertical down line, then pull out"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    }
+  ],
+  "related": [
+    "hammerhead",
+    "vertical-roll",
+    "loop"
+  ],
+  "glossaryTerms": [
+    "pitch",
+    "load-factor"
+  ],
+  "references": [
+    {
+      "id": "fai-aresti-catalogue",
+      "author": "Fédération Aéronautique Internationale (FAI), Aerobatics Commission (CIVA)",
+      "title": "Aresti Aerobatic Catalogue (FAI Aerobatics Catalogue)",
+      "year": null,
+      "publication": "FAI / CIVA; edition and figure numbers to be verified",
+      "claim": "競賽特技飛行動作目錄，收錄此類動作及其標記方式（版本與編號待核對） / Competition aerobatics catalogue that includes this figure family and its notation (edition and figure numbers to be verified)"
+    }
+  ],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "animation",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "scripts/animation-recipes/humpty-bump.json"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Rendered by scripts/generate-thumbnails.ts"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 年代分類為暫定，需內容審核者確認。"
+}

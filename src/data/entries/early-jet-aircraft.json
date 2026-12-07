@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "early-jet-aircraft",
+  "slug": "early-jet-aircraft",
+  "name": {
+    "zh-TW": "早期噴射機",
+    "en": "Early jet aircraft"
+  },
+  "aliases": [
+    "first jet aircraft",
+    "第一代噴射機",
+    "噴射機的誕生"
+  ],
+  "eras": [
+    "ww2"
+  ],
+  "categories": [
+    "ww2-history"
+  ],
+  "tags": [
+    "噴射發動機",
+    "jet engine"
+  ],
+  "description": {
+    "zh-TW": "早期噴射機是指 1930 年代末至 1940 年代中期出現、以渦輪噴射發動機取代活塞發動機與螺旋槳的第一批飛機。它們開啟了高速飛行的時代。",
+    "en": "Early jet aircraft are the first aircraft, from the late 1930s to the mid-1940s, to replace piston engines and propellers with turbojets. They opened the era of high-speed flight."
+  },
+  "history": {
+    "zh-TW": "英國的法蘭克·惠特爾（Frank Whittle）與德國的漢斯·馮·奧海恩（Hans von Ohain）各自獨立發展噴射發動機。亨克爾 He 178 於 1939 年 8 月完成首次噴射動力飛行；英國的格羅斯特 E.28/39 於 1941 年首飛。二戰末期，德國 Me 262 與英國格羅斯特流星式成為最早投入服役的噴射戰鬥機。",
+    "en": "Frank Whittle in Britain and Hans von Ohain in Germany developed jet engines independently. The Heinkel He 178 made the first jet-powered flight in August 1939, and Britain's Gloster E.28/39 flew in 1941. Late in the Second World War the German Me 262 and the British Gloster Meteor became the first jet fighters in service."
+  },
+  "principles": {
+    "zh-TW": "渦輪噴射發動機以壓縮機壓縮空氣、在燃燒室加熱後經渦輪膨脹，再從噴嘴高速噴出產生推力。螺旋槳在接近音速時效率急劇下降，噴射推力則能在高速時保持，因此成為高速飛行的關鍵。早期發動機壽命短、加速反應慢。",
+    "en": "A turbojet compresses air, heats it in a combustion chamber, expands it through a turbine and expels it at high speed through a nozzle to produce thrust. Propellers lose efficiency rapidly near the speed of sound, while jet thrust holds up at high speed, making jets the key to fast flight. Early engines had short lives and slow throttle response."
+  },
+  "thumbnail": {
+    "src": "thumbnails/early-jet-aircraft.svg",
+    "alt": {
+      "zh-TW": "早期噴射機的靜態圖解：俯視的雙發噴射機，機翼下兩具發動機噴出氣流。",
+      "en": "Static illustration of an early jet aircraft: a twin-engine jet seen from above, exhaust trailing from two engines under the wings."
+    }
+  },
+  "animation": null,
+  "aircraft": [],
+  "annotations": [],
+  "related": [
+    "sound-barrier",
+    "variable-sweep-wing",
+    "area-rule"
+  ],
+  "glossaryTerms": [],
+  "references": [
+    {
+      "id": "loftin-1985",
+      "author": "Laurence K. Loftin Jr.",
+      "title": "Quest for Performance: The Evolution of Modern Aircraft (NASA SP-468)",
+      "year": 1985,
+      "publication": "National Aeronautics and Space Administration, Scientific and Technical Information Branch",
+      "claim": "記述噴射推進的出現與早期噴射機的發展 / Describes the arrival of jet propulsion and early jet aircraft"
+    }
+  ],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Original SVG illustration"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 各機首飛日期需以來源核對。"
+}

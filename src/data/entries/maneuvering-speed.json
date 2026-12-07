@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "maneuvering-speed",
+  "slug": "maneuvering-speed",
+  "name": {
+    "zh-TW": "設計機動速度",
+    "en": "Design maneuvering speed"
+  },
+  "aliases": [
+    "VA",
+    "maneuvering speed",
+    "機動速度",
+    "設計操縱速度"
+  ],
+  "eras": [
+    "modern"
+  ],
+  "categories": [
+    "basic-flight"
+  ],
+  "tags": [
+    "速度限制",
+    "speed limit",
+    "結構",
+    "structure"
+  ],
+  "description": {
+    "zh-TW": "設計機動速度（VA）是飛機在此速度或以下時，即使做出完全而突然的操縱，機翼也會先失速、而不會超過結構負載限制的速度。它常被用來作為亂流中減速的參考。",
+    "en": "Design maneuvering speed (VA) is the speed at or below which a full, abrupt control input will stall the wing before the structural load limit is exceeded. It is often used as a reference for slowing down in turbulence."
+  },
+  "history": {
+    "zh-TW": "",
+    "en": ""
+  },
+  "principles": {
+    "zh-TW": "失速限制了機翼能產生的最大升力。速度越低，最大可產生的負載因數越小；在 VA 時，失速時的負載剛好等於限制負載。VA 會隨重量變化，重量越輕 VA 越低。需注意 VA 並不保護連續反向的大幅操縱。",
+    "en": "The stall limits the maximum lift the wing can produce, so the lower the speed, the lower the maximum load factor. At VA, the load at the stall equals the limit load. VA varies with weight — lighter aircraft have a lower VA — and it does not protect against repeated full reversals of the controls."
+  },
+  "thumbnail": {
+    "src": "thumbnails/maneuvering-speed.svg",
+    "alt": {
+      "zh-TW": "設計機動速度的靜態圖解：空速表的色帶與標示 VA 的指標。",
+      "en": "Static illustration of maneuvering speed: an airspeed indicator with its coloured arcs and a mark at VA."
+    }
+  },
+  "animation": null,
+  "aircraft": [],
+  "annotations": [],
+  "related": [
+    "v-n-diagram",
+    "steep-turn"
+  ],
+  "glossaryTerms": [
+    "load-factor",
+    "stall",
+    "airspeed"
+  ],
+  "references": [
+    {
+      "id": "faa-phak-8083-25c",
+      "author": "Federal Aviation Administration",
+      "title": "Pilot's Handbook of Aeronautical Knowledge (FAA-H-8083-25C)",
+      "year": 2023,
+      "publication": "U.S. Department of Transportation, Federal Aviation Administration",
+      "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak",
+      "claim": "說明設計機動速度及其隨重量的變化 / Explains design maneuvering speed and how it changes with weight"
+    }
+  ],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Original SVG illustration"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。"
+}

@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "id": "torque-roll",
+  "slug": "torque-roll",
+  "name": {
+    "zh-TW": "扭力滾轉",
+    "en": "Torque roll"
+  },
+  "aliases": [
+    "torque roll",
+    "扭矩滾轉"
+  ],
+  "eras": [
+    "modern"
+  ],
+  "categories": [
+    "aerobatics"
+  ],
+  "tags": [
+    "螺旋槳",
+    "propeller",
+    "低速",
+    "low speed"
+  ],
+  "description": {
+    "zh-TW": "扭力滾轉是螺旋槳特技機在垂直爬升至速度耗盡後，機身受發動機扭力影響而反向滾轉，同時向後滑落的表演動作。它常見於自由表演，強調低速下的控制。",
+    "en": "A torque roll is a display figure for propeller aerobatic aircraft: after a vertical climb runs out of speed, engine torque rolls the airframe the opposite way to the propeller while the aircraft slides backwards. It is a freestyle figure that shows off control at very low speed."
+  },
+  "history": {
+    "zh-TW": "",
+    "en": ""
+  },
+  "principles": {
+    "zh-TW": "螺旋槳朝一個方向旋轉時，根據牛頓第三定律，機身會受到反方向的扭力。正常飛行中副翼可以抵銷這個扭力，但速度接近零時副翼失去效能，扭力就使機身滾轉。螺旋槳吹過尾翼的滑流仍可讓方向舵與升降舵保有部分控制。",
+    "en": "A propeller turning one way pushes the airframe the other way (Newton's third law). In normal flight the ailerons cancel this torque, but near zero airspeed they lose effectiveness and the torque rolls the airframe. Propeller slipstream over the tail keeps some rudder and elevator authority."
+  },
+  "thumbnail": {
+    "src": "thumbnails/torque-roll.webp",
+    "alt": {
+      "zh-TW": "扭力滾轉的 3D 示意圖：垂直爬升至速度耗盡後一邊滾轉一邊向後滑落。",
+      "en": "3D illustration of a torque roll: after a vertical climb runs out of speed, the aircraft rolls while sliding backwards."
+    }
+  },
+  "animation": {
+    "id": "torque-roll",
+    "thumbnailTime": 7.5
+  },
+  "aircraft": [
+    "generic-prop",
+    "generic-trainer"
+  ],
+  "annotations": [
+    {
+      "id": "vertical",
+      "start": 2.1,
+      "end": 5.6,
+      "text": {
+        "zh-TW": "垂直爬升至速度耗盡",
+        "en": "Climb vertically until speed runs out"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "torque",
+      "start": 5.8,
+      "end": 9.0,
+      "text": {
+        "zh-TW": "扭力使機身反向滾轉並向後滑落",
+        "en": "Torque rolls the airframe as it slides back"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "nose-drop",
+      "start": 9.2,
+      "end": 11.6,
+      "text": {
+        "zh-TW": "機頭翻下轉為俯衝",
+        "en": "The nose falls into a dive"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "exit",
+      "start": 11.8,
+      "end": 14.7,
+      "text": {
+        "zh-TW": "拉起改出",
+        "en": "Pull out"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    }
+  ],
+  "related": [
+    "tailslide",
+    "lomcovak",
+    "hammerhead"
+  ],
+  "glossaryTerms": [
+    "roll",
+    "airspeed"
+  ],
+  "references": [],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "animation",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "scripts/animation-recipes/torque-roll.json"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Rendered by scripts/generate-thumbnails.ts"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 需補充航展或特技教材來源。 尚無可引用來源，需補充。"
+}

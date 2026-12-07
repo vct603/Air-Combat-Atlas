@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "relaxed-stability",
+  "slug": "relaxed-stability",
+  "name": {
+    "zh-TW": "放寬靜穩定度",
+    "en": "Relaxed static stability"
+  },
+  "aliases": [
+    "RSS",
+    "放寬靜安定",
+    "主動控制技術",
+    "negative stability"
+  ],
+  "eras": [
+    "cold-war",
+    "modern"
+  ],
+  "categories": [
+    "modern-concepts"
+  ],
+  "tags": [
+    "穩定性",
+    "stability",
+    "飛控",
+    "flight control"
+  ],
+  "description": {
+    "zh-TW": "放寬靜穩定度是刻意把飛機設計成穩定性很低、甚至不穩定，再由線傳飛控電腦不斷修正以維持可控的設計方法。這樣可以減少配平阻力、提高機動性。",
+    "en": "Relaxed static stability is a design approach in which the aircraft is deliberately made only marginally stable, or even unstable, with fly-by-wire computers continuously correcting it to keep it controllable. It reduces trim drag and improves agility."
+  },
+  "history": {
+    "zh-TW": "F-16 是早期採用放寬靜穩定度的量產戰鬥機之一，其縱向穩定性仰賴飛控電腦維持。相關設計細節需以來源核對。",
+    "en": "The F-16 was one of the first production fighters designed with relaxed static stability, relying on its flight-control computers for longitudinal stability. Design details need checking against sources."
+  },
+  "principles": {
+    "zh-TW": "傳統飛機把重心放在升力作用點（中性點）之前，受擾動時會自動回到原姿態，但尾翼需要產生向下的力來平衡，增加阻力。把重心後移後，尾翼負擔減少、反應更靈敏，但飛機失去自然的回復傾向，必須靠電腦每秒多次修正。",
+    "en": "A conventional aircraft keeps its centre of gravity ahead of the neutral point, so it returns to its attitude after a disturbance, but the tail must push down to balance it, adding drag. Moving the centre of gravity aft lightens the tail load and sharpens response, but removes the natural restoring tendency, so a computer must correct many times a second."
+  },
+  "thumbnail": {
+    "src": "thumbnails/relaxed-stability.svg",
+    "alt": {
+      "zh-TW": "放寬靜穩定度的靜態圖解：飛機側視圖上的重心符號與位於其前方的升力箭頭，以及飛控電腦的訊號。",
+      "en": "Static illustration of relaxed static stability: a side view with the centre-of-gravity symbol, the lift arrow just ahead of it and a flight-control computer signal."
+    }
+  },
+  "animation": null,
+  "aircraft": [],
+  "annotations": [],
+  "related": [
+    "fly-by-wire",
+    "dutch-roll",
+    "supermaneuverability"
+  ],
+  "glossaryTerms": [
+    "lift",
+    "pitch"
+  ],
+  "references": [
+    {
+      "id": "faa-phak-8083-25c",
+      "author": "Federal Aviation Administration",
+      "title": "Pilot's Handbook of Aeronautical Knowledge (FAA-H-8083-25C)",
+      "year": 2023,
+      "publication": "U.S. Department of Transportation, Federal Aviation Administration",
+      "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak",
+      "claim": "說明靜穩定性與重心位置的關係 / Explains static stability and centre-of-gravity position"
+    }
+  ],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Original SVG illustration"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 F-16 相關敘述需補來源。"
+}

@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "id": "half-cuban-eight",
+  "slug": "half-cuban-eight",
+  "name": {
+    "zh-TW": "半古巴八字",
+    "en": "Half Cuban eight"
+  },
+  "aliases": [
+    "half Cuban",
+    "半古巴八"
+  ],
+  "eras": [
+    "pre-ww2",
+    "modern"
+  ],
+  "categories": [
+    "aerobatics"
+  ],
+  "tags": [
+    "筋斗",
+    "loop",
+    "轉向",
+    "reversal"
+  ],
+  "description": {
+    "zh-TW": "半古巴八字是古巴八字的一半：先飛 5/8 個內筋斗，以倒飛姿態進入 45° 下降線，接著半滾回正，再改出朝反方向平飛。它常用來在表演或競賽中掉頭。",
+    "en": "The half Cuban eight is half of a Cuban eight: five-eighths of an inside loop brings the aircraft inverted onto a 45° down line, a half roll returns it upright, and it pulls out flying the opposite way. It is a common way to reverse direction in a display or sequence."
+  },
+  "history": {
+    "zh-TW": "",
+    "en": ""
+  },
+  "principles": {
+    "zh-TW": "前段與筋斗相同，需要升力提供向心力；在 45° 下降線上半滾，讓飛機從倒飛回到正飛，最後以一般的拉起改出。整個動作讓航向反轉 180°，高度大致回到進入時附近。",
+    "en": "The first part is the same as a loop, with lift providing the centripetal force; the half roll on the 45° line turns the aircraft from inverted to upright, and a normal pull-out completes the figure. Overall it reverses the heading by 180° and ends near the entry height."
+  },
+  "thumbnail": {
+    "src": "thumbnails/half-cuban-eight.webp",
+    "alt": {
+      "zh-TW": "半古巴八字的 3D 示意圖：5/8 筋斗後在 45° 下降線上半滾，再朝反方向改出。",
+      "en": "3D illustration of a half Cuban eight: five-eighths of a loop, a half roll on the 45° down line and a pull-out in the opposite direction."
+    }
+  },
+  "animation": {
+    "id": "half-cuban-eight"
+  },
+  "aircraft": [
+    "generic-prop",
+    "generic-trainer",
+    "generic-jet"
+  ],
+  "annotations": [
+    {
+      "id": "five-eighths",
+      "start": 1.6,
+      "end": 6.9,
+      "text": {
+        "zh-TW": "5/8 個內筋斗，倒飛進入 45° 下降線",
+        "en": "Five-eighths of a loop onto an inverted 45° down line"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "half-roll",
+      "start": 7.1,
+      "end": 9.5,
+      "text": {
+        "zh-TW": "在 45° 線上半滾回正",
+        "en": "Half roll to upright on the 45° line"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "exit",
+      "start": 9.7,
+      "end": 12.2,
+      "text": {
+        "zh-TW": "改出，朝反方向平飛",
+        "en": "Pull out, flying the opposite way"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    }
+  ],
+  "related": [
+    "cuban-eight",
+    "reverse-cuban-eight",
+    "immelmann-turn"
+  ],
+  "glossaryTerms": [
+    "inverted-flight",
+    "load-factor"
+  ],
+  "references": [
+    {
+      "id": "fai-aresti-catalogue",
+      "author": "Fédération Aéronautique Internationale (FAI), Aerobatics Commission (CIVA)",
+      "title": "Aresti Aerobatic Catalogue (FAI Aerobatics Catalogue)",
+      "year": null,
+      "publication": "FAI / CIVA; edition and figure numbers to be verified",
+      "claim": "競賽特技飛行動作目錄，收錄此類動作及其標記方式（版本與編號待核對） / Competition aerobatics catalogue that includes this figure family and its notation (edition and figure numbers to be verified)"
+    }
+  ],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "animation",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "scripts/animation-recipes/half-cuban-eight.json"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Rendered by scripts/generate-thumbnails.ts"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 年代分類為暫定，需內容審核者確認。"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "power-off-stall",
+  "groundClearance": 15,
+  "tracks": [
+    {
+      "id": "aircraft",
+      "start": {"pitch": -4},
+      "segments": [
+        { "duration": 2, "speed": 20 },
+        { "duration": 2.6, "pitch": 16, "ease": "smooth", "velocity": "keep", "speedTo": 11 },
+        { "duration": 0.8, "pitch": -18, "ease": "smooth", "velocity": "keep", "speedTo": 12 },
+        { "duration": 1.6, "velocity": "blend", "speedTo": 19 },
+        { "duration": 1.4, "pitch": 6, "ease": "smooth", "speedTo": 21 },
+        { "duration": 2 }
+      ]
+    }
+  ]
+}

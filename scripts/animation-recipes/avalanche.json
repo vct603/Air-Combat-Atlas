@@ -1,0 +1,16 @@
+{
+  "id": "avalanche",
+  "groundClearance": 12,
+  "tracks": [
+    {
+      "id": "aircraft",
+      "segments": [
+        { "duration": 1.5, "speed": 32 },
+        { "duration": 4.2, "pitch": 170, "speedTo": 22 },
+        { "duration": 1.0, "roll": 360, "velocity": "keep" },
+        { "duration": 4.2, "pitch": 190, "speedTo": 32 },
+        { "duration": 1.5 }
+      ]
+    }
+  ]
+}

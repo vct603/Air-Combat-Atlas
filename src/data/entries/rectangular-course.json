@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "rectangular-course",
+  "slug": "rectangular-course",
+  "name": {
+    "zh-TW": "矩形航線",
+    "en": "Rectangular course"
+  },
+  "aliases": [
+    "rectangular pattern",
+    "矩形地面參考航線"
+  ],
+  "eras": [
+    "modern"
+  ],
+  "categories": [
+    "basic-flight"
+  ],
+  "tags": [
+    "地面參考機動",
+    "ground reference maneuver"
+  ],
+  "description": {
+    "zh-TW": "矩形航線是沿著地面上一塊矩形區域（如田地）的四邊，保持固定距離飛行的地面參考機動。它的形狀和起落航線相似，是練習在風中修正航跡的基礎。",
+    "en": "The rectangular course is a ground-reference maneuver in which the aircraft flies around a rectangular area such as a field at a constant distance from its sides. Its shape resembles a traffic pattern, making it a foundation for correcting the track in wind."
+  },
+  "history": {
+    "zh-TW": "",
+    "en": ""
+  },
+  "principles": {
+    "zh-TW": "每一邊都要依風向調整航向（偏流修正），轉角處則依地速調整坡度，使四個轉角都是規則的 90° 圓弧。示意動畫在無風條件下呈現。",
+    "en": "Each side requires a heading correction for wind drift, and each corner a bank adjusted to groundspeed so all four corners are regular 90° arcs. The animation assumes no wind."
+  },
+  "thumbnail": {
+    "src": "thumbnails/rectangular-course.webp",
+    "alt": {
+      "zh-TW": "矩形航線的 3D 示意圖：飛機沿矩形四邊飛行並在角落轉彎 90°。",
+      "en": "3D illustration of a rectangular course: the aircraft flies the four sides of a rectangle with 90° turns at the corners."
+    }
+  },
+  "animation": {
+    "id": "rectangular-course",
+    "thumbnailTime": 8.0
+  },
+  "aircraft": [
+    "generic-trainer",
+    "generic-prop",
+    "generic-jet"
+  ],
+  "annotations": [
+    {
+      "id": "leg",
+      "start": 1.1,
+      "end": 4.4,
+      "text": {
+        "zh-TW": "沿矩形邊直飛，與參考邊保持等距",
+        "en": "Fly parallel to the side at a constant distance"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "corner",
+      "start": 4.6,
+      "end": 8.6,
+      "text": {
+        "zh-TW": "在角落轉彎 90°",
+        "en": "Turn 90° at the corner"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "last-corner",
+      "start": 24.2,
+      "end": 31.7,
+      "text": {
+        "zh-TW": "完成四邊回到起點",
+        "en": "The fourth corner closes the rectangle"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    }
+  ],
+  "related": [
+    "traffic-pattern",
+    "s-turns",
+    "turns-around-a-point"
+  ],
+  "glossaryTerms": [
+    "bank-angle"
+  ],
+  "references": [
+    {
+      "id": "faa-afh-8083-3c",
+      "author": "Federal Aviation Administration",
+      "title": "Airplane Flying Handbook (FAA-H-8083-3C)",
+      "year": 2021,
+      "publication": "U.S. Department of Transportation, Federal Aviation Administration",
+      "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/airplane_handbook",
+      "claim": "說明矩形航線與風的修正 / Describes the rectangular course and wind correction"
+    }
+  ],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "animation",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "scripts/animation-recipes/rectangular-course.json"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Rendered by scripts/generate-thumbnails.ts"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 示意動畫未模擬風的影響。 本站只作一般說明，不提供操作程序；學飛請依核准教材與教官指導。"
+}

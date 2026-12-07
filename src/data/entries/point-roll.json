@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "id": "point-roll",
+  "slug": "point-roll",
+  "name": {
+    "zh-TW": "分段滾轉",
+    "en": "Point roll"
+  },
+  "aliases": [
+    "hesitation roll",
+    "停頓滾轉",
+    "四點滾轉",
+    "4-point roll",
+    "8-point roll"
+  ],
+  "eras": [
+    "cold-war",
+    "modern"
+  ],
+  "categories": [
+    "aerobatics"
+  ],
+  "tags": [
+    "滾轉",
+    "roll"
+  ],
+  "description": {
+    "zh-TW": "分段滾轉把一整圈滾轉分成數段，每段之間短暫停頓，例如每 90° 停一次的「四點滾轉」，或每 45° 停一次的「八點滾轉」。重點是每段角度精確、停頓清楚、航跡保持直線。",
+    "en": "A point roll (hesitation roll) divides a full roll into equal segments with a brief pause after each, for example every 90° in a four-point roll or every 45° in an eight-point roll. The aim is precise angles, crisp pauses and a straight flight path."
+  },
+  "history": {
+    "zh-TW": "",
+    "en": ""
+  },
+  "principles": {
+    "zh-TW": "每一次停頓時，飛機處在不同坡度，維持航跡所需的升降舵與方向舵也不同：例如 90° 坡度時要用方向舵撐住機頭，倒飛時需推桿。分段讓這些變化更明顯，因此常被用來練習精準控制。",
+    "en": "At each pause the aircraft sits at a different bank angle, each needing different elevator and rudder to hold the line: rudder holds the nose in knife-edge and forward stick is needed inverted. Pausing makes these changes visible, which is why point rolls are used to practise precision."
+  },
+  "thumbnail": {
+    "src": "thumbnails/point-roll.webp",
+    "alt": {
+      "zh-TW": "分段滾轉的 3D 示意圖：飛機每滾轉 90° 停頓一次，共四段。",
+      "en": "3D illustration of a four-point roll: the aircraft pauses after every 90° of roll."
+    }
+  },
+  "animation": {
+    "id": "point-roll"
+  },
+  "aircraft": [
+    "generic-prop",
+    "generic-trainer",
+    "generic-jet"
+  ],
+  "annotations": [
+    {
+      "id": "first-point",
+      "start": 2.1,
+      "end": 3.1,
+      "text": {
+        "zh-TW": "滾轉 90° 後短暫停頓",
+        "en": "Roll 90°, then pause"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "last-point",
+      "start": 5.7,
+      "end": 6.7,
+      "text": {
+        "zh-TW": "第四段完成一整圈",
+        "en": "The fourth point completes the roll"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    }
+  ],
+  "related": [
+    "slow-roll",
+    "aileron-roll",
+    "knife-edge-flight"
+  ],
+  "glossaryTerms": [
+    "roll",
+    "bank-angle"
+  ],
+  "references": [
+    {
+      "id": "fai-aresti-catalogue",
+      "author": "Fédération Aéronautique Internationale (FAI), Aerobatics Commission (CIVA)",
+      "title": "Aresti Aerobatic Catalogue (FAI Aerobatics Catalogue)",
+      "year": null,
+      "publication": "FAI / CIVA; edition and figure numbers to be verified",
+      "claim": "競賽特技飛行動作目錄，收錄此類動作及其標記方式（版本與編號待核對） / Competition aerobatics catalogue that includes this figure family and its notation (edition and figure numbers to be verified)"
+    }
+  ],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "animation",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "scripts/animation-recipes/point-roll.json"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Rendered by scripts/generate-thumbnails.ts"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 年代分類為暫定，需內容審核者確認。"
+}

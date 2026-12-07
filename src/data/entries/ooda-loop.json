@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "id": "ooda-loop",
+  "slug": "ooda-loop",
+  "name": {
+    "zh-TW": "OODA 循環",
+    "en": "OODA loop"
+  },
+  "aliases": [
+    "OODA",
+    "Boyd cycle",
+    "博伊德循環",
+    "觀察-判斷-決策-行動"
+  ],
+  "eras": [
+    "cold-war"
+  ],
+  "categories": [
+    "cold-war-history"
+  ],
+  "tags": [
+    "決策",
+    "decision making",
+    "人物",
+    "people"
+  ],
+  "description": {
+    "zh-TW": "OODA 循環是約翰·博伊德提出的決策模型，由觀察（Observe）、判斷（Orient）、決策（Decide）、行動（Act）四個環節組成。它源自空戰經驗，後來廣泛應用於軍事理論、商業與運動等領域。",
+    "en": "The OODA loop is a decision-making model proposed by John Boyd, made up of Observe, Orient, Decide and Act. It grew out of air-combat experience and was later applied widely in military theory, business and sport."
+  },
+  "history": {
+    "zh-TW": "博伊德在 1970 至 1990 年代以一系列簡報闡述此模型，其中最重要的部分是「判斷」：個人的經驗、文化與資訊如何形塑對局勢的理解。後人對 OODA 的簡化詮釋與博伊德原意之間的差異，學界仍有討論。",
+    "en": "Boyd developed the model through a series of briefings from the 1970s to the 1990s; its most important element is Orient — how experience, culture and information shape one's understanding of a situation. Scholars still discuss the gap between simplified popular versions and Boyd's original intent."
+  },
+  "principles": {
+    "zh-TW": "OODA 是持續反覆的循環，而非一次性的流程；在「判斷」階段，新資訊會與既有認知交互作用，並回饋影響觀察。本條目介紹此模型的歷史與概念。",
+    "en": "OODA is a continuous cycle rather than a one-off sequence; in Orient, new information interacts with existing understanding and feeds back into what is observed. This entry presents the model's history and concept."
+  },
+  "thumbnail": {
+    "src": "thumbnails/ooda-loop.svg",
+    "alt": {
+      "zh-TW": "OODA 循環的靜態圖解：四個圓圈以箭頭連成循環，中央有回饋連結。",
+      "en": "Static illustration of the OODA loop: four circles linked by arrows into a cycle, with feedback links to the centre."
+    }
+  },
+  "animation": null,
+  "aircraft": [],
+  "annotations": [],
+  "related": [
+    "energy-maneuverability-theory",
+    "topgun-history"
+  ],
+  "glossaryTerms": [],
+  "references": [
+    {
+      "id": "osinga-2007",
+      "author": "Frans P. B. Osinga",
+      "title": "Science, Strategy and War: The Strategic Theory of John Boyd",
+      "year": 2007,
+      "publication": "Routledge",
+      "claim": "博伊德戰略理論的學術研究，包括 OODA 循環 / Scholarly study of Boyd's strategic theory, including the OODA loop"
+    },
+    {
+      "id": "coram-2002",
+      "author": "Robert Coram",
+      "title": "Boyd: The Fighter Pilot Who Changed the Art of War",
+      "year": 2002,
+      "publication": "Little, Brown and Company",
+      "claim": "博伊德傳記，記述 OODA 概念的形成 / Biography of Boyd describing how the OODA concept developed"
+    }
+  ],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Original SVG illustration"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。"
+}

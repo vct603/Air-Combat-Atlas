@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "avalanche",
+  "slug": "avalanche",
+  "name": {
+    "zh-TW": "雪崩",
+    "en": "Avalanche"
+  },
+  "aliases": [
+    "loop with snap roll",
+    "筋斗急滾"
+  ],
+  "eras": [
+    "cold-war",
+    "modern"
+  ],
+  "categories": [
+    "aerobatics"
+  ],
+  "tags": [
+    "筋斗",
+    "loop",
+    "急滾",
+    "snap roll"
+  ],
+  "description": {
+    "zh-TW": "雪崩是在筋斗頂端倒飛時加入一次急滾的組合動作。急滾結束後飛機仍須回到原本的筋斗路徑，完成下半圈。",
+    "en": "An avalanche is a loop with a snap roll at the top while inverted. After the snap roll the aircraft must return to the same loop path and complete the second half."
+  },
+  "history": {
+    "zh-TW": "",
+    "en": ""
+  },
+  "principles": {
+    "zh-TW": "筋斗頂端速度較低，急滾所需的突然失速在此較容易引發，但也更容易破壞筋斗的圓形。飛行員要在急滾後立即恢復正確的姿態與拉桿量，才能讓下半圈與上半圈銜接。",
+    "en": "Speed is lowest at the top of a loop, which makes the abrupt stall of a snap roll easier to trigger but also makes it easier to spoil the loop's shape. The pilot has to restore the correct attitude and pull immediately after the snap so the second half joins the first."
+  },
+  "thumbnail": {
+    "src": "thumbnails/avalanche.webp",
+    "alt": {
+      "zh-TW": "雪崩的 3D 示意圖：筋斗頂端加入一次急滾。",
+      "en": "3D illustration of an avalanche: a snap roll at the top of a loop."
+    }
+  },
+  "animation": {
+    "id": "avalanche",
+    "thumbnailTime": 6.0
+  },
+  "aircraft": [
+    "generic-prop",
+    "generic-trainer",
+    "generic-jet"
+  ],
+  "annotations": [
+    {
+      "id": "loop-up",
+      "start": 1.6,
+      "end": 5.6,
+      "text": {
+        "zh-TW": "拉起進入筋斗",
+        "en": "Pull up into the loop"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "snap",
+      "start": 5.8,
+      "end": 6.6,
+      "text": {
+        "zh-TW": "頂端倒飛時急滾一圈",
+        "en": "Snap roll at the top while inverted"
+      },
+      "anchor": {
+        "type": "path",
+        "track": "aircraft",
+        "time": 6.2
+      }
+    },
+    {
+      "id": "loop-down",
+      "start": 6.8,
+      "end": 12.3,
+      "text": {
+        "zh-TW": "回到原路徑完成下半圈",
+        "en": "Back on the loop for the second half"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    }
+  ],
+  "related": [
+    "loop",
+    "snap-roll"
+  ],
+  "glossaryTerms": [
+    "stall",
+    "inverted-flight"
+  ],
+  "references": [
+    {
+      "id": "fai-aresti-catalogue",
+      "author": "Fédération Aéronautique Internationale (FAI), Aerobatics Commission (CIVA)",
+      "title": "Aresti Aerobatic Catalogue (FAI Aerobatics Catalogue)",
+      "year": null,
+      "publication": "FAI / CIVA; edition and figure numbers to be verified",
+      "claim": "競賽特技飛行動作目錄，收錄此類動作及其標記方式（版本與編號待核對） / Competition aerobatics catalogue that includes this figure family and its notation (edition and figure numbers to be verified)"
+    }
+  ],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "animation",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "scripts/animation-recipes/avalanche.json"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Rendered by scripts/generate-thumbnails.ts"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 「雪崩」名稱的通行程度與競賽目錄中的對應編號需查證。 年代分類為暫定，需內容審核者確認。"
+}

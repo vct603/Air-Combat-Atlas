@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "id": "loose-deuce",
+  "slug": "loose-deuce",
+  "name": {
+    "zh-TW": "鬆散雙機",
+    "en": "Loose deuce"
+  },
+  "aliases": [
+    "loose deuce",
+    "雙機互助"
+  ],
+  "eras": [
+    "cold-war"
+  ],
+  "categories": [
+    "cold-war-history",
+    "formation"
+  ],
+  "tags": [
+    "雙機",
+    "pair",
+    "海軍航空",
+    "naval aviation"
+  ],
+  "description": {
+    "zh-TW": "鬆散雙機是冷戰時期美國海軍發展的雙機戰鬥機運用概念：兩架飛機以較寬的橫向間距並排飛行，兩者地位對等、輪流擔任主攻與掩護，而非固定的長機與僚機分工。",
+    "en": "Loose deuce is a two-aircraft fighter concept developed by the US Navy during the Cold War: two aircraft fly abreast with wide lateral spacing as equals, taking turns at the leading and supporting roles instead of a fixed leader–wingman division."
+  },
+  "history": {
+    "zh-TW": "一般認為此概念在 1960 年代末至 1970 年代初，於越戰經驗與美國海軍戰鬥機武器學校的發展中成形。提出者與時間需以可靠來源核對。",
+    "en": "The concept is generally said to have taken shape in the late 1960s and early 1970s, out of Vietnam War experience and the work of the US Navy Fighter Weapons School. Its originators and dates need checking against reliable sources."
+  },
+  "principles": {
+    "zh-TW": "與二戰時期的「四指隊形」相比，鬆散雙機讓兩架飛機都能自由運動並互相觀察，強調彈性與溝通。本條目只介紹其歷史與隊形概念，不提供戰術指引。",
+    "en": "Compared with the Second World War finger-four, loose deuce frees both aircraft to maneuver while watching each other, stressing flexibility and communication. This entry covers only its history and formation concept, not tactical guidance."
+  },
+  "thumbnail": {
+    "src": "thumbnails/loose-deuce.svg",
+    "alt": {
+      "zh-TW": "鬆散雙機的靜態圖解：兩架飛機以寬間距並排，航跡以虛線交會。",
+      "en": "Static illustration of loose deuce: two aircraft widely spaced abreast, their dashed paths converging."
+    }
+  },
+  "animation": null,
+  "aircraft": [],
+  "annotations": [],
+  "related": [
+    "fluid-four",
+    "thach-weave",
+    "topgun-history",
+    "line-abreast"
+  ],
+  "glossaryTerms": [],
+  "references": [
+    {
+      "id": "shaw-1985",
+      "author": "Robert L. Shaw",
+      "title": "Fighter Combat: Tactics and Maneuvering",
+      "year": 1985,
+      "publication": "Naval Institute Press",
+      "claim": "以專章討論雙機編隊運用，包括鬆散雙機（僅引用其歷史描述） / Discusses two-aircraft section concepts including loose deuce (cited for historical description only)"
+    }
+  ],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Original SVG illustration"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 涉及戰鬥史：內容維持在歷史敘述層次，不提供戰術或作戰指引；需兩位審核者確認。"
+}

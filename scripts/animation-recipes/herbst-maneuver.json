@@ -1,0 +1,16 @@
+{
+  "id": "herbst-maneuver",
+  "groundClearance": 20,
+  "tracks": [
+    {
+      "id": "aircraft",
+      "segments": [
+        { "duration": 2, "speed": 30 },
+        { "duration": 1.0, "pitch": 70, "ease": "smooth", "velocity": "keep", "speedTo": 16 },
+        { "duration": 2.6, "turn": 180, "velocity": "keep", "speedTo": 7 },
+        { "duration": 1.4, "toAttitude": { "heading": 180, "pitch": 0, "roll": 0 }, "ease": "smooth", "velocity": "blend", "speedTo": 14 },
+        { "duration": 2.5, "speedTo": 28 }
+      ]
+    }
+  ]
+}

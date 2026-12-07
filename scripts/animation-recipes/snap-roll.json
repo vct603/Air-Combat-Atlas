@@ -1,0 +1,16 @@
+{
+  "id": "snap-roll",
+  "groundClearance": 20,
+  "tracks": [
+    {
+      "id": "aircraft",
+      "segments": [
+        { "duration": 2, "speed": 30 },
+        { "duration": 0.35, "pitch": 14, "ease": "smooth", "velocity": "keep" },
+        { "duration": 0.9, "roll": 360, "velocity": "keep", "speedTo": 24 },
+        { "duration": 0.45, "toAttitude": { "heading": 0, "pitch": 0, "roll": 0 }, "ease": "smooth", "velocity": "blend" },
+        { "duration": 2.5, "speedTo": 28 }
+      ]
+    }
+  ]
+}

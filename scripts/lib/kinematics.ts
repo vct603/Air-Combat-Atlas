@@ -27,8 +27,23 @@ export interface RecipeSegment {
   turn?: number
   /** `smooth` ramps rotation rates in and out while keeping the same total angle. */
   ease?: 'linear' | 'smooth'
-  /** `hold` keeps the flight-path direction while the attitude changes (post-stall effects). */
-  velocity?: 'follow' | 'hold'
+  /**
+   * Direction of motion during the segment:
+   * - `follow` (default): along the nose.
+   * - `hold`: the nose direction at the start of the segment (post-stall effects).
+   * - `keep`: whatever direction the previous segment ended with (slips, mushing, slides).
+   * - `blend`: from the previous direction back to the nose over the segment (recoveries).
+   * - `world`: the fixed world `direction` (tailslides, spins, crabbed approaches).
+   * `hold` and `keep` directions turn together with `turn`.
+   */
+  velocity?: 'follow' | 'hold' | 'keep' | 'blend' | 'world'
+  /** World direction of motion for `velocity: 'world'` (normalised automatically). */
+  direction?: [number, number, number]
+  /**
+   * Rotates the aircraft from its attitude at the segment start to this attitude (same
+   * convention as `start`). Cannot be combined with roll, pitch, yaw or turn.
+   */
+  toAttitude?: { heading?: number; pitch?: number; roll?: number }
 }
 
 export interface RecipeTrack {
@@ -70,6 +85,11 @@ function rateProfile(ease: RecipeSegment['ease'], s: number): number {
   return ease === 'smooth' ? 1 - Math.cos(2 * Math.PI * s) : 1
 }
 
+/** Fraction of the segment's total rotation completed at s (integral of rateProfile). */
+function progress(ease: RecipeSegment['ease'], s: number): number {
+  return ease === 'smooth' ? s - Math.sin(2 * Math.PI * s) / (2 * Math.PI) : s
+}
+
 /** Integrates one track into dense samples (SUBSTEPS_PER_FRAME per output frame). */
 export function simulateTrack(track: RecipeTrack, fps: number): Sample[] {
   const position = new Vector3(...(track.start?.position ?? [0, 0, 0]))
@@ -87,12 +107,21 @@ export function simulateTrack(track: RecipeTrack, fps: number): Sample[] {
     const endSpeed = segment.speedTo ?? startSpeed
     const steps = Math.max(1, Math.round(segment.duration * fps * SUBSTEPS_PER_FRAME))
     const dt = segment.duration / steps
-    const hold = segment.velocity === 'hold'
-    if (hold) velocityDir = forward()
+    const mode = segment.velocity ?? 'follow'
+    if (mode === 'hold') velocityDir = forward()
+    const blendFrom = velocityDir.clone()
+    const worldDir = mode === 'world' ? new Vector3(...(segment.direction ?? [0, 0, -1])).normalize() : undefined
+    const fromAttitude = attitude.clone()
+    const target = segment.toAttitude ? initialAttitude(segment.toAttitude) : undefined
+    if (target && fromAttitude.dot(target) < 0) target.set(-target.x, -target.y, -target.z, -target.w)
+    const turnsVelocity = mode === 'hold' || mode === 'keep'
 
     for (let i = 0; i < steps; i++) {
       const s = (i + 0.5) / steps
       const k = (rateProfile(segment.ease, s) * dt) / segment.duration
+      if (target) {
+        attitude.copy(fromAttitude).slerp(target, progress(segment.ease, (i + 1) / steps))
+      }
       // Body-frame rotations (post-multiplied).
       if (segment.pitch) attitude.multiply(step.setFromAxisAngle(AXIS_X, segment.pitch * DEG * k))
       if (segment.roll) attitude.multiply(step.setFromAxisAngle(AXIS_Z, -segment.roll * DEG * k))
@@ -101,13 +130,16 @@ export function simulateTrack(track: RecipeTrack, fps: number): Sample[] {
       if (segment.turn) {
         const turn = step.setFromAxisAngle(AXIS_Y, -segment.turn * DEG * k)
         attitude.premultiply(turn)
-        if (hold) velocityDir.applyQuaternion(turn)
+        if (turnsVelocity) velocityDir.applyQuaternion(turn)
       }
       attitude.normalize()
 
+      if (mode === 'follow') velocityDir = forward()
+      else if (mode === 'blend') velocityDir = blendFrom.clone().lerp(forward(), progress(segment.ease, s)).normalize()
+      else if (worldDir) velocityDir = worldDir.clone()
+
       const v = startSpeed + (endSpeed - startSpeed) * s
-      const direction = hold ? velocityDir : forward()
-      position.addScaledVector(direction, v * dt)
+      position.addScaledVector(velocityDir, v * dt)
       time += dt
       samples.push({ t: time, p: position.clone(), q: attitude.clone() })
     }

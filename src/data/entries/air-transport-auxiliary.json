@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "air-transport-auxiliary",
+  "slug": "air-transport-auxiliary",
+  "name": {
+    "zh-TW": "航空運輸輔助隊",
+    "en": "Air Transport Auxiliary"
+  },
+  "aliases": [
+    "ATA",
+    "英國航空運輸輔助隊"
+  ],
+  "eras": [
+    "ww2"
+  ],
+  "categories": [
+    "ww2-history"
+  ],
+  "tags": [
+    "轉場飛行",
+    "ferrying",
+    "女性飛行員",
+    "women aviators"
+  ],
+  "description": {
+    "zh-TW": "航空運輸輔助隊（ATA）是二戰期間英國的民間組織，負責把新造或修復的軍機從工廠與維修廠運送到各地機場。成員來自許多國家，包括大量女性飛行員。",
+    "en": "The Air Transport Auxiliary (ATA) was a British civilian organisation in the Second World War that ferried new and repaired military aircraft from factories and maintenance units to airfields. Its pilots came from many countries and included many women."
+  },
+  "history": {
+    "zh-TW": "ATA 於 1939 年成立，女性部門由寶琳·高爾（Pauline Gower）領導；女性成員在 1943 年獲得與男性同等的薪資。ATA 飛行員常在沒有無線電、只靠目視導航的情況下駕駛從未飛過的機型。",
+    "en": "The ATA was formed in 1939; its women's section was led by Pauline Gower, and in 1943 women members received equal pay with men. ATA pilots often flew types they had never flown before, without radio and navigating visually."
+  },
+  "principles": {
+    "zh-TW": "為了讓飛行員能安全駕駛大量不同機型，ATA 使用標準化的機型操作卡，整理各型飛機的關鍵數據與程序。這種作法與今日的檢查單文化有相似之處。",
+    "en": "To let pilots fly many different types safely, the ATA used standardised handling notes summarising each type's key figures and procedures — an approach with parallels in today's checklist culture."
+  },
+  "thumbnail": {
+    "src": "thumbnails/air-transport-auxiliary.svg",
+    "alt": {
+      "zh-TW": "航空運輸輔助隊的靜態圖解：從工廠到機場的轉場航線上有不同機型的飛機。",
+      "en": "Static illustration of the ATA: aircraft of different types on a ferry route from a factory to an airfield."
+    }
+  },
+  "animation": null,
+  "aircraft": [],
+  "annotations": [],
+  "related": [
+    "wasp-pilots",
+    "battle-of-britain"
+  ],
+  "glossaryTerms": [],
+  "references": [
+    {
+      "id": "whittell-2007",
+      "author": "Giles Whittell",
+      "title": "Spitfire Women of World War II",
+      "year": 2007,
+      "publication": "HarperPress",
+      "claim": "記述 ATA 女性飛行員的歷史 / History of the ATA's women pilots"
+    }
+  ],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Original SVG illustration"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 同酬年份與機型操作卡的敘述需以來源核對。"
+}

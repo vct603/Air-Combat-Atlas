@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "id": "diamond-formation",
+  "slug": "diamond-formation",
+  "name": {
+    "zh-TW": "菱形隊形",
+    "en": "Diamond formation"
+  },
+  "aliases": [
+    "diamond",
+    "鑽石隊形",
+    "four-ship diamond"
+  ],
+  "eras": [
+    "cold-war",
+    "modern"
+  ],
+  "categories": [
+    "formation"
+  ],
+  "tags": [
+    "編隊",
+    "formation"
+  ],
+  "description": {
+    "zh-TW": "菱形隊形由四架飛機組成：長機在前，兩架僚機在左右後方，第四架「尾機」（slot）在長機正後方，整體像一個菱形。它是許多飛行表演隊的招牌隊形。",
+    "en": "A diamond is a four-aircraft formation: the leader in front, two wingmen behind on either side and the fourth, the \"slot\", directly behind the leader, forming a diamond. It is a signature formation of many display teams."
+  },
+  "history": {
+    "zh-TW": "",
+    "en": ""
+  },
+  "principles": {
+    "zh-TW": "尾機位於長機正後方略低處，需要避開長機的噴流或螺旋槳滑流；四機間距緊密，對每位飛行員的位置保持能力要求很高。",
+    "en": "The slot pilot sits directly behind and slightly below the leader, avoiding the leader's exhaust or slipstream; with all four aircraft tightly spaced, station-keeping demands are high for everyone."
+  },
+  "thumbnail": {
+    "src": "thumbnails/diamond-formation.svg",
+    "alt": {
+      "zh-TW": "菱形隊形的靜態圖解：四架飛機排成菱形。",
+      "en": "Static illustration of a diamond formation: four aircraft arranged in a diamond."
+    }
+  },
+  "animation": null,
+  "aircraft": [],
+  "annotations": [],
+  "related": [
+    "bomb-burst",
+    "aerobatic-display-teams",
+    "finger-four"
+  ],
+  "glossaryTerms": [],
+  "references": [],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Original SVG illustration"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 隊形間距與用途依時代、軍種與表演隊而異，需以來源核對。 尚無可引用來源，需補充。"
+}

@@ -11,7 +11,12 @@ recipe itself.
   world vertical (used for level turns).
 - `speed` / `speedTo`: scene units per second at the segment start / end.
 - `ease: "smooth"` ramps the rotation rate in and out while keeping the total angle.
-- `velocity: "hold"` keeps the flight path direction while the attitude changes.
+- `velocity` sets the direction of motion: `follow` (default, along the nose), `hold` (the
+  nose direction at the segment start), `keep` (the direction the previous segment ended
+  with), `blend` (from the previous direction back to the nose) or `world` with a fixed
+  `direction: [x, y, z]` (tailslides, spins, crabbed approaches).
+- `toAttitude: { heading, pitch, roll }` rotates smoothly to that attitude; it cannot be
+  combined with `roll`, `pitch`, `yaw` or `turn` in the same segment.
 - `groundClearance` re-centres the maneuver and lifts its lowest point to that height.
 
 These animations are illustrations, not simulations: shapes, speeds and timings are chosen

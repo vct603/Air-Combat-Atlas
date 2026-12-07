@@ -1,0 +1,18 @@
+{
+  "id": "power-on-stall",
+  "groundClearance": 15,
+  "tracks": [
+    {
+      "id": "aircraft",
+      "segments": [
+        { "duration": 2, "speed": 26 },
+        { "duration": 1.4, "pitch": 20, "ease": "smooth", "speedTo": 22 },
+        { "duration": 2.6, "speedTo": 11 },
+        { "duration": 0.8, "pitch": -26, "ease": "smooth", "velocity": "keep", "speedTo": 11 },
+        { "duration": 1.6, "velocity": "blend", "speedTo": 18 },
+        { "duration": 1.2, "pitch": 10, "ease": "smooth" },
+        { "duration": 2.5 }
+      ]
+    }
+  ]
+}

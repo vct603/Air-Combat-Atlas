@@ -1,0 +1,19 @@
+{
+  "id": "spin",
+  "groundClearance": 12,
+  "tracks": [
+    {
+      "id": "aircraft",
+      "segments": [
+        { "duration": 2, "speed": 22 },
+        { "duration": 1.5, "pitch": 14, "ease": "smooth", "velocity": "keep", "speedTo": 12 },
+        { "duration": 1.2, "toAttitude": { "heading": 60, "pitch": -55, "roll": 35 }, "ease": "smooth", "velocity": "blend", "speedTo": 10 },
+        { "duration": 4.5, "turn": 660, "speed": 10 },
+        { "duration": 1.2, "toAttitude": { "heading": 0, "pitch": -88, "roll": 0 }, "ease": "smooth", "speedTo": 12 },
+        { "duration": 1.0, "speedTo": 18 },
+        { "duration": 1.6, "pitch": 88, "ease": "smooth" },
+        { "duration": 1.5 }
+      ]
+    }
+  ]
+}

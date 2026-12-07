@@ -1,0 +1,17 @@
+{
+  "id": "sideslip",
+  "groundClearance": 12,
+  "tracks": [
+    {
+      "id": "aircraft",
+      "start": {"pitch": -3},
+      "segments": [
+        { "duration": 2, "speed": 22 },
+        { "duration": 1.4, "roll": -12, "ease": "smooth", "velocity": "keep" },
+        { "duration": 4, "velocity": "world", "direction": [-0.12, -0.05, -1] },
+        { "duration": 1.4, "roll": 12, "ease": "smooth", "velocity": "blend" },
+        { "duration": 2 }
+      ]
+    }
+  ]
+}

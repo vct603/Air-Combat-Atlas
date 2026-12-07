@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "id": "inverted-spin",
+  "slug": "inverted-spin",
+  "name": {
+    "zh-TW": "倒飛尾旋",
+    "en": "Inverted spin"
+  },
+  "aliases": [
+    "negative spin",
+    "負 G 尾旋",
+    "倒轉尾旋"
+  ],
+  "eras": [
+    "pre-ww2",
+    "modern"
+  ],
+  "categories": [
+    "aerobatics"
+  ],
+  "tags": [
+    "尾旋",
+    "spin",
+    "負 G",
+    "negative g"
+  ],
+  "description": {
+    "zh-TW": "倒飛尾旋是飛機在倒飛狀態下以負攻角失速並自轉下降的尾旋。飛行員承受負 G，身體被往座艙罩方向拉，從座艙看出去的旋轉方向也容易判斷錯誤。",
+    "en": "An inverted spin is a spin entered from inverted flight, with the wing stalled at a negative angle of attack while the aircraft autorotates downwards. The pilot experiences negative g, pushed towards the canopy, and the direction of rotation is easy to misjudge from the cockpit."
+  },
+  "history": {
+    "zh-TW": "",
+    "en": ""
+  },
+  "principles": {
+    "zh-TW": "原理與正飛尾旋相同，只是機翼在負攻角下失速。由於倒飛時視覺參考顛倒，飛行員可能誤判旋轉方向，因此特技訓練特別強調依據轉彎指示等參考判斷。改出原則同樣是停止旋轉並消除失速，但具體程序依機型而定。",
+    "en": "The principle is the same as an upright spin except that the wing is stalled at a negative angle of attack. Because the visual picture is inverted, pilots can misjudge the direction of rotation, so aerobatic training stresses using references such as the turn indicator. Recovery likewise stops the rotation and breaks the stall, with aircraft-specific procedures."
+  },
+  "thumbnail": {
+    "src": "thumbnails/inverted-spin.webp",
+    "alt": {
+      "zh-TW": "倒飛尾旋的 3D 示意圖：飛機半滾成倒飛後失速，機腹朝上旋轉下降。",
+      "en": "3D illustration of an inverted spin: after a half roll the aircraft stalls inverted and spins down belly-up."
+    }
+  },
+  "animation": {
+    "id": "inverted-spin",
+    "thumbnailTime": 8.1
+  },
+  "aircraft": [
+    "generic-prop",
+    "generic-trainer",
+    "generic-jet"
+  ],
+  "annotations": [
+    {
+      "id": "inverted",
+      "start": 2.1,
+      "end": 4.6,
+      "text": {
+        "zh-TW": "半滾成倒飛，推桿至負攻角失速",
+        "en": "Half-roll to inverted and push to a negative-angle stall"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "spin",
+      "start": 4.8,
+      "end": 10.3,
+      "text": {
+        "zh-TW": "倒飛尾旋：機腹朝上旋轉下降",
+        "en": "Inverted spin: rotating down belly-up"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "recovery",
+      "start": 10.5,
+      "end": 12.5,
+      "text": {
+        "zh-TW": "停止旋轉後轉為俯衝",
+        "en": "Rotation stops; the aircraft dives"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "pull-out",
+      "start": 12.7,
+      "end": 15.6,
+      "text": {
+        "zh-TW": "拉起改出",
+        "en": "Pull out"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    }
+  ],
+  "related": [
+    "spin",
+    "flat-spin",
+    "outside-loop"
+  ],
+  "glossaryTerms": [
+    "stall",
+    "inverted-flight",
+    "angle-of-attack"
+  ],
+  "references": [
+    {
+      "id": "fai-aresti-catalogue",
+      "author": "Fédération Aéronautique Internationale (FAI), Aerobatics Commission (CIVA)",
+      "title": "Aresti Aerobatic Catalogue (FAI Aerobatics Catalogue)",
+      "year": null,
+      "publication": "FAI / CIVA; edition and figure numbers to be verified",
+      "claim": "競賽特技飛行動作目錄，收錄此類動作及其標記方式（版本與編號待核對） / Competition aerobatics catalogue that includes this figure family and its notation (edition and figure numbers to be verified)"
+    }
+  ],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "animation",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "scripts/animation-recipes/inverted-spin.json"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Rendered by scripts/generate-thumbnails.ts"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 年代分類為暫定，需內容審核者確認。"
+}

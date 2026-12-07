@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "slow-flight",
+  "slug": "slow-flight",
+  "name": {
+    "zh-TW": "慢速飛行",
+    "en": "Slow flight"
+  },
+  "aliases": [
+    "maneuvering during slow flight",
+    "低速飛行"
+  ],
+  "eras": [
+    "modern"
+  ],
+  "categories": [
+    "basic-flight"
+  ],
+  "tags": [
+    "低速",
+    "low speed",
+    "攻角",
+    "angle of attack"
+  ],
+  "description": {
+    "zh-TW": "慢速飛行是在接近失速但未失速的低空速下保持高度與航向，並做小坡度轉彎。它讓飛行員熟悉低速時操縱反應遲鈍、需要較大推力等特性。",
+    "en": "Slow flight means holding altitude and heading — and making gentle turns — at an airspeed close to, but above, the stall. It familiarises pilots with sluggish control response and the extra power needed at low speed."
+  },
+  "history": {
+    "zh-TW": "",
+    "en": ""
+  },
+  "principles": {
+    "zh-TW": "速度降低時，必須以較大的攻角產生足夠升力，因此機頭會較高、阻力增加，所需推力反而變大，這就是「反向操縱區」（back side of the power curve）的概念。",
+    "en": "As speed decreases, a higher angle of attack is needed for the same lift, so the nose sits higher and drag rises; paradoxically more power is needed — the idea of flying on the \"back side of the power curve\"."
+  },
+  "thumbnail": {
+    "src": "thumbnails/slow-flight.webp",
+    "alt": {
+      "zh-TW": "慢速飛行的 3D 示意圖：飛機以機頭上仰的低速姿態保持高度，並做小坡度轉彎。",
+      "en": "3D illustration of slow flight: the aircraft holds height nose-high at low speed and makes a gentle turn."
+    }
+  },
+  "animation": {
+    "id": "slow-flight",
+    "thumbnailTime": 5.0
+  },
+  "aircraft": [
+    "generic-trainer",
+    "generic-prop",
+    "generic-jet"
+  ],
+  "annotations": [
+    {
+      "id": "slow",
+      "start": 2.1,
+      "end": 6.0,
+      "text": {
+        "zh-TW": "減速並增大攻角，維持高度",
+        "en": "Slow down at a higher angle of attack, holding height"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "gentle-turn",
+      "start": 6.2,
+      "end": 11.4,
+      "text": {
+        "zh-TW": "低速下的小坡度轉彎",
+        "en": "A gentle turn at low speed"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "accelerate",
+      "start": 11.6,
+      "end": 15.0,
+      "text": {
+        "zh-TW": "加速回到正常巡航",
+        "en": "Accelerate back to cruise"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    }
+  ],
+  "related": [
+    "power-off-stall",
+    "straight-and-level"
+  ],
+  "glossaryTerms": [
+    "angle-of-attack",
+    "airspeed",
+    "stall"
+  ],
+  "references": [
+    {
+      "id": "faa-afh-8083-3c",
+      "author": "Federal Aviation Administration",
+      "title": "Airplane Flying Handbook (FAA-H-8083-3C)",
+      "year": 2021,
+      "publication": "U.S. Department of Transportation, Federal Aviation Administration",
+      "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/airplane_handbook",
+      "claim": "說明慢速飛行的目的與特性 / Describes the purpose and characteristics of slow flight"
+    }
+  ],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "animation",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "scripts/animation-recipes/slow-flight.json"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Rendered by scripts/generate-thumbnails.ts"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 本站只作一般說明，不提供操作程序；學飛請依核准教材與教官指導。"
+}

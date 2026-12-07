@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "id": "power-off-stall",
+  "slug": "power-off-stall",
+  "name": {
+    "zh-TW": "無動力失速",
+    "en": "Power-off stall"
+  },
+  "aliases": [
+    "approach-to-landing stall",
+    "進場失速",
+    "無動力失速練習"
+  ],
+  "eras": [
+    "modern"
+  ],
+  "categories": [
+    "basic-flight"
+  ],
+  "tags": [
+    "失速",
+    "stall",
+    "進場",
+    "approach"
+  ],
+  "description": {
+    "zh-TW": "無動力失速練習模擬進場與落地時、推力很小的情況下發生失速，目的是讓飛行員認識失速前的徵兆並學會及時改出。",
+    "en": "The power-off stall reproduces a stall during the approach and landing, with little or no power. Its purpose is to teach pilots to recognise the warning signs and recover promptly."
+  },
+  "history": {
+    "zh-TW": "",
+    "en": ""
+  },
+  "principles": {
+    "zh-TW": "失速取決於攻角，而非空速本身：當攻角超過臨界值，機翼上表面氣流分離，升力驟降。低推力時速度較快地消失，若持續抬高機頭，攻角就會超過臨界值。改出的關鍵是降低攻角。",
+    "en": "A stall depends on angle of attack, not airspeed as such: beyond the critical angle the airflow separates from the upper wing surface and lift falls sharply. With little power, speed decays quickly, and continuing to raise the nose takes the wing past the critical angle. The key to recovery is reducing the angle of attack."
+  },
+  "thumbnail": {
+    "src": "thumbnails/power-off-stall.webp",
+    "alt": {
+      "zh-TW": "無動力失速的 3D 示意圖：下降中逐漸抬高機頭、速度降低，機頭下沉後改出。",
+      "en": "3D illustration of a power-off stall: during a descent the nose rises and speed decays until the nose drops, then the aircraft recovers."
+    }
+  },
+  "animation": {
+    "id": "power-off-stall",
+    "thumbnailTime": 4.4
+  },
+  "aircraft": [
+    "generic-trainer",
+    "generic-prop",
+    "generic-jet"
+  ],
+  "annotations": [
+    {
+      "id": "approach",
+      "start": 0.1,
+      "end": 1.9,
+      "text": {
+        "zh-TW": "模擬進場下降",
+        "en": "Simulated approach descent"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "raise",
+      "start": 2.1,
+      "end": 4.5,
+      "text": {
+        "zh-TW": "逐漸抬高機頭，速度下降",
+        "en": "Nose rises; speed decays"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "break",
+      "start": 4.7,
+      "end": 5.3,
+      "text": {
+        "zh-TW": "失速：機頭下沉",
+        "en": "Stall: the nose drops"
+      },
+      "anchor": {
+        "type": "path",
+        "track": "aircraft",
+        "time": 5.0
+      }
+    },
+    {
+      "id": "recover",
+      "start": 5.5,
+      "end": 10.3,
+      "text": {
+        "zh-TW": "降低攻角並恢復",
+        "en": "Reduce the angle of attack and recover"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    }
+  ],
+  "related": [
+    "power-on-stall",
+    "slow-flight",
+    "spin"
+  ],
+  "glossaryTerms": [
+    "stall",
+    "angle-of-attack",
+    "airspeed"
+  ],
+  "references": [
+    {
+      "id": "faa-afh-8083-3c",
+      "author": "Federal Aviation Administration",
+      "title": "Airplane Flying Handbook (FAA-H-8083-3C)",
+      "year": 2021,
+      "publication": "U.S. Department of Transportation, Federal Aviation Administration",
+      "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/airplane_handbook",
+      "claim": "說明無動力失速的訓練目的與一般概念 / Describes the purpose of power-off stall training"
+    },
+    {
+      "id": "faa-phak-8083-25c",
+      "author": "Federal Aviation Administration",
+      "title": "Pilot's Handbook of Aeronautical Knowledge (FAA-H-8083-25C)",
+      "year": 2023,
+      "publication": "U.S. Department of Transportation, Federal Aviation Administration",
+      "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak",
+      "claim": "說明失速與臨界攻角 / Explains stalls and the critical angle of attack"
+    }
+  ],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "animation",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "scripts/animation-recipes/power-off-stall.json"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Rendered by scripts/generate-thumbnails.ts"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 本站只作一般說明，不提供操作程序；學飛請依核准教材與教官指導。"
+}

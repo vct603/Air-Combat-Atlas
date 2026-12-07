@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "descent",
+  "slug": "descent",
+  "name": {
+    "zh-TW": "下降",
+    "en": "Descent"
+  },
+  "aliases": [
+    "descending",
+    "降低高度"
+  ],
+  "eras": [
+    "modern"
+  ],
+  "categories": [
+    "basic-flight"
+  ],
+  "tags": [
+    "基本操作",
+    "fundamentals"
+  ],
+  "description": {
+    "zh-TW": "下降是以穩定的空速與下降率降低高度，常見於進場前或改變巡航高度時。可以用減少推力、放低機頭，或兩者搭配的方式下降。",
+    "en": "A descent loses height at a steady airspeed and rate, for example before an approach or when changing cruising level. It can be flown by reducing power, lowering the nose or a combination of both."
+  },
+  "history": {
+    "zh-TW": "",
+    "en": ""
+  },
+  "principles": {
+    "zh-TW": "下降時重力沿航跡的分量幫助維持速度，因此可以在較低推力下保持空速。下降的角度與空速、推力及阻力裝置（如襟翼）有關。",
+    "en": "In a descent the component of gravity along the flight path helps maintain speed, so the aircraft can hold airspeed with less power. The descent angle depends on airspeed, power and drag devices such as flaps."
+  },
+  "thumbnail": {
+    "src": "thumbnails/descent.webp",
+    "alt": {
+      "zh-TW": "下降的 3D 示意圖：飛機放低機頭以固定角度下降後改平。",
+      "en": "3D illustration of a descent: the aircraft lowers its nose, descends at a steady angle and levels off."
+    }
+  },
+  "animation": {
+    "id": "descent"
+  },
+  "aircraft": [
+    "generic-trainer",
+    "generic-prop",
+    "generic-jet"
+  ],
+  "annotations": [
+    {
+      "id": "lower-nose",
+      "start": 2.1,
+      "end": 3.1,
+      "text": {
+        "zh-TW": "放低機頭建立下降姿態",
+        "en": "Lower the nose to the descent attitude"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "descend",
+      "start": 3.3,
+      "end": 9.1,
+      "text": {
+        "zh-TW": "以穩定空速下降",
+        "en": "Descend at a steady airspeed"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "level-off",
+      "start": 9.3,
+      "end": 12.3,
+      "text": {
+        "zh-TW": "改平恢復平飛",
+        "en": "Level off"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    }
+  ],
+  "related": [
+    "climb",
+    "straight-and-level",
+    "emergency-descent"
+  ],
+  "glossaryTerms": [
+    "airspeed",
+    "pitch"
+  ],
+  "references": [
+    {
+      "id": "faa-afh-8083-3c",
+      "author": "Federal Aviation Administration",
+      "title": "Airplane Flying Handbook (FAA-H-8083-3C)",
+      "year": 2021,
+      "publication": "U.S. Department of Transportation, Federal Aviation Administration",
+      "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/airplane_handbook",
+      "claim": "說明下降的方式與改平 / Describes methods of descending and levelling off"
+    }
+  ],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "animation",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "scripts/animation-recipes/descent.json"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Rendered by scripts/generate-thumbnails.ts"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 本站只作一般說明，不提供操作程序；學飛請依核准教材與教官指導。"
+}

@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "id": "battle-of-britain",
+  "slug": "battle-of-britain",
+  "name": {
+    "zh-TW": "不列顛空戰",
+    "en": "Battle of Britain"
+  },
+  "aliases": [
+    "Battle of Britain",
+    "英倫空戰",
+    "不列顛之役"
+  ],
+  "eras": [
+    "ww2"
+  ],
+  "categories": [
+    "ww2-history"
+  ],
+  "tags": [
+    "二戰",
+    "WWII",
+    "防空",
+    "air defence"
+  ],
+  "description": {
+    "zh-TW": "不列顛空戰是 1940 年夏秋之際，德國空軍試圖取得英國上空制空權、英國皇家空軍戰鬥機司令部加以抵抗的空中戰役。它常被視為第一場主要由空中力量決定走向的戰役。",
+    "en": "The Battle of Britain was the air campaign of summer and autumn 1940 in which the Luftwaffe tried to win air superiority over Britain and RAF Fighter Command resisted. It is often regarded as the first major campaign decided mainly by air power."
+  },
+  "history": {
+    "zh-TW": "英方一般以 1940 年 7 月 10 日至 10 月 31 日為戰役期間；9 月 15 日後來被定為「不列顛空戰紀念日」。英國的雷達、觀測哨與指揮系統（道丁系統）在戰役中扮演關鍵角色。邱吉爾讚揚飛行員的名言「從未有過這麼多人虧欠這麼少人這麼多」廣為流傳。戰役的分期、損失數字與意義，在不同國家與史家之間有不同詮釋，應並列說明。",
+    "en": "British accounts usually date the battle from 10 July to 31 October 1940; 15 September was later marked as Battle of Britain Day. Britain's radar, observers and command system (the Dowding system) played a key role. Churchill's tribute — \"Never in the field of human conflict was so much owed by so many to so few\" — became famous. Phases, loss figures and significance are interpreted differently by different countries and historians and should be presented side by side."
+  },
+  "principles": {
+    "zh-TW": "本條目著重說明空戰中「早期預警、指揮管制與資源調度」的歷史意義：防守方能否及時得知來襲方位與規模，決定了有限戰機能否被有效運用。",
+    "en": "This entry focuses on the historical significance of early warning, command and control and the allocation of resources: whether the defender learned in time where and how strong a raid was determined whether its limited fighters could be used effectively."
+  },
+  "thumbnail": {
+    "src": "thumbnails/battle-of-britain.svg",
+    "alt": {
+      "zh-TW": "不列顛空戰的靜態圖解：海岸線上的雷達覆蓋範圍、來襲的轟炸機群與起飛的戰鬥機。",
+      "en": "Static illustration of the Battle of Britain: radar coverage along a coastline, incoming bomber formations and defending fighters."
+    }
+  },
+  "animation": null,
+  "aircraft": [],
+  "annotations": [],
+  "related": [
+    "dowding-system",
+    "chain-home",
+    "big-wing",
+    "air-transport-auxiliary"
+  ],
+  "glossaryTerms": [],
+  "references": [
+    {
+      "id": "bungay-2000",
+      "author": "Stephen Bungay",
+      "title": "The Most Dangerous Enemy: A History of the Battle of Britain",
+      "year": 2000,
+      "publication": "Aurum Press",
+      "claim": "不列顛空戰的完整歷史研究 / A full historical study of the Battle of Britain"
+    }
+  ],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Original SVG illustration"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 涉及戰鬥史：內容維持在歷史敘述層次，不提供戰術或作戰指引；需兩位審核者確認。 損失數字與詮釋需以多方來源並列。"
+}

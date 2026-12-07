@@ -1,0 +1,16 @@
+{
+  "id": "short-field-takeoff",
+  "groundClearance": 3,
+  "tracks": [
+    {
+      "id": "aircraft",
+      "segments": [
+        { "duration": 3.2, "speed": 0.5, "speedTo": 19 },
+        { "duration": 0.8, "pitch": 14, "ease": "smooth" },
+        { "duration": 3.5, "speedTo": 17 },
+        { "duration": 1.2, "pitch": -6, "ease": "smooth", "speedTo": 21 },
+        { "duration": 3 }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "id": "lomcovak",
+  "slug": "lomcovak",
+  "name": {
+    "zh-TW": "洛姆切瓦克",
+    "en": "Lomcovák"
+  },
+  "aliases": [
+    "lomcevak",
+    "lomcovak",
+    "翻滾機動"
+  ],
+  "eras": [
+    "cold-war",
+    "modern"
+  ],
+  "categories": [
+    "aerobatics"
+  ],
+  "tags": [
+    "翻滾",
+    "tumble",
+    "陀螺效應",
+    "gyroscopic"
+  ],
+  "description": {
+    "zh-TW": "洛姆切瓦克是一類讓飛機看似失控般連續翻滾的特技動作，飛機以機頭與機尾交替翻轉，同時伴隨滾轉與偏航。它屬於自由表演動作，而非傳統的精確線條動作。",
+    "en": "The lomcovák is a family of tumbling figures in which the aircraft appears to cartwheel end over end, tumbling nose over tail while also rolling and yawing. It is a freestyle display figure rather than a classic precision figure."
+  },
+  "history": {
+    "zh-TW": "一般認為這類動作在 1950–60 年代由駕駛 Zlin 特技機的捷克飛行員發展並推廣，名稱來自捷克語，常見說法與「頭痛」或烈酒有關。人物、年代與名稱由來都需以可靠來源核對。",
+    "en": "The figure is generally said to have been developed and popularised by Czech pilots flying Zlin aerobatic aircraft in the 1950s and 1960s; the name is Czech and is often linked to \"headache\" or a strong drink. People, dates and the origin of the name all need checking against reliable sources."
+  },
+  "principles": {
+    "zh-TW": "翻滾動作利用失速後的氣動力與螺旋槳的陀螺效應：大功率的螺旋槳像陀螺一樣，機頭被強迫轉動時會產生垂直於轉動方向的進動力矩，使飛機在多個軸上同時旋轉。\n\n示意動畫只是表達「多軸翻滾」的概念，實際動態遠比動畫複雜。",
+    "en": "Tumbling figures exploit post-stall aerodynamics and the gyroscopic effect of the propeller: a powerful propeller behaves like a gyroscope, so forcing the nose to rotate produces a precession moment at right angles, setting the aircraft rotating about several axes at once.\n\nThe animation only conveys the idea of a multi-axis tumble; real motion is far more complex."
+  },
+  "thumbnail": {
+    "src": "thumbnails/lomcovak.webp",
+    "alt": {
+      "zh-TW": "洛姆切瓦克的 3D 示意圖：飛機在 45° 爬升線上倒飛後連續翻滾，再轉為俯衝改出。",
+      "en": "3D illustration of a lomcovák: after an inverted 45° climb the aircraft tumbles end over end, then dives and recovers."
+    }
+  },
+  "animation": {
+    "id": "lomcovak",
+    "thumbnailTime": 6.8
+  },
+  "aircraft": [
+    "generic-prop",
+    "generic-trainer"
+  ],
+  "annotations": [
+    {
+      "id": "entry",
+      "start": 2.1,
+      "end": 4.5,
+      "text": {
+        "zh-TW": "45° 爬升線上半滾成倒飛",
+        "en": "Half-roll to inverted on a 45° climb"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "tumble",
+      "start": 4.7,
+      "end": 7.1,
+      "text": {
+        "zh-TW": "失速與陀螺效應造成多軸翻滾",
+        "en": "Stall and gyroscopic effects produce a multi-axis tumble"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "recover-dive",
+      "start": 7.3,
+      "end": 9.6,
+      "text": {
+        "zh-TW": "翻滾停止後轉為俯衝",
+        "en": "The tumble stops and the aircraft dives"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "exit",
+      "start": 9.8,
+      "end": 12.7,
+      "text": {
+        "zh-TW": "拉起改出",
+        "en": "Pull out"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    }
+  ],
+  "related": [
+    "tailslide",
+    "torque-roll",
+    "snap-roll"
+  ],
+  "glossaryTerms": [
+    "stall",
+    "pitch",
+    "yaw"
+  ],
+  "references": [],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "animation",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "scripts/animation-recipes/lomcovak.json"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Rendered by scripts/generate-thumbnails.ts"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 名稱由來與發展者需以可靠來源核對。 年代分類為暫定，需內容審核者確認。 尚無可引用來源，需補充。"
+}

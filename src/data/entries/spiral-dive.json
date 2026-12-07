@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "id": "spiral-dive",
+  "slug": "spiral-dive",
+  "name": {
+    "zh-TW": "螺旋俯衝",
+    "en": "Spiral dive"
+  },
+  "aliases": [
+    "graveyard spiral",
+    "墳場螺旋",
+    "盤旋下墜"
+  ],
+  "eras": [
+    "modern"
+  ],
+  "categories": [
+    "basic-flight"
+  ],
+  "tags": [
+    "失控",
+    "upset",
+    "空間迷向",
+    "spatial disorientation"
+  ],
+  "description": {
+    "zh-TW": "螺旋俯衝是一種危險的非預期狀態：飛機在坡度逐漸加大、機頭下沉的情況下急速盤旋下降，空速與負載持續增加。它與尾旋不同，機翼並未失速。在雲中或夜間因空間迷向而進入時，常被稱為「墳場螺旋」。",
+    "en": "A spiral dive is a dangerous unintended state: the bank keeps steepening and the nose drops, so the aircraft spirals down with rising airspeed and load. Unlike a spin, the wing is not stalled. When entered through spatial disorientation in cloud or at night it is often called a \"graveyard spiral\"."
+  },
+  "history": {
+    "zh-TW": "",
+    "en": ""
+  },
+  "principles": {
+    "zh-TW": "坡度變大時垂直升力減少，機頭下沉、速度增加；此時若只拉桿，會把轉彎拉得更緊而非改出。辨識的關鍵是空速增加而非下降。一般原則是先改平機翼，再柔和地拉起；實際程序請依核准教材。",
+    "en": "As the bank steepens, vertical lift decreases, so the nose drops and speed builds; pulling back alone only tightens the turn. The key recognition cue is airspeed increasing rather than decreasing. The general principle is to level the wings first and then pull out gently; follow approved training material for actual procedures."
+  },
+  "thumbnail": {
+    "src": "thumbnails/spiral-dive.webp",
+    "alt": {
+      "zh-TW": "螺旋俯衝的 3D 示意圖：飛機坡度逐漸加大、盤旋下降並加速，改平機翼後拉起。",
+      "en": "3D illustration of a spiral dive: the bank steepens as the aircraft spirals down and accelerates, then levels its wings and pulls out."
+    }
+  },
+  "animation": {
+    "id": "spiral-dive",
+    "thumbnailTime": 6.0
+  },
+  "aircraft": [
+    "generic-trainer",
+    "generic-prop",
+    "generic-jet"
+  ],
+  "annotations": [
+    {
+      "id": "bank",
+      "start": 2.1,
+      "end": 3.9,
+      "text": {
+        "zh-TW": "坡度逐漸加大、機頭下沉",
+        "en": "Bank steepens; the nose drops"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "spiral",
+      "start": 4.1,
+      "end": 9.9,
+      "text": {
+        "zh-TW": "盤旋下降：速度與負載持續增加",
+        "en": "Spiralling down: speed and load keep rising"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "recover",
+      "start": 10.1,
+      "end": 14.9,
+      "text": {
+        "zh-TW": "先改平機翼，再拉起",
+        "en": "Level the wings first, then pull out"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    }
+  ],
+  "related": [
+    "spin",
+    "steep-spiral",
+    "emergency-descent"
+  ],
+  "glossaryTerms": [
+    "bank-angle",
+    "load-factor",
+    "airspeed"
+  ],
+  "references": [
+    {
+      "id": "faa-phak-8083-25c",
+      "author": "Federal Aviation Administration",
+      "title": "Pilot's Handbook of Aeronautical Knowledge (FAA-H-8083-25C)",
+      "year": 2023,
+      "publication": "U.S. Department of Transportation, Federal Aviation Administration",
+      "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak",
+      "claim": "在空間迷向的說明中描述「墳場螺旋」 / Describes the \"graveyard spiral\" in its discussion of spatial disorientation"
+    }
+  ],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "animation",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "scripts/animation-recipes/spiral-dive.json"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Rendered by scripts/generate-thumbnails.ts"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 本站只作一般說明，不提供操作程序；學飛請依核准教材與教官指導。"
+}

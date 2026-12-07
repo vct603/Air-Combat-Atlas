@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "id": "sideslip",
+  "slug": "sideslip",
+  "name": {
+    "zh-TW": "側滑",
+    "en": "Sideslip"
+  },
+  "aliases": [
+    "wing-low method",
+    "放低機翼法",
+    "側滑修正"
+  ],
+  "eras": [
+    "modern"
+  ],
+  "categories": [
+    "basic-flight"
+  ],
+  "tags": [
+    "側風",
+    "crosswind",
+    "側滑",
+    "slip"
+  ],
+  "description": {
+    "zh-TW": "側滑是把迎風側機翼放低、反向踩舵讓機頭保持對準跑道方向，使飛機在落地前能抵銷側風造成的偏移。它是側風落地常用的「放低機翼法」。",
+    "en": "In a sideslip the upwind wing is lowered while opposite rudder keeps the nose aligned with the runway, so the aircraft can cancel crosswind drift before touchdown. It is the \"wing-low\" method of crosswind landing."
+  },
+  "history": {
+    "zh-TW": "",
+    "en": ""
+  },
+  "principles": {
+    "zh-TW": "放低機翼讓升力產生朝向側風來向的分量，抵銷風把飛機往下風推的效果；方向舵防止飛機跟著轉彎，使機頭維持在跑道方向。無風時同樣操作會讓飛機向放低的機翼側移動，示意動畫即呈現此情形。",
+    "en": "Lowering the wing gives the lift a sideways component towards the wind, cancelling the drift; rudder stops the aircraft from turning so the nose stays on the runway heading. In still air the same inputs make the aircraft move sideways towards the low wing, which is what the animation shows."
+  },
+  "thumbnail": {
+    "src": "thumbnails/sideslip.webp",
+    "alt": {
+      "zh-TW": "側滑的 3D 示意圖：飛機一側機翼放低，機頭維持原方向，航跡向側面偏移。",
+      "en": "3D illustration of a sideslip: one wing low, the nose on the original heading, the path drifting sideways."
+    }
+  },
+  "animation": {
+    "id": "sideslip",
+    "thumbnailTime": 5.4
+  },
+  "aircraft": [
+    "generic-trainer",
+    "generic-prop",
+    "generic-jet"
+  ],
+  "annotations": [
+    {
+      "id": "wing-low",
+      "start": 2.1,
+      "end": 3.3,
+      "text": {
+        "zh-TW": "放低迎風側機翼",
+        "en": "Lower the upwind wing"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "slip",
+      "start": 3.5,
+      "end": 7.3,
+      "text": {
+        "zh-TW": "反向舵使機頭維持方向，機身側向移動",
+        "en": "Opposite rudder holds the heading; the aircraft moves sideways"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "recover",
+      "start": 7.5,
+      "end": 10.7,
+      "text": {
+        "zh-TW": "回正",
+        "en": "Level the wings"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    }
+  ],
+  "related": [
+    "forward-slip",
+    "crosswind-landing",
+    "knife-edge-flight"
+  ],
+  "glossaryTerms": [
+    "bank-angle",
+    "yaw",
+    "coordinated-flight"
+  ],
+  "references": [
+    {
+      "id": "faa-afh-8083-3c",
+      "author": "Federal Aviation Administration",
+      "title": "Airplane Flying Handbook (FAA-H-8083-3C)",
+      "year": 2021,
+      "publication": "U.S. Department of Transportation, Federal Aviation Administration",
+      "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/airplane_handbook",
+      "claim": "說明側滑與放低機翼法 / Describes the sideslip and wing-low method"
+    }
+  ],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "animation",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "scripts/animation-recipes/sideslip.json"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Rendered by scripts/generate-thumbnails.ts"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 示意動畫未模擬風的影響。 本站只作一般說明，不提供操作程序；學飛請依核准教材與教官指導。"
+}

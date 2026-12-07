@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "id": "variable-sweep-wing",
+  "slug": "variable-sweep-wing",
+  "name": {
+    "zh-TW": "可變後掠翼",
+    "en": "Variable-sweep wing"
+  },
+  "aliases": [
+    "swing wing",
+    "變後掠翼",
+    "可變翼"
+  ],
+  "eras": [
+    "cold-war",
+    "modern"
+  ],
+  "categories": [
+    "cold-war-history"
+  ],
+  "tags": [
+    "機翼",
+    "wing",
+    "設計",
+    "design"
+  ],
+  "description": {
+    "zh-TW": "可變後掠翼可以在飛行中改變機翼的後掠角：低速時展開，以獲得較好的升力與起降性能；高速時後掠，以降低阻力。F-111、F-14、龍捲風（Tornado）與 B-1 等機型都採用此設計。",
+    "en": "A variable-sweep wing can change its sweep angle in flight: spread for good lift at low speed and for takeoff and landing, swept back for lower drag at high speed. Aircraft such as the F-111, F-14, Tornado and B-1 use it."
+  },
+  "history": {
+    "zh-TW": "貝爾 X-5 於 1951 年試飛，是早期能在飛行中改變後掠角的研究機；F-111 是首批量產的可變後掠翼飛機之一。由於結構重量與維護成本高，後來的戰機多半改用固定翼搭配飛控技術。",
+    "en": "The Bell X-5, flown in 1951, was an early research aircraft able to change sweep in flight; the F-111 was among the first production variable-sweep aircraft. Because of the weight and maintenance cost of the mechanism, most later fighters returned to fixed wings with advanced flight controls."
+  },
+  "principles": {
+    "zh-TW": "後掠翼延後了接近音速時震波阻力的出現，但在低速時升力較差；平直翼則相反。可變後掠讓同一架飛機兼顧兩者，代價是沉重而複雜的樞軸機構。",
+    "en": "Sweep delays the drag rise near the speed of sound but gives poorer lift at low speed; a straight wing is the opposite. Variable sweep gives one aircraft both, at the cost of a heavy, complex pivot mechanism."
+  },
+  "thumbnail": {
+    "src": "thumbnails/variable-sweep-wing.svg",
+    "alt": {
+      "zh-TW": "可變後掠翼的靜態圖解：俯視機身上三種不同後掠角的機翼位置。",
+      "en": "Static illustration of a variable-sweep wing: a top view with the wing shown at three sweep angles."
+    }
+  },
+  "animation": null,
+  "aircraft": [],
+  "annotations": [],
+  "related": [
+    "area-rule",
+    "sound-barrier",
+    "early-jet-aircraft"
+  ],
+  "glossaryTerms": [
+    "lift"
+  ],
+  "references": [
+    {
+      "id": "loftin-1985",
+      "author": "Laurence K. Loftin Jr.",
+      "title": "Quest for Performance: The Evolution of Modern Aircraft (NASA SP-468)",
+      "year": 1985,
+      "publication": "National Aeronautics and Space Administration, Scientific and Technical Information Branch",
+      "claim": "記述現代飛機設計演進，包括後掠翼與可變後掠翼 / Evolution of modern aircraft design, including swept and variable-sweep wings"
+    }
+  ],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Original SVG illustration"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 X-5 與 F-111 的年代需以來源核對。"
+}

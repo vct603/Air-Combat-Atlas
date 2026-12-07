@@ -28,6 +28,18 @@ All notable changes to this project are documented here (Keep a Changelog, Seman
 - 內容驗證、縮圖產生、靜態部署路由腳本；單元測試與瀏覽器測試；CI、部署與發行工作流程；治理與交接文件。
   Content validation, thumbnail generation and static-route scripts; unit and browser tests; CI, deploy and release workflows; governance and handover documents.
 
+- 第二批內容：新增 88 個條目草稿，條目總數達 100 個（58 個 3D 動畫、42 個靜態圖解），全部為 AI 協作草稿、狀態為 `draft`。
+  Second content batch: 88 new draft entries, 100 in total (58 animated, 42 static illustrations), all AI-assisted drafts with status `draft`.
+- 47 個新的運動學動畫配方與縮圖、41 張原創 SVG 示意圖；動畫產生器新增 `keep`／`blend`／`world` 速度方向與 `toAttitude` 目標姿態。
+  47 new kinematic animation recipes and thumbnails, 41 original SVG illustrations; the generator gains `keep` / `blend` / `world` velocity modes and `toAttitude`.
+- 新增分類「一戰航空史」；候選索引更新為 103 筆（100 筆已建立條目、3 筆合併）。
+  New category "WWI aviation history"; the candidate index now has 103 items (100 entries, 3 merged).
+
+### 變更 Changed
+
+- 搜尋排序改為：完全符合的名稱或別名優先，其次是開頭符合、包含，最後才是模糊比對（例如搜尋「筋斗」時「筋斗」排第一）。
+  Search ranking now puts exact name or alias matches first, then prefix and substring matches, then fuzzy matches.
+
 ### 修正 Fixed
 
 - CI 與部署改用 `actions/checkout@v7` 等新版 actions：本 repository 為 SHA-256 格式，舊版 checkout 無法取出 commit。
@@ -35,9 +47,9 @@ All notable changes to this project are documented here (Keep a Changelog, Seman
 
 ### 已知限制 Known limitations
 
-- 所有示範條目皆為 **AI 協作草稿**（`draft`），尚未經人工審核，不會出現在正式網站。
-  Every sample entry is an **AI-assisted draft** that has not been reviewed by a person and is excluded from production.
-- 參考資料尚不完整，部分條目只有一般飛行手冊來源；歷史條目尚未附上一手或專業史料。
-  References are incomplete; historical entries still need primary or professional sources.
+- 全部 100 個條目皆為 **AI 協作草稿**（`draft`），尚未經人工審核，不會出現在正式網站。
+  All 100 entries are **AI-assisted drafts** that have not been reviewed by a person and are excluded from production.
+- 參考資料尚不完整：23 個條目尚無任何來源，其餘多為一般手冊或專書，引用的版本、頁次與主張都需人工核對。
+  References are incomplete: 23 entries have no source yet, and the editions, pages and claims of the others must be checked by people.
 - 尚未進行跨裝置與輔助科技的人工測試。
   Manual cross-device and assistive-technology testing has not been done yet.

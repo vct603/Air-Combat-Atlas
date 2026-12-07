@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 1,
+  "id": "traffic-pattern",
+  "slug": "traffic-pattern",
+  "name": {
+    "zh-TW": "起落航線",
+    "en": "Traffic pattern"
+  },
+  "aliases": [
+    "airport traffic pattern",
+    "circuit",
+    "機場航線",
+    "五邊航線"
+  ],
+  "eras": [
+    "modern"
+  ],
+  "categories": [
+    "basic-flight"
+  ],
+  "tags": [
+    "機場",
+    "airport",
+    "進場",
+    "approach"
+  ],
+  "description": {
+    "zh-TW": "起落航線是機場周邊用來起飛、落地的標準矩形航線，由起飛邊、側風邊、順風邊、四邊（基線邊）與五邊（最後進場）組成。它讓多架飛機以可預期的方式排序進出跑道。",
+    "en": "The traffic pattern (circuit) is the standard rectangular route around an airport for takeoffs and landings: upwind, crosswind, downwind, base and final legs. It lets several aircraft sequence predictably to and from the runway."
+  },
+  "history": {
+    "zh-TW": "",
+    "en": ""
+  },
+  "principles": {
+    "zh-TW": "統一的航線方向、高度與報告點讓飛行員能預判彼此的位置。順風邊與跑道平行、方向相反；在四邊開始下降並減速；轉入五邊後對準跑道中心線。多數機場預設為左航線，實際規定依各機場公告。",
+    "en": "A shared direction, height and set of reporting points lets pilots predict each other's positions. The downwind leg runs parallel to the runway in the opposite direction; the descent and slowing begin on base; the final turn lines up with the runway centreline. Left-hand patterns are the common default, but each airport publishes its own rules."
+  },
+  "thumbnail": {
+    "src": "thumbnails/traffic-pattern.webp",
+    "alt": {
+      "zh-TW": "起落航線的 3D 示意圖：起飛後依序左轉經側風邊、順風邊、四邊與五邊，回到同一條跑道落地。",
+      "en": "3D illustration of a traffic pattern: after takeoff, left turns through crosswind, downwind, base and final legs back to the same runway."
+    }
+  },
+  "animation": {
+    "id": "traffic-pattern",
+    "thumbnailTime": 20.0
+  },
+  "aircraft": [
+    "generic-trainer",
+    "generic-prop",
+    "generic-jet"
+  ],
+  "annotations": [
+    {
+      "id": "upwind",
+      "start": 0.1,
+      "end": 8.4,
+      "text": {
+        "zh-TW": "起飛後沿跑道方向爬升",
+        "en": "Climb out along the runway heading"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "crosswind",
+      "start": 8.6,
+      "end": 16.1,
+      "text": {
+        "zh-TW": "左轉進入側風邊",
+        "en": "Left turn onto the crosswind leg"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "downwind",
+      "start": 16.3,
+      "end": 27.5,
+      "text": {
+        "zh-TW": "順風邊：與跑道平行反向飛行",
+        "en": "Downwind: parallel to the runway, opposite direction"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "base",
+      "start": 27.7,
+      "end": 36.2,
+      "text": {
+        "zh-TW": "開始下降並轉入四邊",
+        "en": "Start down and turn onto base"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "final",
+      "start": 36.4,
+      "end": 43.6,
+      "text": {
+        "zh-TW": "轉入五邊，對準跑道",
+        "en": "Turn final and line up with the runway"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "landing",
+      "start": 43.8,
+      "end": 47.7,
+      "text": {
+        "zh-TW": "落地",
+        "en": "Land"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    }
+  ],
+  "related": [
+    "go-around",
+    "rectangular-course",
+    "crosswind-landing",
+    "power-off-180-approach"
+  ],
+  "glossaryTerms": [
+    "bank-angle"
+  ],
+  "references": [
+    {
+      "id": "faa-afh-8083-3c",
+      "author": "Federal Aviation Administration",
+      "title": "Airplane Flying Handbook (FAA-H-8083-3C)",
+      "year": 2021,
+      "publication": "U.S. Department of Transportation, Federal Aviation Administration",
+      "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/airplane_handbook",
+      "claim": "說明機場起落航線的組成與飛行 / Describes the components of an airport traffic pattern"
+    }
+  ],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "animation",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "scripts/animation-recipes/traffic-pattern.json"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Rendered by scripts/generate-thumbnails.ts"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 示意動畫未模擬風的影響。 本站只作一般說明，不提供操作程序；學飛請依核准教材與教官指導。"
+}

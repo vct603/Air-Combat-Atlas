@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "id": "topgun-history",
+  "slug": "topgun-history",
+  "name": {
+    "zh-TW": "美國海軍戰鬥機武器學校沿革",
+    "en": "TOPGUN (history)"
+  },
+  "aliases": [
+    "TOPGUN",
+    "Navy Fighter Weapons School",
+    "NFWS",
+    "捍衛戰士學校"
+  ],
+  "eras": [
+    "cold-war",
+    "modern"
+  ],
+  "categories": [
+    "cold-war-history"
+  ],
+  "tags": [
+    "訓練",
+    "training",
+    "海軍航空",
+    "naval aviation"
+  ],
+  "description": {
+    "zh-TW": "美國海軍戰鬥機武器學校（通稱 TOPGUN）成立於 1969 年，目的是提升海軍戰鬥機組員的空戰訓練水準，再由結訓學員把所學帶回各自中隊。",
+    "en": "The US Navy Fighter Weapons School, widely known as TOPGUN, was established in 1969 to raise the air-combat training standard of Navy fighter crews, whose graduates then carried what they learned back to their squadrons."
+  },
+  "history": {
+    "zh-TW": "越戰初期空戰成績不如預期，海軍委託法蘭克·奧爾特（Frank Ault）上校進行檢討（奧爾特報告），建議加強空戰訓練，促成 TOPGUN 於加州米拉瑪海軍航空站成立。1996 年學校遷往內華達州法倫，併入海軍打擊與空戰中心。1986 年的電影《捍衛戰士》讓 TOPGUN 廣為人知，但電影情節屬於虛構，不應視為史實。",
+    "en": "After disappointing air-combat results early in the Vietnam War, the Navy commissioned a review led by Captain Frank Ault (the Ault Report), which recommended better air-combat training and led to TOPGUN's founding at NAS Miramar, California. In 1996 the school moved to NAS Fallon, Nevada, as part of the Naval Strike and Air Warfare Center. The 1986 film \"Top Gun\" made the name famous, but its story is fiction and should not be treated as history."
+  },
+  "principles": {
+    "zh-TW": "TOPGUN 的特色是「訓練教官的教官」：學員回到中隊後擔任訓練軍官，把標準化的課程擴散到全海軍。本條目只介紹其歷史沿革。",
+    "en": "TOPGUN's model is to train the trainers: graduates return to their squadrons as training officers, spreading a standard syllabus through the fleet. This entry covers only its history."
+  },
+  "thumbnail": {
+    "src": "thumbnails/topgun-history.svg",
+    "alt": {
+      "zh-TW": "TOPGUN 沿革的靜態圖解：黑板上以粉筆畫出兩條飛行路徑，旁邊有一架噴射機。",
+      "en": "Static illustration of TOPGUN history: two chalk flight paths drawn on a blackboard beside a jet."
+    }
+  },
+  "animation": null,
+  "aircraft": [],
+  "annotations": [],
+  "related": [
+    "red-flag-history",
+    "loose-deuce",
+    "carrier-aviation-history"
+  ],
+  "glossaryTerms": [],
+  "references": [
+    {
+      "id": "pedersen-2019",
+      "author": "Dan Pedersen",
+      "title": "Topgun: An American Story",
+      "year": 2019,
+      "publication": "Hachette Books",
+      "claim": "首任負責人記述 TOPGUN 的成立經過 / The founding officer-in-charge's account of how TOPGUN began"
+    }
+  ],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Original SVG illustration"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 涉及戰鬥史：內容維持在歷史敘述層次，不提供戰術或作戰指引；需兩位審核者確認。 電影與史實的區分已於歷史段落說明，請審核者確認用詞。"
+}

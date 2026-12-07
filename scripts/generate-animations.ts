@@ -15,17 +15,30 @@ const root = process.cwd()
 const recipeDir = join(root, 'scripts/animation-recipes')
 const outDir = join(root, 'public/animations')
 
-const segmentSchema = z.strictObject({
-  duration: z.number().positive(),
-  speed: z.number().min(0).optional(),
-  speedTo: z.number().min(0).optional(),
-  roll: z.number().optional(),
-  pitch: z.number().optional(),
-  yaw: z.number().optional(),
-  turn: z.number().optional(),
-  ease: z.enum(['linear', 'smooth']).optional(),
-  velocity: z.enum(['follow', 'hold']).optional(),
-})
+const vec3 = z.tuple([z.number(), z.number(), z.number()])
+
+const segmentSchema = z
+  .strictObject({
+    duration: z.number().positive(),
+    speed: z.number().min(0).optional(),
+    speedTo: z.number().min(0).optional(),
+    roll: z.number().optional(),
+    pitch: z.number().optional(),
+    yaw: z.number().optional(),
+    turn: z.number().optional(),
+    ease: z.enum(['linear', 'smooth']).optional(),
+    velocity: z.enum(['follow', 'hold', 'keep', 'blend', 'world']).optional(),
+    direction: vec3.optional(),
+    toAttitude: z
+      .strictObject({ heading: z.number().optional(), pitch: z.number().optional(), roll: z.number().optional() })
+      .optional(),
+  })
+  .refine((s) => (s.velocity === 'world') === (s.direction !== undefined), {
+    message: '"direction" is required with velocity "world" and only allowed with it',
+  })
+  .refine((s) => !s.toAttitude || (s.roll === undefined && s.pitch === undefined && s.yaw === undefined && s.turn === undefined), {
+    message: '"toAttitude" cannot be combined with roll, pitch, yaw or turn',
+  })
 
 const recipeSchema = z.strictObject({
   id: z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/),
@@ -39,7 +52,7 @@ const recipeSchema = z.strictObject({
         label: z.strictObject({ 'zh-TW': z.string(), en: z.string() }).optional(),
         start: z
           .strictObject({
-            position: z.tuple([z.number(), z.number(), z.number()]).optional(),
+            position: vec3.optional(),
             heading: z.number().optional(),
             pitch: z.number().optional(),
             roll: z.number().optional(),

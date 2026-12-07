@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "id": "vic-formation",
+  "slug": "vic-formation",
+  "name": {
+    "zh-TW": "V 字隊形",
+    "en": "Vic formation"
+  },
+  "aliases": [
+    "vic",
+    "V formation",
+    "三機 V 字",
+    "vee formation"
+  ],
+  "eras": [
+    "pre-ww2",
+    "ww2"
+  ],
+  "categories": [
+    "formation"
+  ],
+  "tags": [
+    "編隊",
+    "formation"
+  ],
+  "description": {
+    "zh-TW": "V 字隊形由一架長機在前、兩架僚機分別在左右後方組成，形狀像字母 V。它是早期軍機最常見的三機隊形之一，也常見於飛行表演。",
+    "en": "In a vic formation a leader flies in front with two wingmen behind on either side, forming the letter V. It was one of the most common three-aircraft formations of early military aviation and is still seen in displays."
+  },
+  "history": {
+    "zh-TW": "二戰初期英國皇家空軍戰鬥機部隊大量使用三機 V 字隊形，後來因僚機需專注保持隊形、難以觀察周遭空域，逐漸改用更鬆散的四機隊形。此一轉變的時間與經過需以來源核對。",
+    "en": "Early in the Second World War RAF Fighter Command flew three-aircraft vics extensively; because wingmen had to concentrate on station-keeping and could not watch the sky, they gradually changed to looser four-aircraft formations. Dates and details need checking against sources."
+  },
+  "principles": {
+    "zh-TW": "緊密的 V 字隊形便於長機帶領與通訊不便時的協同，也讓後方飛機可略為利用前機翼尖渦流；但僚機的注意力多半放在長機身上。",
+    "en": "A tight vic makes it easy to follow the leader when communication is limited, and trailing aircraft can benefit slightly from the leader's wingtip vortices, but the wingmen spend most of their attention on the leader."
+  },
+  "thumbnail": {
+    "src": "thumbnails/vic-formation.svg",
+    "alt": {
+      "zh-TW": "V 字隊形的靜態圖解：一架長機在前，兩架僚機在左右後方。",
+      "en": "Static illustration of a vic formation: a leader in front with two wingmen behind on either side."
+    }
+  },
+  "animation": null,
+  "aircraft": [],
+  "annotations": [],
+  "related": [
+    "finger-four",
+    "echelon-formation",
+    "delta-formation"
+  ],
+  "glossaryTerms": [],
+  "references": [],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Original SVG illustration"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 隊形間距與用途依時代、軍種與表演隊而異，需以來源核對。 尚無可引用來源，需補充。"
+}

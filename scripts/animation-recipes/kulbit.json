@@ -1,0 +1,14 @@
+{
+  "id": "kulbit",
+  "groundClearance": 20,
+  "tracks": [
+    {
+      "id": "aircraft",
+      "segments": [
+        { "duration": 2.5, "speed": 24 },
+        { "duration": 3.0, "pitch": 360, "velocity": "keep", "speedTo": 7 },
+        { "duration": 2.5, "speedTo": 22 }
+      ]
+    }
+  ]
+}

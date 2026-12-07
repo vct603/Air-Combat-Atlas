@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "id": "outside-loop",
+  "slug": "outside-loop",
+  "name": {
+    "zh-TW": "外筋斗",
+    "en": "Outside loop"
+  },
+  "aliases": [
+    "negative loop",
+    "外翻筋斗",
+    "負筋斗"
+  ],
+  "eras": [
+    "pre-ww2",
+    "modern"
+  ],
+  "categories": [
+    "aerobatics"
+  ],
+  "tags": [
+    "筋斗",
+    "loop",
+    "負 G",
+    "negative g"
+  ],
+  "description": {
+    "zh-TW": "外筋斗是在垂直面上推桿繞一整圈的筋斗，飛機的機腹始終朝向圓心外側，飛行員全程承受負 G。從平飛開始時，飛機先向下推、在底部倒飛，再推回原位置。",
+    "en": "An outside loop is a loop flown by pushing, so the aircraft's belly faces away from the centre and the pilot experiences negative g throughout. Starting from level flight, the aircraft pushes down, passes the bottom inverted and pushes back up to the start."
+  },
+  "history": {
+    "zh-TW": "早期一般認為吉米·杜立德（Jimmy Doolittle）於 1927 年首先完成外筋斗；此說法與日期需以可靠來源核對。",
+    "en": "The first outside loop is often credited to Jimmy Doolittle in 1927; the claim and date need to be checked against reliable sources."
+  },
+  "principles": {
+    "zh-TW": "與內筋斗相反，外筋斗需要機翼產生「負升力」（指向機腹方向）提供向心力。人體對負 G 的耐受度遠低於正 G，而且許多飛機的負載限制也較小，因此外筋斗對飛機與飛行員的要求都很高。",
+    "en": "Unlike an inside loop, an outside loop needs the wing to produce negative lift (towards the belly) to supply the centripetal force. People tolerate negative g far less than positive g, and many aircraft have lower negative load limits, so the figure demands a lot of both aircraft and pilot."
+  },
+  "thumbnail": {
+    "src": "thumbnails/outside-loop.webp",
+    "alt": {
+      "zh-TW": "外筋斗的 3D 示意圖：飛機推桿向下繞圈，在底部倒飛後回到起點。",
+      "en": "3D illustration of an outside loop: the aircraft pushes down around a circle, inverted at the bottom, back to the start."
+    }
+  },
+  "animation": {
+    "id": "outside-loop",
+    "thumbnailTime": 6.5
+  },
+  "aircraft": [
+    "generic-prop",
+    "generic-trainer",
+    "generic-jet"
+  ],
+  "annotations": [
+    {
+      "id": "push",
+      "start": 2.1,
+      "end": 5.6,
+      "text": {
+        "zh-TW": "推桿：機頭朝機腹方向繞圈",
+        "en": "Push: the nose moves towards the belly"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "bottom",
+      "start": 5.6,
+      "end": 7.4,
+      "text": {
+        "zh-TW": "底部倒飛，承受負 G",
+        "en": "Inverted at the bottom under negative g"
+      },
+      "anchor": {
+        "type": "path",
+        "track": "aircraft",
+        "time": 6.5
+      }
+    },
+    {
+      "id": "return",
+      "start": 7.4,
+      "end": 12.9,
+      "text": {
+        "zh-TW": "推回起始高度",
+        "en": "Push back up to the starting height"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    }
+  ],
+  "related": [
+    "loop",
+    "inverted-spin",
+    "square-loop"
+  ],
+  "glossaryTerms": [
+    "load-factor",
+    "inverted-flight",
+    "lift"
+  ],
+  "references": [
+    {
+      "id": "fai-aresti-catalogue",
+      "author": "Fédération Aéronautique Internationale (FAI), Aerobatics Commission (CIVA)",
+      "title": "Aresti Aerobatic Catalogue (FAI Aerobatics Catalogue)",
+      "year": null,
+      "publication": "FAI / CIVA; edition and figure numbers to be verified",
+      "claim": "競賽特技飛行動作目錄，收錄此類動作及其標記方式（版本與編號待核對） / Competition aerobatics catalogue that includes this figure family and its notation (edition and figure numbers to be verified)"
+    }
+  ],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "animation",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "scripts/animation-recipes/outside-loop.json"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Rendered by scripts/generate-thumbnails.ts"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 杜立德外筋斗的出處需補來源。"
+}

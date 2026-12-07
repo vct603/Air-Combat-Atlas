@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "id": "red-flag-history",
+  "slug": "red-flag-history",
+  "name": {
+    "zh-TW": "紅旗演習沿革",
+    "en": "Red Flag exercise (history)"
+  },
+  "aliases": [
+    "Red Flag",
+    "Exercise Red Flag",
+    "紅旗軍演"
+  ],
+  "eras": [
+    "cold-war",
+    "modern"
+  ],
+  "categories": [
+    "cold-war-history"
+  ],
+  "tags": [
+    "訓練",
+    "training",
+    "演習",
+    "exercise"
+  ],
+  "description": {
+    "zh-TW": "紅旗演習是美國空軍自 1975 年起在內華達州內利斯空軍基地舉行的大規模實戰化訓練演習，讓參訓部隊在接近真實的環境中累積經驗，之後也邀請盟國參加。",
+    "en": "Red Flag is a large-scale, realistic training exercise held by the US Air Force at Nellis Air Force Base, Nevada, since 1975, giving participating units experience in conditions close to real operations; allied air forces were later invited to take part."
+  },
+  "history": {
+    "zh-TW": "越戰的研究顯示，飛行員若能撐過最初約十次任務，存活率會大幅提高。理查·「穆迪」·蘇特（Richard \"Moody\" Suter）等人據此提出：在演習中讓飛行員先經歷這些「最初的任務」。紅旗演習因此誕生，並成為各國空軍類似演習的範本。數據與人物需以來源核對。",
+    "en": "Studies of the Vietnam War suggested that pilots who survived their first ten or so missions were much more likely to survive the rest. Richard \"Moody\" Suter and others proposed letting pilots experience those first missions in training, and Red Flag was born, becoming a model for similar exercises worldwide. Figures and people need checking against sources."
+  },
+  "principles": {
+    "zh-TW": "演習以專職的假想敵部隊與大範圍的訓練空域，盡可能重現真實作戰的壓力與複雜度；事後的詳細講評是學習的核心。本條目只介紹其歷史沿革。",
+    "en": "The exercise uses dedicated aggressor units and large training ranges to recreate the pressure and complexity of real operations as closely as possible; detailed debriefing afterwards is at the heart of the learning. This entry covers only its history."
+  },
+  "thumbnail": {
+    "src": "thumbnails/red-flag-history.svg",
+    "alt": {
+      "zh-TW": "紅旗演習沿革的靜態圖解：沙漠山脈上空的噴射機與一面紅旗。",
+      "en": "Static illustration of Red Flag history: jets over desert mountains beside a red flag."
+    }
+  },
+  "animation": null,
+  "aircraft": [],
+  "annotations": [],
+  "related": [
+    "topgun-history",
+    "energy-maneuverability-theory"
+  ],
+  "glossaryTerms": [],
+  "references": [],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Original SVG illustration"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 涉及戰鬥史：內容維持在歷史敘述層次，不提供戰術或作戰指引；需兩位審核者確認。 尚無可引用來源，需補充。"
+}

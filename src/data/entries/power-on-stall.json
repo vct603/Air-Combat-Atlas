@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 1,
+  "id": "power-on-stall",
+  "slug": "power-on-stall",
+  "name": {
+    "zh-TW": "有動力失速",
+    "en": "Power-on stall"
+  },
+  "aliases": [
+    "departure stall",
+    "起飛失速",
+    "有動力失速練習"
+  ],
+  "eras": [
+    "modern"
+  ],
+  "categories": [
+    "basic-flight"
+  ],
+  "tags": [
+    "失速",
+    "stall",
+    "起飛",
+    "takeoff"
+  ],
+  "description": {
+    "zh-TW": "有動力失速練習模擬起飛或離場爬升時，在較大推力下把機頭抬得過高而失速的情況。它幫助飛行員認識大仰角爬升時的失速徵兆。",
+    "en": "The power-on stall reproduces a stall during takeoff or departure, when the nose is raised too high with high power. It helps pilots recognise stall warnings in a steep climb."
+  },
+  "history": {
+    "zh-TW": "",
+    "en": ""
+  },
+  "principles": {
+    "zh-TW": "推力可以讓飛機在大仰角下維持一段時間，但空速仍會逐漸下降，攻角最終超過臨界值。高推力時螺旋槳效應較明顯，失速時更容易出現一側機翼下沉，若處理不當可能發展成尾旋。",
+    "en": "Power lets the aircraft hold a steep attitude for a while, but airspeed still decays until the angle of attack passes the critical value. Propeller effects are stronger at high power, so a wing is more likely to drop at the stall, which can develop into a spin if mishandled."
+  },
+  "thumbnail": {
+    "src": "thumbnails/power-on-stall.webp",
+    "alt": {
+      "zh-TW": "有動力失速的 3D 示意圖：大仰角爬升中速度遞減，機頭下沉後恢復爬升。",
+      "en": "3D illustration of a power-on stall: speed decays in a steep climb until the nose drops, then the climb resumes."
+    }
+  },
+  "animation": {
+    "id": "power-on-stall",
+    "thumbnailTime": 4.6
+  },
+  "aircraft": [
+    "generic-trainer",
+    "generic-prop",
+    "generic-jet"
+  ],
+  "annotations": [
+    {
+      "id": "steep-climb",
+      "start": 2.1,
+      "end": 5.9,
+      "text": {
+        "zh-TW": "高推力、大仰角爬升，速度遞減",
+        "en": "Steep, high-power climb; speed decays"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "break",
+      "start": 6.1,
+      "end": 6.7,
+      "text": {
+        "zh-TW": "失速：機頭下沉",
+        "en": "Stall: the nose drops"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "recover",
+      "start": 6.9,
+      "end": 12.0,
+      "text": {
+        "zh-TW": "降低攻角，恢復爬升",
+        "en": "Reduce the angle of attack and resume climbing"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    }
+  ],
+  "related": [
+    "power-off-stall",
+    "spin",
+    "short-field-takeoff"
+  ],
+  "glossaryTerms": [
+    "stall",
+    "angle-of-attack"
+  ],
+  "references": [
+    {
+      "id": "faa-afh-8083-3c",
+      "author": "Federal Aviation Administration",
+      "title": "Airplane Flying Handbook (FAA-H-8083-3C)",
+      "year": 2021,
+      "publication": "U.S. Department of Transportation, Federal Aviation Administration",
+      "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/airplane_handbook",
+      "claim": "說明有動力失速的訓練目的與一般概念 / Describes the purpose of power-on stall training"
+    },
+    {
+      "id": "faa-phak-8083-25c",
+      "author": "Federal Aviation Administration",
+      "title": "Pilot's Handbook of Aeronautical Knowledge (FAA-H-8083-25C)",
+      "year": 2023,
+      "publication": "U.S. Department of Transportation, Federal Aviation Administration",
+      "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak",
+      "claim": "說明失速與臨界攻角 / Explains stalls and the critical angle of attack"
+    }
+  ],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "animation",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "scripts/animation-recipes/power-on-stall.json"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Rendered by scripts/generate-thumbnails.ts"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 本站只作一般說明，不提供操作程序；學飛請依核准教材與教官指導。"
+}

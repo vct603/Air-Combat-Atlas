@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": "slow-roll",
+  "slug": "slow-roll",
+  "name": {
+    "zh-TW": "慢滾",
+    "en": "Slow roll"
+  },
+  "aliases": [
+    "slow roll",
+    "慢速滾轉"
+  ],
+  "eras": [
+    "pre-ww2",
+    "modern"
+  ],
+  "categories": [
+    "aerobatics"
+  ],
+  "tags": [
+    "滾轉",
+    "roll"
+  ],
+  "description": {
+    "zh-TW": "慢滾是以穩定、緩慢的速率繞機身縱軸滾轉一圈，同時讓航跡保持一直線、高度大致不變。與一般副翼滾轉相比，它更講求全程的精準控制。",
+    "en": "A slow roll is a full rotation about the longitudinal axis at a steady, slow rate while the flight path stays straight and the height roughly constant. Compared with a plain aileron roll it demands precise control throughout."
+  },
+  "history": {
+    "zh-TW": "",
+    "en": ""
+  },
+  "principles": {
+    "zh-TW": "滾轉過程中，機翼產生的升力方向隨坡度改變。為了不讓機頭下沉或偏離，飛行員需要隨坡度持續協調使用升降舵與方向舵：機身側立時以方向舵撐住機頭，倒飛時則推桿。\n\n示意動畫只呈現直線航跡上的等速滾轉，不代表實際的舵量變化。",
+    "en": "As the aircraft rolls, the direction of the wing's lift changes with the bank angle. To keep the nose from dropping or wandering, the pilot coordinates elevator and rudder throughout: rudder holds the nose up in knife-edge, and forward stick is needed when inverted.\n\nThe animation only shows a constant-rate roll on a straight path; it does not show the changing control inputs."
+  },
+  "thumbnail": {
+    "src": "thumbnails/slow-roll.webp",
+    "alt": {
+      "zh-TW": "慢滾的 3D 示意圖：飛機沿直線緩慢滾轉一圈。",
+      "en": "3D illustration of a slow roll: the aircraft rolls slowly through a full turn along a straight line."
+    }
+  },
+  "animation": {
+    "id": "slow-roll"
+  },
+  "aircraft": [
+    "generic-prop",
+    "generic-trainer",
+    "generic-jet"
+  ],
+  "annotations": [
+    {
+      "id": "rolling",
+      "start": 2.1,
+      "end": 7.9,
+      "text": {
+        "zh-TW": "以穩定速率緩慢滾轉，航跡保持直線",
+        "en": "A slow, steady roll while the path stays straight"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    }
+  ],
+  "related": [
+    "aileron-roll",
+    "point-roll",
+    "barrel-roll"
+  ],
+  "glossaryTerms": [
+    "roll",
+    "inverted-flight"
+  ],
+  "references": [
+    {
+      "id": "fai-aresti-catalogue",
+      "author": "Fédération Aéronautique Internationale (FAI), Aerobatics Commission (CIVA)",
+      "title": "Aresti Aerobatic Catalogue (FAI Aerobatics Catalogue)",
+      "year": null,
+      "publication": "FAI / CIVA; edition and figure numbers to be verified",
+      "claim": "競賽特技飛行動作目錄，收錄此類動作及其標記方式（版本與編號待核對） / Competition aerobatics catalogue that includes this figure family and its notation (edition and figure numbers to be verified)"
+    }
+  ],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "animation",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "scripts/animation-recipes/slow-roll.json"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Rendered by scripts/generate-thumbnails.ts"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 年代分類為暫定，需內容審核者確認。"
+}

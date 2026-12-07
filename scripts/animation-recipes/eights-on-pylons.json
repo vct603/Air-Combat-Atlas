@@ -1,0 +1,20 @@
+{
+  "id": "eights-on-pylons",
+  "groundClearance": 25,
+  "tracks": [
+    {
+      "id": "aircraft",
+      "segments": [
+        { "duration": 2, "speed": 26 },
+        { "duration": 1.0, "roll": -40, "ease": "smooth" },
+        { "duration": 8, "turn": -300 },
+        { "duration": 1.2, "roll": 40, "ease": "smooth" },
+        { "duration": 1.6 },
+        { "duration": 1.0, "roll": 40, "ease": "smooth" },
+        { "duration": 8, "turn": 300 },
+        { "duration": 1.2, "roll": -40, "ease": "smooth" },
+        { "duration": 1.6 }
+      ]
+    }
+  ]
+}

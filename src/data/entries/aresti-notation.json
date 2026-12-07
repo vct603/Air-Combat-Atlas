@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "id": "aresti-notation",
+  "slug": "aresti-notation",
+  "name": {
+    "zh-TW": "阿雷斯蒂符號",
+    "en": "Aresti notation"
+  },
+  "aliases": [
+    "Aresti system",
+    "Aresti catalogue",
+    "阿雷斯蒂系統",
+    "Aerocryptographic notation"
+  ],
+  "eras": [
+    "cold-war",
+    "modern"
+  ],
+  "categories": [
+    "aerobatics"
+  ],
+  "tags": [
+    "競賽",
+    "competition",
+    "記譜",
+    "notation"
+  ],
+  "description": {
+    "zh-TW": "阿雷斯蒂符號是一套以線條、圓弧、箭頭與三角形等符號描述特技飛行動作的圖示系統。國際特技飛行競賽以它記錄比賽套路，並為每個動作訂定難度係數。",
+    "en": "Aresti notation is a system of lines, arcs, arrows and triangles that describes aerobatic figures graphically. International aerobatic competitions use it to write down sequences and to assign each figure a difficulty coefficient."
+  },
+  "history": {
+    "zh-TW": "此系統由西班牙飛行員何塞·路易斯·阿雷斯蒂（José Luis Aresti）發展，後來由國際航空聯合會（FAI）採用為競賽標準。發表與採用的年份需以來源核對。",
+    "en": "The system was developed by the Spanish pilot José Luis Aresti and later adopted by the Fédération Aéronautique Internationale (FAI) as the competition standard. Dates of publication and adoption need checking against sources."
+  },
+  "principles": {
+    "zh-TW": "一般慣例是實線代表正飛、虛線代表倒飛；圓點表示動作開始，短橫線表示結束；箭頭與數字表示滾轉，三角形表示急滾或尾旋。依目錄編號與係數，評審可以計算整套動作的難度。",
+    "en": "By convention a solid line means upright flight and a dashed line inverted; a dot marks the start of a figure and a short bar the end; arrows and numbers denote rolls, and triangles snap rolls or spins. Catalogue numbers and coefficients let judges calculate a sequence's difficulty."
+  },
+  "thumbnail": {
+    "src": "thumbnails/aresti-notation.svg",
+    "alt": {
+      "zh-TW": "阿雷斯蒂符號的靜態圖解：以線條、圓弧與短橫線表示的三個特技動作符號。",
+      "en": "Static illustration of Aresti notation: three aerobatic figures drawn with lines, arcs and end bars."
+    }
+  },
+  "animation": null,
+  "aircraft": [],
+  "annotations": [],
+  "related": [
+    "loop",
+    "hammerhead",
+    "spin",
+    "aerobatic-display-teams"
+  ],
+  "glossaryTerms": [],
+  "references": [
+    {
+      "id": "fai-aresti-catalogue",
+      "author": "Fédération Aéronautique Internationale (FAI), Aerobatics Commission (CIVA)",
+      "title": "Aresti Aerobatic Catalogue (FAI Aerobatics Catalogue)",
+      "year": null,
+      "publication": "FAI / CIVA; edition and figure numbers to be verified",
+      "claim": "競賽特技飛行目錄的符號與係數系統（版本待核對） / The notation and coefficient system of the competition catalogue (edition to be verified)"
+    }
+  ],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Original SVG illustration"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 符號慣例的細節需以最新版目錄核對。"
+}

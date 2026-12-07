@@ -57,11 +57,14 @@ export function createSearchIndex(entries: readonly Entry[]): SearchIndex {
       const q = normalizeQuery(query)
       if (!q) return docs.map((d) => d.id)
       const c = compact(q)
-      // Exact substring matches on any name rank first; fuzzy matches follow.
-      const exact = docs.filter((d) => d.compact.some((name) => name.includes(c))).map((d) => d.id)
-      const fuzzy = fuse.search(q).map((r) => r.item.id)
-      const compactFuzzy = c !== q ? fuse.search(c).map((r) => r.item.id) : []
-      return [...new Set([...exact, ...fuzzy, ...compactFuzzy])]
+      // Ranking: an exact name or alias, then names starting with the query, then any name
+      // containing it, then fuzzy matches (typos, partial words).
+      const exact = docs.filter((d) => d.compact.includes(c))
+      const prefix = docs.filter((d) => d.compact.some((name) => name.startsWith(c)))
+      const contains = docs.filter((d) => d.compact.some((name) => name.includes(c)))
+      const fuzzy = fuse.search(q).map((r) => r.item)
+      const compactFuzzy = c !== q ? fuse.search(c).map((r) => r.item) : []
+      return [...new Set([...exact, ...prefix, ...contains, ...fuzzy, ...compactFuzzy].map((d) => d.id))]
     },
   }
 }

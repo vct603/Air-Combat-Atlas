@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 1,
+  "id": "reverse-cuban-eight",
+  "slug": "reverse-cuban-eight",
+  "name": {
+    "zh-TW": "反古巴八字",
+    "en": "Reverse Cuban eight"
+  },
+  "aliases": [
+    "reverse Cuban",
+    "反向古巴八字"
+  ],
+  "eras": [
+    "cold-war",
+    "modern"
+  ],
+  "categories": [
+    "aerobatics"
+  ],
+  "tags": [
+    "筋斗",
+    "loop"
+  ],
+  "description": {
+    "zh-TW": "反古巴八字與古巴八字的順序相反：先拉起進入 45° 爬升線並半滾成倒飛，再拉桿繞過大半圈，到另一側的 45° 爬升線重複一次，側面看同樣像橫躺的「8」。",
+    "en": "The reverse Cuban eight flies the Cuban eight in the opposite order: the aircraft pulls up onto a 45° climbing line, half-rolls to inverted, pulls through most of a loop to the opposite 45° climbing line and repeats, again tracing a figure eight lying on its side."
+  },
+  "history": {
+    "zh-TW": "",
+    "en": ""
+  },
+  "principles": {
+    "zh-TW": "倒飛時「拉桿」會讓機頭朝機腹相反的方向──也就是朝地面──轉動，因此飛機在倒飛的 45° 爬升線上拉桿，會先越過頂端再向下繞圈。理解「拉桿永遠朝座艙罩方向」是看懂這類動作的關鍵。",
+    "en": "When inverted, pulling the stick still moves the nose towards the canopy — which now faces the ground — so pulling from the inverted 45° climb carries the aircraft over the top and down around the loop. Remembering that \"pull always moves the nose towards the canopy\" is the key to reading such figures."
+  },
+  "thumbnail": {
+    "src": "thumbnails/reverse-cuban-eight.webp",
+    "alt": {
+      "zh-TW": "反古巴八字的 3D 示意圖：兩段 45° 爬升線上的半滾與大半圈筋斗組成橫躺的 8。",
+      "en": "3D illustration of a reverse Cuban eight: half rolls on two 45° climbing lines joined by large loop segments, forming a figure eight on its side."
+    }
+  },
+  "animation": {
+    "id": "reverse-cuban-eight"
+  },
+  "aircraft": [
+    "generic-prop",
+    "generic-trainer",
+    "generic-jet"
+  ],
+  "annotations": [
+    {
+      "id": "up-line",
+      "start": 1.6,
+      "end": 5.2,
+      "text": {
+        "zh-TW": "拉起至 45° 爬升線並半滾成倒飛",
+        "en": "Pull onto a 45° climb and half-roll to inverted"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "loop",
+      "start": 5.4,
+      "end": 11.8,
+      "text": {
+        "zh-TW": "倒飛拉桿，繞過 3/4 圈",
+        "en": "Pull through three-quarters of a loop"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "second-roll",
+      "start": 12.0,
+      "end": 14.4,
+      "text": {
+        "zh-TW": "第二條 45° 爬升線上再次半滾",
+        "en": "Another half roll on the second 45° line"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "exit",
+      "start": 14.6,
+      "end": 21.4,
+      "text": {
+        "zh-TW": "最後 5/8 圈改出平飛",
+        "en": "The last five-eighths returns to level flight"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    }
+  ],
+  "related": [
+    "cuban-eight",
+    "half-cuban-eight",
+    "loop"
+  ],
+  "glossaryTerms": [
+    "inverted-flight",
+    "pitch"
+  ],
+  "references": [
+    {
+      "id": "fai-aresti-catalogue",
+      "author": "Fédération Aéronautique Internationale (FAI), Aerobatics Commission (CIVA)",
+      "title": "Aresti Aerobatic Catalogue (FAI Aerobatics Catalogue)",
+      "year": null,
+      "publication": "FAI / CIVA; edition and figure numbers to be verified",
+      "claim": "競賽特技飛行動作目錄，收錄此類動作及其標記方式（版本與編號待核對） / Competition aerobatics catalogue that includes this figure family and its notation (edition and figure numbers to be verified)"
+    }
+  ],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "animation",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "scripts/animation-recipes/reverse-cuban-eight.json"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Rendered by scripts/generate-thumbnails.ts"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 年代分類為暫定，需內容審核者確認。"
+}

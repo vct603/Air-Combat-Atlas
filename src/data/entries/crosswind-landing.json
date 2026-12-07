@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "id": "crosswind-landing",
+  "slug": "crosswind-landing",
+  "name": {
+    "zh-TW": "側風落地",
+    "en": "Crosswind landing"
+  },
+  "aliases": [
+    "crosswind approach",
+    "側風進場",
+    "crab and wing-low"
+  ],
+  "eras": [
+    "modern"
+  ],
+  "categories": [
+    "basic-flight"
+  ],
+  "tags": [
+    "落地",
+    "landing",
+    "側風",
+    "crosswind"
+  ],
+  "description": {
+    "zh-TW": "側風落地是在風從跑道側面吹來時的進場與落地。常見做法是進場時以「偏流修正」（機頭偏向迎風側）保持航跡，接近地面時改為側滑，讓機頭對準跑道、迎風側主輪先接地。",
+    "en": "A crosswind landing is an approach and touchdown with the wind blowing across the runway. A common technique is to crab (point the nose into the wind) on the approach to hold the track, then change to a sideslip near the ground so the nose is aligned and the upwind main wheel touches first."
+  },
+  "history": {
+    "zh-TW": "",
+    "en": ""
+  },
+  "principles": {
+    "zh-TW": "若帶著偏流角接地，輪胎會受到很大的側向力。轉為側滑後，機身縱軸與運動方向一致，降低側向負荷。飛機的最大示範側風值記載於飛行手冊。",
+    "en": "Touching down while crabbed puts heavy side loads on the tyres. Changing to a sideslip aligns the longitudinal axis with the direction of motion and reduces those loads. Each aircraft's demonstrated crosswind value is listed in its flight manual."
+  },
+  "thumbnail": {
+    "src": "thumbnails/crosswind-landing.webp",
+    "alt": {
+      "zh-TW": "側風落地的 3D 示意圖：進場時機頭偏向一側，接地前改正對準跑道，再落地滾行。",
+      "en": "3D illustration of a crosswind landing: crabbed on approach, aligned with the runway before touchdown, then the landing roll."
+    }
+  },
+  "animation": {
+    "id": "crosswind-landing",
+    "thumbnailTime": 3.0
+  },
+  "aircraft": [
+    "generic-trainer",
+    "generic-prop",
+    "generic-jet"
+  ],
+  "annotations": [
+    {
+      "id": "crab",
+      "start": 0.1,
+      "end": 3.9,
+      "text": {
+        "zh-TW": "偏流修正：機頭偏向迎風側，航跡對準跑道",
+        "en": "Crab: nose into the wind, track along the runway"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "align",
+      "start": 4.1,
+      "end": 5.5,
+      "text": {
+        "zh-TW": "接地前改為側滑，機頭對準跑道",
+        "en": "Before touchdown, sideslip with the nose aligned"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "touchdown",
+      "start": 5.7,
+      "end": 10.1,
+      "text": {
+        "zh-TW": "迎風側主輪先接地並滾行",
+        "en": "Upwind main wheel first, then the landing roll"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    }
+  ],
+  "related": [
+    "sideslip",
+    "forward-slip",
+    "traffic-pattern"
+  ],
+  "glossaryTerms": [
+    "yaw",
+    "bank-angle"
+  ],
+  "references": [
+    {
+      "id": "faa-afh-8083-3c",
+      "author": "Federal Aviation Administration",
+      "title": "Airplane Flying Handbook (FAA-H-8083-3C)",
+      "year": 2021,
+      "publication": "U.S. Department of Transportation, Federal Aviation Administration",
+      "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/airplane_handbook",
+      "claim": "說明側風進場與落地的方法 / Describes crosswind approach and landing techniques"
+    }
+  ],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "animation",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "scripts/animation-recipes/crosswind-landing.json"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Rendered by scripts/generate-thumbnails.ts"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 示意動畫未模擬風的影響。 本站只作一般說明，不提供操作程序；學飛請依核准教材與教官指導。"
+}

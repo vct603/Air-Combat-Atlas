@@ -1,0 +1,187 @@
+{
+  "schemaVersion": 1,
+  "id": "spin",
+  "slug": "spin",
+  "name": {
+    "zh-TW": "尾旋",
+    "en": "Spin"
+  },
+  "aliases": [
+    "正飛尾旋",
+    "upright spin",
+    "tailspin",
+    "螺旋"
+  ],
+  "eras": [
+    "pre-ww2",
+    "modern"
+  ],
+  "categories": [
+    "basic-flight",
+    "aerobatics"
+  ],
+  "tags": [
+    "失速",
+    "stall",
+    "自轉",
+    "autorotation"
+  ],
+  "description": {
+    "zh-TW": "尾旋是飛機在失速狀態下同時發生偏航，使一側機翼失速得比另一側更深，而進入沿著近乎垂直的螺旋路徑旋轉下降的狀態。它是早期航空最致命的事故原因之一，也是特技飛行的正式動作。",
+    "en": "A spin occurs when a stalled aircraft also yaws, so one wing is more deeply stalled than the other and the aircraft autorotates down a steep, corkscrew path. It was one of the deadliest hazards of early aviation and is also a standard aerobatic figure."
+  },
+  "history": {
+    "zh-TW": "第一次世界大戰期間，尾旋常造成墜機，飛行員逐漸摸索出可靠的改出方法，並開始在訓練中教授。最早的改出經驗與人物記載需以可靠來源核對。",
+    "en": "During the First World War spins caused many crashes; pilots gradually worked out dependable recovery methods and began teaching them. Early accounts of who first recovered and how need to be checked against reliable sources."
+  },
+  "principles": {
+    "zh-TW": "尾旋包含進入、初始與穩定（發展完成）階段。外側機翼攻角較小、升力較大，內側機翼更深地失速，兩者的差異維持旋轉，即「自轉」。改出的一般原則是先停止旋轉，再降低攻角脫離失速，最後由俯衝拉起；實際程序因機型而異，必須依照該機型的飛行手冊與教官指導。",
+    "en": "A spin has entry, incipient and developed phases. The outer wing has a lower angle of attack and more lift while the inner wing is more deeply stalled; the difference sustains the rotation (autorotation). The general recovery principle is to stop the rotation, reduce the angle of attack to break the stall, then pull out of the dive — the exact procedure varies by aircraft and must follow its flight manual and an instructor."
+  },
+  "thumbnail": {
+    "src": "thumbnails/spin.webp",
+    "alt": {
+      "zh-TW": "尾旋的 3D 示意圖：飛機失速後機頭朝下繞垂直軸旋轉下降，再改出。",
+      "en": "3D illustration of a spin: after a stall the aircraft rotates nose-down about a vertical axis while descending, then recovers."
+    }
+  },
+  "animation": {
+    "id": "spin",
+    "thumbnailTime": 7.0
+  },
+  "aircraft": [
+    "generic-trainer",
+    "generic-prop",
+    "generic-jet"
+  ],
+  "annotations": [
+    {
+      "id": "stall",
+      "start": 2.1,
+      "end": 3.4,
+      "text": {
+        "zh-TW": "減速至失速",
+        "en": "Slow down to the stall"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "incipient",
+      "start": 3.6,
+      "end": 4.6,
+      "text": {
+        "zh-TW": "偏航使一側機翼先失速，進入初始階段",
+        "en": "Yaw stalls one wing first: the incipient spin"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "developed",
+      "start": 4.8,
+      "end": 9.1,
+      "text": {
+        "zh-TW": "穩定尾旋：機頭朝下並繞垂直軸旋轉",
+        "en": "Developed spin: nose down, rotating about a vertical axis"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "recovery",
+      "start": 9.3,
+      "end": 11.3,
+      "text": {
+        "zh-TW": "停止旋轉後轉為俯衝",
+        "en": "Rotation stops and the aircraft dives"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    },
+    {
+      "id": "pull-out",
+      "start": 11.5,
+      "end": 14.4,
+      "text": {
+        "zh-TW": "拉起恢復平飛",
+        "en": "Pull out to level flight"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "aircraft"
+      }
+    }
+  ],
+  "related": [
+    "flat-spin",
+    "inverted-spin",
+    "snap-roll",
+    "power-on-stall"
+  ],
+  "glossaryTerms": [
+    "stall",
+    "angle-of-attack",
+    "yaw"
+  ],
+  "references": [
+    {
+      "id": "faa-afh-8083-3c",
+      "author": "Federal Aviation Administration",
+      "title": "Airplane Flying Handbook (FAA-H-8083-3C)",
+      "year": 2021,
+      "publication": "U.S. Department of Transportation, Federal Aviation Administration",
+      "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/airplane_handbook",
+      "claim": "說明尾旋的成因、階段與改出原則（訓練用途） / Explains spin causes, phases and recovery principles (training context)"
+    },
+    {
+      "id": "faa-phak-8083-25c",
+      "author": "Federal Aviation Administration",
+      "title": "Pilot's Handbook of Aeronautical Knowledge (FAA-H-8083-25C)",
+      "year": 2023,
+      "publication": "U.S. Department of Transportation, Federal Aviation Administration",
+      "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak",
+      "claim": "說明失速、自轉與尾旋的空氣動力學 / Explains the aerodynamics of stalls, autorotation and spins"
+    },
+    {
+      "id": "fai-aresti-catalogue",
+      "author": "Fédération Aéronautique Internationale (FAI), Aerobatics Commission (CIVA)",
+      "title": "Aresti Aerobatic Catalogue (FAI Aerobatics Catalogue)",
+      "year": null,
+      "publication": "FAI / CIVA; edition and figure numbers to be verified",
+      "claim": "競賽特技飛行動作目錄，收錄此類動作及其標記方式（版本與編號待核對） / Competition aerobatics catalogue that includes this figure family and its notation (edition and figure numbers to be verified)"
+    }
+  ],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "animation",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "scripts/animation-recipes/spin.json"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Rendered by scripts/generate-thumbnails.ts"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 一戰時期尾旋改出的人物與年代需補來源。"
+}

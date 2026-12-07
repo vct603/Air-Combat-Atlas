@@ -1,0 +1,17 @@
+{
+  "id": "emergency-descent",
+  "groundClearance": 15,
+  "tracks": [
+    {
+      "id": "aircraft",
+      "segments": [
+        { "duration": 2, "speed": 26 },
+        { "duration": 1.4, "toAttitude": { "heading": 20, "pitch": -20, "roll": 40 }, "ease": "smooth", "speedTo": 28 },
+        { "duration": 5, "turn": 120, "speedTo": 34 },
+        { "duration": 1.6, "toAttitude": { "heading": 160, "pitch": -4, "roll": 0 }, "ease": "smooth" },
+        { "duration": 1.2, "pitch": 4, "ease": "smooth", "speedTo": 28 },
+        { "duration": 2 }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "go-around",
+  "groundClearance": 6,
+  "tracks": [
+    {
+      "id": "aircraft",
+      "start": {"pitch": -3},
+      "segments": [
+        { "duration": 4, "speed": 22 },
+        { "duration": 1.5, "pitch": 11, "ease": "smooth", "speedTo": 21 },
+        { "duration": 4, "speedTo": 25 },
+        { "duration": 1.0, "pitch": -4, "ease": "smooth" },
+        { "duration": 2 }
+      ]
+    }
+  ]
+}
