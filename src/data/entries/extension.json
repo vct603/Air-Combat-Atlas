@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "id": "extension",
+  "slug": "extension",
+  "name": {
+    "zh-TW": "脫離延伸",
+    "en": "Extension"
+  },
+  "aliases": [
+    "extension",
+    "separation",
+    "bugout",
+    "脫離",
+    "延伸"
+  ],
+  "eras": [
+    "ww2",
+    "cold-war",
+    "modern"
+  ],
+  "categories": [
+    "air-combat"
+  ],
+  "tags": [
+    "基本空戰機動",
+    "BFM",
+    "脫離",
+    "disengagement"
+  ],
+  "description": {
+    "zh-TW": "脫離延伸是在轉彎纏鬥中，一方滾正機翼、降低負載並加速直飛，拉開與對手的距離。它可以用來脫離纏鬥，或在取得足夠的速度與距離後重新投入。",
+    "en": "An extension is when one aircraft in a turning fight rolls its wings level, unloads and accelerates straight away, opening the distance from its opponent. It can be used to leave the fight or to come back in later with more speed and room."
+  },
+  "history": {
+    "zh-TW": "",
+    "en": ""
+  },
+  "principles": {
+    "zh-TW": "持續轉彎會消耗能量；滾正並「卸載」（降低負載因數）讓阻力降低、加速最快。能否成功脫離，取決於雙方的速度差與加速能力：若對手能很快轉回並追上，延伸反而危險。\n\n示意動畫僅描繪各機的相對運動概念，不代表任何具體速度、距離或性能。",
+    "en": "Sustained turning bleeds energy; rolling level and \"unloading\" (reducing the load factor) cuts drag and gives the fastest acceleration. Whether the separation works depends on the speed difference and acceleration of the two aircraft: if the opponent can turn back and catch up quickly, extending can be dangerous.\n\nThe animation only illustrates the relative motion of the aircraft; it does not represent any specific speeds, ranges or performance."
+  },
+  "thumbnail": {
+    "src": "thumbnails/extension.webp",
+    "alt": {
+      "zh-TW": "脫離延伸的 3D 示意圖：一架飛機從轉彎中滾正並加速直飛離開，另一架仍在轉彎。",
+      "en": "3D illustration of an extension: one aircraft rolls out of the turn and accelerates straight away while the other keeps turning."
+    }
+  },
+  "animation": {
+    "id": "extension",
+    "thumbnailTime": 9.0
+  },
+  "aircraft": [
+    "generic-jet"
+  ],
+  "annotations": [
+    {
+      "id": "turning",
+      "start": 0.2,
+      "end": 5.9,
+      "text": {
+        "zh-TW": "雙方在轉彎纏鬥中",
+        "en": "Both aircraft are in a turning fight"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "extender"
+      }
+    },
+    {
+      "id": "unload",
+      "start": 6.0,
+      "end": 7.7,
+      "text": {
+        "zh-TW": "滾正機翼並降低負載",
+        "en": "Roll level and unload"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "extender"
+      }
+    },
+    {
+      "id": "separate",
+      "start": 7.8,
+      "end": 14.8,
+      "text": {
+        "zh-TW": "加速直飛，拉開距離",
+        "en": "Accelerate straight away and open the distance"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "extender"
+      }
+    }
+  ],
+  "related": [
+    "boom-and-zoom",
+    "angles-and-energy-fights",
+    "energy-maneuverability-theory"
+  ],
+  "glossaryTerms": [
+    "load-factor",
+    "airspeed"
+  ],
+  "references": [
+    {
+      "id": "shaw-1985",
+      "author": "Robert L. Shaw",
+      "title": "Fighter Combat: Tactics and Maneuvering",
+      "year": 1985,
+      "publication": "Naval Institute Press",
+      "claim": "說明脫離與延伸的概念（僅引用其概念描述） / Describes extension and separation (cited for the concept only)"
+    }
+  ],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "animation",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "scripts/animation-recipes/extension.json"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Rendered by scripts/generate-thumbnails.ts"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 空戰機動：以百科層次描述幾何與能量概念，不提供操作程序、武器運用或參數；需兩位審核者確認。 年代分類為暫定，需內容審核者確認。"
+}

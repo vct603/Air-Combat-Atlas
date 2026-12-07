@@ -1,6 +1,6 @@
 {
   "site": {
-    "tagline": "互動式航空機動百科"
+    "tagline": "互動式空戰機動百科"
   },
   "nav": {
     "home": "圖鑑",
@@ -31,9 +31,9 @@
     "preview": "預覽版本：包含尚未審核的草稿內容，文字與來源可能有誤，請勿引用。"
   },
   "catalog": {
-    "title": "航空機動圖鑑",
+    "title": "空戰機動圖鑑",
     "searchLabel": "搜尋機動、名稱、別名或縮寫",
-    "searchPlaceholder": "搜尋：筋斗、Immelmann、Split-S…",
+    "searchPlaceholder": "搜尋：High yo-yo、Immelmann、剪刀、筋斗…",
     "eras": "年代",
     "categories": "分類",
     "filters": "篩選",
@@ -44,7 +44,10 @@
     "noResultsHint": "試試其他關鍵字，或清除篩選條件。",
     "emptyPublished": "尚未有已發布的條目",
     "emptyPublishedHint": "條目須通過來源與授權的人工審核後，才會出現在正式網站。",
-    "staticAlt": "（靜態圖解）"
+    "staticAlt": "（靜態圖解）",
+    "backgroundHeading": "背景資料",
+    "backgroundIntro": "特技、基礎飛行與航空知識，作為理解空戰機動的背景。",
+    "backgroundGroup": "背景"
   },
   "status": {
     "draft": "草稿",
@@ -86,7 +89,8 @@
     "fallbackLanguage": "（尚無此語言版本，以下顯示{{lang}}）",
     "showMore": "展開",
     "eras": "年代",
-    "categories": "分類"
+    "categories": "分類",
+    "backgroundLabel": "背景資料"
   },
   "lang": {
     "zh-TW": "中文",

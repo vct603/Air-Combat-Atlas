@@ -1,0 +1,30 @@
+{
+  "id": "lead-turn",
+  "groundClearance": 30,
+  "tracks": [
+    {
+      "id": "attacker",
+      "label": {"zh-TW": "進攻機", "en": "Attacker"},
+      "start": {"position": [-30, 0, 150]},
+      "segments": [
+        { "duration": 4.0, "speed": 24 },
+        { "duration": 0.6, "roll": 70, "ease": "smooth" },
+        { "duration": 5.5, "turn": 200 },
+        { "duration": 0.6, "roll": -70, "ease": "smooth" },
+        { "duration": 3.0 }
+      ]
+    },
+    {
+      "id": "defender",
+      "label": {"zh-TW": "防禦機", "en": "Defender"},
+      "start": {"position": [30, 0, -150], "heading": 180},
+      "segments": [
+        { "duration": 6.6, "speed": 24 },
+        { "duration": 0.6, "roll": 70, "ease": "smooth" },
+        { "duration": 4.9, "turn": 150 },
+        { "duration": 0.6, "roll": -70, "ease": "smooth" },
+        { "duration": 1.0 }
+      ]
+    }
+  ]
+}

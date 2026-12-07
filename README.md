@@ -1,7 +1,7 @@
 # Air Combat Atlas
 
-互動式航空機動百科：以 **3D 示意動畫** 認識飛行機動、航空歷史與飛行原理。
-An interactive encyclopedia of flight maneuvers, aviation history and the principles of flight, built around schematic 3D animations.
+互動式空戰機動百科：以 **3D 示意動畫** 認識空戰中會用到的機動，並以特技、基礎飛行與航空史作為背景資料。
+An interactive encyclopedia of air combat maneuvers, built around schematic 3D animations, with aerobatics, basic flying and aviation history as background.
 
 > **目前狀態 Status — v0.1 開發中（in development）**
 > 網站架構、3D 引擎、搜尋、Atlas Studio、驗證與部署流程已建置；所有示範條目都是 **未經人工審核的 AI 協作草稿**，正式網站不會顯示它們。詳見 [ROADMAP](docs/ROADMAP.md)。

@@ -2048,6 +2048,200 @@
       "sensitivity": "extra-review",
       "target": "one-circle-two-circle-fights",
       "notes": "Added at the owner's request (focus on air combat maneuvers); encyclopedic description only — see CONTENT_GUIDELINES."
+    },
+    {
+      "id": "lead-turn",
+      "name": {
+        "zh-TW": "提前轉彎",
+        "en": "Lead turn"
+      },
+      "aliases": [],
+      "eras": [
+        "cold-war",
+        "modern"
+      ],
+      "categories": [
+        "air-combat"
+      ],
+      "status": "entry",
+      "sensitivity": "extra-review",
+      "target": "lead-turn",
+      "notes": "Added at the owner's request (common air combat maneuvers); encyclopedic description only."
+    },
+    {
+      "id": "barrel-roll-attack",
+      "name": {
+        "zh-TW": "桶滾攻擊",
+        "en": "Barrel roll attack"
+      },
+      "aliases": [],
+      "eras": [
+        "ww2",
+        "cold-war",
+        "modern"
+      ],
+      "categories": [
+        "air-combat"
+      ],
+      "status": "entry",
+      "sensitivity": "extra-review",
+      "target": "barrel-roll-attack",
+      "notes": "Added at the owner's request (common air combat maneuvers); encyclopedic description only."
+    },
+    {
+      "id": "extension",
+      "name": {
+        "zh-TW": "脫離延伸",
+        "en": "Extension"
+      },
+      "aliases": [],
+      "eras": [
+        "ww2",
+        "cold-war",
+        "modern"
+      ],
+      "categories": [
+        "air-combat"
+      ],
+      "status": "entry",
+      "sensitivity": "extra-review",
+      "target": "extension",
+      "notes": "Added at the owner's request (common air combat maneuvers); encyclopedic description only."
+    },
+    {
+      "id": "boom-and-zoom",
+      "name": {
+        "zh-TW": "俯衝攻擊與急升",
+        "en": "Boom and zoom"
+      },
+      "aliases": [],
+      "eras": [
+        "ww2",
+        "cold-war"
+      ],
+      "categories": [
+        "air-combat",
+        "ww2-history"
+      ],
+      "status": "entry",
+      "sensitivity": "extra-review",
+      "target": "boom-and-zoom",
+      "notes": "Added at the owner's request (common air combat maneuvers); encyclopedic description only."
+    },
+    {
+      "id": "angles-and-energy-fights",
+      "name": {
+        "zh-TW": "角度戰與能量戰",
+        "en": "Angles fight and energy fight"
+      },
+      "aliases": [],
+      "eras": [
+        "ww2",
+        "cold-war",
+        "modern"
+      ],
+      "categories": [
+        "air-combat"
+      ],
+      "status": "entry",
+      "sensitivity": "extra-review",
+      "target": "angles-and-energy-fights",
+      "notes": "Added at the owner's request (common air combat maneuvers); encyclopedic description only."
+    },
+    {
+      "id": "sandwich",
+      "name": {
+        "zh-TW": "夾擊",
+        "en": "Sandwich"
+      },
+      "aliases": [],
+      "eras": [
+        "ww2",
+        "cold-war",
+        "modern"
+      ],
+      "categories": [
+        "air-combat",
+        "formation"
+      ],
+      "status": "entry",
+      "sensitivity": "extra-review",
+      "target": "sandwich",
+      "notes": "Added at the owner's request (common air combat maneuvers); encyclopedic description only."
+    },
+    {
+      "id": "drag",
+      "name": {
+        "zh-TW": "拖引",
+        "en": "Drag"
+      },
+      "aliases": [],
+      "eras": [
+        "cold-war",
+        "modern"
+      ],
+      "categories": [
+        "air-combat",
+        "formation"
+      ],
+      "status": "entry",
+      "sensitivity": "extra-review",
+      "target": "drag",
+      "notes": "Added at the owner's request (common air combat maneuvers); encyclopedic description only."
+    },
+    {
+      "id": "vertical-rolling-scissors",
+      "name": {
+        "zh-TW": "垂直滾轉剪刀",
+        "en": "Vertical rolling scissors"
+      },
+      "aliases": [],
+      "eras": [
+        "cold-war",
+        "modern"
+      ],
+      "categories": [
+        "air-combat"
+      ],
+      "status": "candidate",
+      "sensitivity": "extra-review",
+      "notes": "Less common air combat maneuver left for future contributors; name, definition and sources to be verified."
+    },
+    {
+      "id": "oblique-turn",
+      "name": {
+        "zh-TW": "斜向轉彎",
+        "en": "Oblique turn"
+      },
+      "aliases": [],
+      "eras": [
+        "cold-war",
+        "modern"
+      ],
+      "categories": [
+        "air-combat"
+      ],
+      "status": "candidate",
+      "sensitivity": "extra-review",
+      "notes": "Less common air combat maneuver left for future contributors; name, definition and sources to be verified."
+    },
+    {
+      "id": "quarter-plane",
+      "name": {
+        "zh-TW": "四分之一平面機動",
+        "en": "Quarter plane"
+      },
+      "aliases": [],
+      "eras": [
+        "cold-war",
+        "modern"
+      ],
+      "categories": [
+        "air-combat"
+      ],
+      "status": "candidate",
+      "sensitivity": "extra-review",
+      "notes": "Less common air combat maneuver left for future contributors; name, definition and sources to be verified."
     }
   ]
 }

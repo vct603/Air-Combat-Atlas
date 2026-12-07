@@ -117,6 +117,11 @@ export default function ManeuverPage() {
             {name.text}
           </h1>
           {isPreview ? <StatusBadge status={entry.status} /> : null}
+          {!entry.categories.includes(SITE.featuredCategory) ? (
+            <span className="rounded border border-line px-1.5 py-0.5 text-xs font-medium text-muted" title={t('catalog.backgroundIntro')}>
+              {t('entry.backgroundLabel')}
+            </span>
+          ) : null}
           {!entry.animation ? (
             <span className="rounded border border-line px-1.5 py-0.5 text-xs font-medium text-muted">{t('entry.staticLabel')}</span>
           ) : null}

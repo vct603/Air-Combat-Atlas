@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "id": "sandwich",
+  "slug": "sandwich",
+  "name": {
+    "zh-TW": "夾擊",
+    "en": "Sandwich"
+  },
+  "aliases": [
+    "sandwich",
+    "三明治",
+    "夾擊戰術"
+  ],
+  "eras": [
+    "ww2",
+    "cold-war",
+    "modern"
+  ],
+  "categories": [
+    "air-combat",
+    "formation"
+  ],
+  "tags": [
+    "雙機戰術",
+    "two-ship",
+    "互相掩護",
+    "mutual support"
+  ],
+  "description": {
+    "zh-TW": "夾擊是雙機互相掩護的基本概念：當對手跟在一架友機後方時，另一架友機轉入對手的後方，使對手同時被前後兩架飛機「夾」住。它常被用來說明為什麼雙機作戰比單機有利。",
+    "en": "The sandwich is a basic mutual-support concept for two aircraft: when an opponent follows one friendly aircraft, the other friendly turns in behind the opponent, \"sandwiching\" it between the two. It is often used to explain why fighting as a pair beats fighting alone."
+  },
+  "history": {
+    "zh-TW": "互相掩護的觀念可追溯到兩次大戰期間的雙機編隊；薩奇剪、鬆散雙機等都是相關的發展。需以可靠來源核對。",
+    "en": "The idea of mutual support goes back to two-aircraft formations of the world wars; the Thach weave and loose deuce are related developments. This needs checking against reliable sources."
+  },
+  "principles": {
+    "zh-TW": "對手專注於前方的友機時，視野與注意力都集中在前方，後方便成為盲點。另一架友機利用這段時間轉入其後方。本條目只介紹概念與歷史，不提供戰術指引。\n\n示意動畫僅描繪各機的相對運動概念，不代表任何具體速度、距離或性能。",
+    "en": "An opponent focused on the friendly aircraft ahead concentrates its view and attention forward, leaving its rear exposed; the second friendly uses that time to turn in behind. This entry presents only the concept and history, not tactical guidance.\n\nThe animation only illustrates the relative motion of the aircraft; it does not represent any specific speeds, ranges or performance."
+  },
+  "thumbnail": {
+    "src": "thumbnails/sandwich.webp",
+    "alt": {
+      "zh-TW": "夾擊的 3D 示意圖：對手跟在轉彎中的友機 1 後方，友機 2 從外側轉入對手後方。",
+      "en": "3D illustration of a sandwich: the bandit follows Friendly 1 in a turn while Friendly 2 swings in behind the bandit from outside."
+    }
+  },
+  "animation": {
+    "id": "sandwich",
+    "thumbnailTime": 11.0
+  },
+  "aircraft": [
+    "generic-jet"
+  ],
+  "annotations": [
+    {
+      "id": "pursuit",
+      "start": 0.2,
+      "end": 4.0,
+      "text": {
+        "zh-TW": "對手跟在友機 1 後方",
+        "en": "The bandit follows Friendly 1"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "bandit"
+      }
+    },
+    {
+      "id": "swing-in",
+      "start": 4.2,
+      "end": 11.0,
+      "text": {
+        "zh-TW": "友機 2 從外側轉入",
+        "en": "Friendly 2 swings in from outside"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "wingman"
+      }
+    },
+    {
+      "id": "sandwiched",
+      "start": 11.2,
+      "end": 15.8,
+      "text": {
+        "zh-TW": "對手被前後夾住",
+        "en": "The bandit is sandwiched"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "bandit"
+      }
+    }
+  ],
+  "related": [
+    "drag",
+    "thach-weave",
+    "loose-deuce",
+    "finger-four"
+  ],
+  "glossaryTerms": [
+    "turn-rate-and-radius"
+  ],
+  "references": [
+    {
+      "id": "shaw-1985",
+      "author": "Robert L. Shaw",
+      "title": "Fighter Combat: Tactics and Maneuvering",
+      "year": 1985,
+      "publication": "Naval Institute Press",
+      "claim": "在多機戰術的討論中說明夾擊（僅引用其概念描述） / Describes the sandwich in its discussion of multi-aircraft tactics (cited for the concept only)"
+    }
+  ],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "animation",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "scripts/animation-recipes/sandwich.json"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Rendered by scripts/generate-thumbnails.ts"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 空戰機動：以百科層次描述幾何與能量概念，不提供操作程序、武器運用或參數；需兩位審核者確認。 年代分類為暫定，需內容審核者確認。"
+}

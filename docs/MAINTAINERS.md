@@ -2,7 +2,7 @@
 
 | 姓名 Name | GitHub | 角色 Role | 負責範圍 Area | 自 Since |
 | --- | --- | --- | --- | --- |
-| 創辦人（待補姓名） Founder (name to be added) | @vct603 | Organization owner、技術維護者 | 全部 | 2026-12 |
+| Vector | @vct603 | 創辦人、Organization owner、技術維護者 Founder, owner, technical maintainer | 全部 All | 2026-12 |
 
 ## 徵求中 Wanted
 

@@ -1,0 +1,28 @@
+{
+  "id": "boom-and-zoom",
+  "groundClearance": 30,
+  "tracks": [
+    {
+      "id": "attacker",
+      "label": {"zh-TW": "進攻機", "en": "Attacker"},
+      "start": {"position": [0, 120, 128]},
+      "segments": [
+        { "duration": 1.0, "speed": 26 },
+        { "duration": 1.4, "pitch": -30, "ease": "smooth", "speedTo": 34 },
+        { "duration": 3.0, "speedTo": 46 },
+        { "duration": 1.6, "pitch": 30, "ease": "smooth" },
+        { "duration": 1.4, "pitch": 60, "ease": "smooth", "speedTo": 40 },
+        { "duration": 2.2, "speedTo": 26 },
+        { "duration": 1.4, "pitch": -60, "ease": "smooth" }
+      ]
+    },
+    {
+      "id": "defender",
+      "label": {"zh-TW": "防禦機", "en": "Defender"},
+      "start": {"position": [0, 0, 0]},
+      "segments": [
+        { "duration": 12, "speed": 22 }
+      ]
+    }
+  ]
+}

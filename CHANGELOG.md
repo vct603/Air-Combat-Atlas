@@ -37,6 +37,13 @@ All notable changes to this project are documented here (Keep a Changelog, Seman
 
 ### 變更 Changed
 
+- 補齊常用的空戰機動：提前轉彎、桶滾攻擊、脫離延伸、俯衝攻擊與急升、角度戰與能量戰、夾擊、拖引；較罕見的機動（垂直滾轉剪刀、斜向轉彎、四分之一平面）列入候選索引，留給後續貢獻者。空戰機動類共 27 個條目。
+  More common air combat maneuvers (lead turn, barrel roll attack, extension, boom and zoom, angles and energy fights, sandwich, drag); rarer ones are listed as candidates for future contributors. The air-combat category now has 27 entries.
+- 首頁分為「空戰機動」與「背景資料」兩區，特技、基礎飛行與航空知識保留為背景資料；分類篩選也以此分組，背景條目頁面標示「背景資料」。
+  The catalogue is split into "Air combat maneuvers" and "Background"; aerobatics, basic flying and aviation knowledge stay as background, grouped in the filters and labelled on their pages.
+- 專案貢獻者加入 Vector（創辦人、維護者）。
+  Vector (founder, maintainer) is credited as a project contributor.
+
 - 收錄重點改為空戰機動：新增分類「空戰機動」（首頁優先列出）與 9 個條目草稿——高／低 Yo-Yo、延遲位移滾轉、急轉脫離、水平與滾轉剪刀、防禦螺旋、追擊曲線、單圈與雙圈纏鬥；Immelmann、Split-S、四指隊形、薩奇剪等既有條目一併歸入。內容以百科層次描述，不含操作程序或武器運用。
   Focus shifts to air combat maneuvers: a new featured category and 9 draft entries (high/low yo-yo, lag displacement roll, break turn, flat and rolling scissors, defensive spiral, pursuit curves, one- and two-circle fights); existing combat-related entries join it. Encyclopedic descriptions only, without procedures or weapons employment.
 - 動畫產生器新增 `relative` 相對軌跡（雙機相對運動），模型縮放改以全段最近距離為上限。
@@ -58,8 +65,8 @@ All notable changes to this project are documented here (Keep a Changelog, Seman
 
 ### 已知限制 Known limitations
 
-- 全部 100 個條目皆為 **AI 協作草稿**（`draft`），尚未經人工審核，不會出現在正式網站。
-  All 100 entries are **AI-assisted drafts** that have not been reviewed by a person and are excluded from production.
+- 全部 116 個條目皆為 **AI 協作草稿**（`draft`），尚未經人工審核，不會出現在正式網站。
+  All 116 entries are **AI-assisted drafts** that have not been reviewed by a person and are excluded from production.
 - 參考資料尚不完整：23 個條目尚無任何來源，其餘多為一般手冊或專書，引用的版本、頁次與主張都需人工核對。
   References are incomplete: 23 entries have no source yet, and the editions, pages and claims of the others must be checked by people.
 - 尚未進行跨裝置與輔助科技的人工測試。

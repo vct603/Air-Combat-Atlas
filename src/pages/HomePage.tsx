@@ -1,4 +1,4 @@
-import { useId, useMemo } from 'react'
+import { Fragment, useId, useMemo } from 'react'
 import { useTranslation } from 'react-i18next'
 import { useSearchParams } from 'react-router'
 import { Icon } from '../components/Icon.tsx'
@@ -12,6 +12,7 @@ import { CONTENT } from '../lib/content.ts'
 import { pick } from '../lib/localize.ts'
 import { primaryName } from '../lib/names.ts'
 import { useHoverPreviewEnabled } from '../stores/preferences.ts'
+import type { Locale } from '../schema/common.ts'
 import type { Entry } from '../schema/entry.ts'
 
 const searchIndex = createSearchIndex(CONTENT.entries)
@@ -65,6 +66,7 @@ export default function HomePage() {
   }
   const toggle = (key: 'era' | 'cat', list: string[], value: string) => update(key, toggleValue(list, value).join(','))
   const hasFilters = Boolean(query || eras.length || categories.length)
+  const featuredCategory = CONTENT.taxonomy.categories.find((c) => c.id === SITE.featuredCategory)
 
   return (
     <div className="mx-auto max-w-7xl px-4 py-6">
@@ -92,7 +94,12 @@ export default function HomePage() {
           />
           <FilterGroup
             label={t('catalog.categories')}
-            options={CONTENT.taxonomy.categories.map((c) => ({ id: c.id, label: pick(c.label, lang), title: pick(c.description, lang) }))}
+            options={CONTENT.taxonomy.categories.map((c) => ({
+              id: c.id,
+              label: pick(c.label, lang),
+              title: pick(c.description, lang),
+              group: c.id === SITE.featuredCategory ? undefined : t('catalog.backgroundGroup'),
+            }))}
             selected={categories}
             onToggle={(id) => toggle('cat', categories, id)}
           />
@@ -115,14 +122,54 @@ export default function HomePage() {
         <EmptyState title={t('catalog.noResults')}>
           <p>{t('catalog.noResultsHint')}</p>
         </EmptyState>
+      ) : hasFilters ? (
+        <CardGrid entries={results} lang={lang} hoverPreview={hoverPreview} />
       ) : (
-        <ul className="mt-5 grid grid-cols-2 gap-3 sm:gap-4 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 2xl:grid-cols-6">
-          {results.map((entry) => (
-            <EntryCard key={entry.id} entry={entry} lang={lang} hoverPreview={hoverPreview} />
-          ))}
-        </ul>
+        <>
+          <CatalogSection
+            title={featuredCategory ? pick(featuredCategory.label, lang) : ''}
+            intro={featuredCategory ? pick(featuredCategory.description, lang) : ''}
+            entries={results.filter(isFeatured)}
+            lang={lang}
+            hoverPreview={hoverPreview}
+          />
+          <CatalogSection
+            title={t('catalog.backgroundHeading')}
+            intro={t('catalog.backgroundIntro')}
+            entries={results.filter((e) => !isFeatured(e))}
+            lang={lang}
+            hoverPreview={hoverPreview}
+          />
+        </>
       )}
     </div>
+  )
+}
+
+const isFeatured = (entry: Entry) => entry.categories.includes(SITE.featuredCategory)
+
+function CardGrid({ entries, lang, hoverPreview }: { entries: Entry[]; lang: Locale; hoverPreview: boolean }) {
+  return (
+    <ul className="mt-4 grid grid-cols-2 gap-3 sm:gap-4 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 2xl:grid-cols-6">
+      {entries.map((entry) => (
+        <EntryCard key={entry.id} entry={entry} lang={lang} hoverPreview={hoverPreview} />
+      ))}
+    </ul>
+  )
+}
+
+/** One catalogue section: the site's focus (air combat) or the background material. */
+function CatalogSection({ title, intro, entries, lang, hoverPreview }: { title: string; intro: string; entries: Entry[]; lang: Locale; hoverPreview: boolean }) {
+  const id = useId()
+  if (!entries.length) return null
+  return (
+    <section aria-labelledby={id} className="mt-8 first-of-type:mt-6">
+      <h2 id={id} className="text-lg font-semibold tracking-tight">
+        {title} <span className="text-sm font-normal text-muted">({entries.length})</span>
+      </h2>
+      {intro ? <p className="mt-0.5 max-w-3xl text-sm text-muted">{intro}</p> : null}
+      <CardGrid entries={entries} lang={lang} hoverPreview={hoverPreview} />
+    </section>
   )
 }
 
@@ -133,7 +180,7 @@ function FilterGroup({
   onToggle,
 }: {
   label: string
-  options: { id: string; label: string; title: string }[]
+  options: { id: string; label: string; title: string; group?: string }[]
   selected: string[]
   onToggle: (id: string) => void
 }) {
@@ -143,7 +190,13 @@ function FilterGroup({
       <span id={id} className="w-full text-xs font-medium text-muted sm:mr-1 sm:w-12">
         {label}
       </span>
-      {options.map((option) => (
+      {options.map((option, i) => (
+        <Fragment key={option.id}>
+          {option.group && option.group !== options[i - 1]?.group ? (
+            <span className="ml-2 text-xs text-muted" aria-hidden="true">
+              {option.group}:
+            </span>
+          ) : null}
           <button
             key={option.id}
             type="button"
@@ -154,6 +207,7 @@ function FilterGroup({
           >
             {option.label}
           </button>
+        </Fragment>
       ))}
     </div>
   )

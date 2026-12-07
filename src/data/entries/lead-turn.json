@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "id": "lead-turn",
+  "slug": "lead-turn",
+  "name": {
+    "zh-TW": "提前轉彎",
+    "en": "Lead turn"
+  },
+  "aliases": [
+    "lead turn",
+    "前置轉彎",
+    "交會前轉彎",
+    "merge",
+    "交會"
+  ],
+  "eras": [
+    "cold-war",
+    "modern"
+  ],
+  "categories": [
+    "air-combat"
+  ],
+  "tags": [
+    "基本空戰機動",
+    "BFM",
+    "交會",
+    "merge"
+  ],
+  "description": {
+    "zh-TW": "提前轉彎是兩機迎面接近時，其中一方在交會（擦身而過）之前就開始轉彎，朝對方航跡的後方切入。這樣可以在交會的瞬間就取得角度上的優勢。",
+    "en": "A lead turn is made when two aircraft approach head-on: one starts turning before the merge — the moment they pass — cutting towards the other's tail. It gains an angular advantage from the moment of the pass."
+  },
+  "history": {
+    "zh-TW": "「交會」（merge）是空戰中雙方擦身而過的時刻，交會前後的轉彎選擇是基本空戰機動訓練的重要主題。需以可靠來源核對用語沿革。",
+    "en": "The merge — the moment the two aircraft pass each other — is a central topic of basic fighter maneuver training, together with the choice of how to turn around it. The history of the terminology needs checking against sources."
+  },
+  "principles": {
+    "zh-TW": "轉彎需要時間與空間：若在交會後才轉彎，雙方要從相反方向各自轉回來；提前轉彎則利用雙方之間的橫向距離，讓轉彎的一部分在交會前完成。橫向距離太小時提前轉彎可能來不及，太大時則可能被對方利用。\n\n示意動畫僅描繪各機的相對運動概念，不代表任何具體速度、距離或性能。",
+    "en": "Turning takes time and space: turning only after the pass leaves both aircraft starting from opposite directions, whereas a lead turn uses the lateral distance between them so part of the turn is done before the pass. With too little lateral distance there may be no room; with too much, the other aircraft may exploit it.\n\nThe animation only illustrates the relative motion of the aircraft; it does not represent any specific speeds, ranges or performance."
+  },
+  "thumbnail": {
+    "src": "thumbnails/lead-turn.webp",
+    "alt": {
+      "zh-TW": "提前轉彎的 3D 示意圖：兩機迎面接近，其中一架在交會前開始轉彎。",
+      "en": "3D illustration of a lead turn: two aircraft approach head-on and one starts turning before the pass."
+    }
+  },
+  "animation": {
+    "id": "lead-turn",
+    "thumbnailTime": 7.0
+  },
+  "aircraft": [
+    "generic-jet"
+  ],
+  "annotations": [
+    {
+      "id": "approach",
+      "start": 0.2,
+      "end": 3.9,
+      "text": {
+        "zh-TW": "雙方迎面接近，保有橫向距離",
+        "en": "Head-on approach with some lateral distance"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "attacker"
+      }
+    },
+    {
+      "id": "lead",
+      "start": 4.0,
+      "end": 6.6,
+      "text": {
+        "zh-TW": "交會前就開始轉彎",
+        "en": "The turn starts before the pass"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "attacker"
+      }
+    },
+    {
+      "id": "advantage",
+      "start": 6.7,
+      "end": 13.5,
+      "text": {
+        "zh-TW": "交會後已取得角度優勢",
+        "en": "After the pass, the angular advantage is already gained"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "attacker"
+      }
+    }
+  ],
+  "related": [
+    "one-circle-two-circle-fights",
+    "pursuit-curves",
+    "break-turn"
+  ],
+  "glossaryTerms": [
+    "turn-rate-and-radius",
+    "bank-angle"
+  ],
+  "references": [
+    {
+      "id": "shaw-1985",
+      "author": "Robert L. Shaw",
+      "title": "Fighter Combat: Tactics and Maneuvering",
+      "year": 1985,
+      "publication": "Naval Institute Press",
+      "claim": "說明交會與提前轉彎（僅引用其概念描述） / Describes the merge and the lead turn (cited for the concept only)"
+    }
+  ],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "animation",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "scripts/animation-recipes/lead-turn.json"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Rendered by scripts/generate-thumbnails.ts"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 空戰機動：以百科層次描述幾何與能量概念，不提供操作程序、武器運用或參數；需兩位審核者確認。 年代分類為暫定，需內容審核者確認。"
+}

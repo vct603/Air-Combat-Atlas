@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "id": "drag",
+  "slug": "drag",
+  "name": {
+    "zh-TW": "拖引",
+    "en": "Drag"
+  },
+  "aliases": [
+    "drag",
+    "誘拖",
+    "拖引戰術",
+    "drag and bag"
+  ],
+  "eras": [
+    "cold-war",
+    "modern"
+  ],
+  "categories": [
+    "air-combat",
+    "formation"
+  ],
+  "tags": [
+    "雙機戰術",
+    "two-ship",
+    "互相掩護",
+    "mutual support"
+  ],
+  "description": {
+    "zh-TW": "拖引是雙機互相掩護的另一個基本概念：被對手追趕的友機保持直飛或平緩轉彎，把對手「拖」在身後，讓另一架友機有時間轉入對手的後方。它與夾擊相近，差別在於前方友機刻意維持可預期的航跡。",
+    "en": "The drag is another basic mutual-support concept: the friendly aircraft being chased keeps flying straight or turning gently, \"dragging\" the opponent behind it so the other friendly has time to turn in behind the opponent. It is close to the sandwich, the difference being that the friendly in front deliberately holds a predictable path."
+  },
+  "history": {
+    "zh-TW": "",
+    "en": ""
+  },
+  "principles": {
+    "zh-TW": "前方友機維持可預期的航跡，讓後方友機能準確判斷轉入的時機與位置；對手若專注於追趕，就不易察覺來自側面的友機。本條目只介紹概念，不提供戰術指引。\n\n示意動畫僅描繪各機的相對運動概念，不代表任何具體速度、距離或性能。",
+    "en": "By holding a predictable path, the friendly in front lets its partner judge exactly when and where to turn in; an opponent focused on the chase is less likely to notice the aircraft coming from the side. This entry presents only the concept, not tactical guidance.\n\nThe animation only illustrates the relative motion of the aircraft; it does not represent any specific speeds, ranges or performance."
+  },
+  "thumbnail": {
+    "src": "thumbnails/drag.webp",
+    "alt": {
+      "zh-TW": "拖引的 3D 示意圖：友機 1 直飛並把對手拖在身後，友機 2 從側面轉入對手後方。",
+      "en": "3D illustration of a drag: Friendly 1 flies straight with the bandit behind while Friendly 2 turns in behind the bandit from the side."
+    }
+  },
+  "animation": {
+    "id": "drag",
+    "thumbnailTime": 9.0
+  },
+  "aircraft": [
+    "generic-jet"
+  ],
+  "annotations": [
+    {
+      "id": "drag",
+      "start": 0.2,
+      "end": 4.0,
+      "text": {
+        "zh-TW": "友機 1 直飛，把對手拖在身後",
+        "en": "Friendly 1 flies straight, dragging the bandit"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "lead"
+      }
+    },
+    {
+      "id": "turn-in",
+      "start": 4.2,
+      "end": 10.5,
+      "text": {
+        "zh-TW": "友機 2 從側面轉入",
+        "en": "Friendly 2 turns in from the side"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "wingman"
+      }
+    },
+    {
+      "id": "behind",
+      "start": 10.7,
+      "end": 13.8,
+      "text": {
+        "zh-TW": "友機 2 位於對手後方",
+        "en": "Friendly 2 is behind the bandit"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "wingman"
+      }
+    }
+  ],
+  "related": [
+    "sandwich",
+    "loose-deuce",
+    "thach-weave"
+  ],
+  "glossaryTerms": [],
+  "references": [
+    {
+      "id": "shaw-1985",
+      "author": "Robert L. Shaw",
+      "title": "Fighter Combat: Tactics and Maneuvering",
+      "year": 1985,
+      "publication": "Naval Institute Press",
+      "claim": "在多機戰術的討論中說明拖引（僅引用其概念描述） / Describes the drag in its discussion of multi-aircraft tactics (cited for the concept only)"
+    }
+  ],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "animation",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "scripts/animation-recipes/drag.json"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Rendered by scripts/generate-thumbnails.ts"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 空戰機動：以百科層次描述幾何與能量概念，不提供操作程序、武器運用或參數；需兩位審核者確認。 年代分類為暫定，需內容審核者確認。"
+}

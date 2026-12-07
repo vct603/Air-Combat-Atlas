@@ -1,0 +1,31 @@
+{
+  "id": "extension",
+  "groundClearance": 30,
+  "tracks": [
+    {
+      "id": "extender",
+      "label": {"zh-TW": "脫離機", "en": "Extending aircraft"},
+      "start": {"position": [0, 0, 0]},
+      "segments": [
+        { "duration": 1, "speed": 22 },
+        { "duration": 1, "roll": 60, "ease": "smooth" },
+        { "duration": 4, "turn": 96 },
+        { "duration": 0.8, "roll": -60, "ease": "smooth" },
+        { "duration": 1.0, "pitch": -6, "ease": "smooth", "speedTo": 28 },
+        { "duration": 5, "speedTo": 40 },
+        { "duration": 1.0, "pitch": 6, "ease": "smooth" },
+        { "duration": 1.2 }
+      ]
+    },
+    {
+      "id": "opponent",
+      "label": {"zh-TW": "對手", "en": "Opponent"},
+      "start": {"position": [0, 0, 33]},
+      "segments": [
+        { "duration": 2.5, "speed": 22 },
+        { "duration": 1, "roll": 60, "ease": "smooth" },
+        { "duration": 11.5, "turn": 276 }
+      ]
+    }
+  ]
+}

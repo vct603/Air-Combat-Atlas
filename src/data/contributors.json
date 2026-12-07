@@ -1,4 +1,10 @@
 {
   "schemaVersion": 1,
-  "contributors": []
+  "contributors": [
+    {
+      "name": "Vector",
+      "github": "vct603",
+      "roles": ["founder", "maintainer"]
+    }
+  ]
 }

@@ -1,6 +1,6 @@
 {
   "site": {
-    "tagline": "An interactive encyclopedia of flight maneuvers"
+    "tagline": "An interactive encyclopedia of air combat maneuvers"
   },
   "nav": {
     "home": "Atlas",
@@ -31,9 +31,9 @@
     "preview": "Preview build: includes unreviewed draft content. Text and sources may contain errors — do not cite."
   },
   "catalog": {
-    "title": "Flight maneuver atlas",
+    "title": "Air combat maneuver atlas",
     "searchLabel": "Search maneuvers, names, aliases or abbreviations",
-    "searchPlaceholder": "Search: loop, Immelmann, 筋斗…",
+    "searchPlaceholder": "Search: high yo-yo, Immelmann, scissors, loop…",
     "eras": "Era",
     "categories": "Category",
     "filters": "Filters",
@@ -44,7 +44,10 @@
     "noResultsHint": "Try other keywords or clear the filters.",
     "emptyPublished": "No entries have been published yet",
     "emptyPublishedHint": "Entries appear on the public site once their sources and licences have passed human review.",
-    "staticAlt": " (static illustration)"
+    "staticAlt": " (static illustration)",
+    "backgroundHeading": "Background",
+    "backgroundIntro": "Aerobatics, basic flying and aviation knowledge, kept as background for understanding air combat maneuvers.",
+    "backgroundGroup": "Background"
   },
   "status": {
     "draft": "Draft",
@@ -86,7 +89,8 @@
     "fallbackLanguage": "(Not yet available in this language; showing {{lang}})",
     "showMore": "Show more",
     "eras": "Era",
-    "categories": "Category"
+    "categories": "Category",
+    "backgroundLabel": "Background"
   },
   "lang": {
     "zh-TW": "Chinese",

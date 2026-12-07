@@ -1,0 +1,40 @@
+{
+  "id": "drag",
+  "groundClearance": 30,
+  "tracks": [
+    {
+      "id": "lead",
+      "label": {"zh-TW": "友機 1", "en": "Friendly 1"},
+      "start": {"position": [0, 0, 0]},
+      "segments": [
+        { "duration": 14, "speed": 24 }
+      ]
+    },
+    {
+      "id": "bandit",
+      "label": {"zh-TW": "對手", "en": "Bandit"},
+      "relative": {
+        "to": "lead",
+        "offsets": [
+          [0, 0, 0, 56],
+          [14, 0, 0, 42]
+        ]
+      }
+    },
+    {
+      "id": "wingman",
+      "label": {"zh-TW": "友機 2", "en": "Friendly 2"},
+      "relative": {
+        "to": "lead",
+        "offsets": [
+          [0, 90, 0, -10],
+          [3, 86, 0, 6],
+          [6, 66, 0, 42],
+          [9, 32, 0, 82],
+          [11.5, 9, 0, 96],
+          [14, 1, 0, 98]
+        ]
+      }
+    }
+  ]
+}
