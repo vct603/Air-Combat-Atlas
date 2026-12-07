@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "defensive-spiral",
+  "slug": "defensive-spiral",
+  "name": {
+    "zh-TW": "防禦螺旋",
+    "en": "Defensive spiral"
+  },
+  "aliases": [
+    "defensive spiral",
+    "螺旋防禦",
+    "下降螺旋纏鬥"
+  ],
+  "eras": [
+    "cold-war",
+    "modern"
+  ],
+  "categories": [
+    "air-combat"
+  ],
+  "tags": [
+    "基本空戰機動",
+    "BFM",
+    "防禦",
+    "defensive"
+  ],
+  "description": {
+    "zh-TW": "防禦螺旋是防禦機在對手緊跟在後方時，以大坡度、機頭朝下的螺旋高速下降，進攻機跟隨在後的纏鬥型態。雙方都以高度換取速度與轉彎能力，直到其中一方取得優勢或高度不足而必須改出。",
+    "en": "The defensive spiral is a dogfight pattern in which a defender with an attacker close behind enters a steep, nose-low spiral at high speed, with the attacker following. Both trade height for speed and turning ability until one gains the advantage or they run out of height and must recover."
+  },
+  "history": {
+    "zh-TW": "",
+    "en": ""
+  },
+  "principles": {
+    "zh-TW": "下降螺旋中重力持續提供能量，使雙方都能維持高負載的轉彎。由於高度不斷減少，地面是最大的危險；在高速下改出也需要很大的空間。這個型態常被用來說明高度作為「能量儲備」的意義。\n\n示意動畫僅描繪兩機的相對運動概念，不代表任何具體速度、距離或性能。",
+    "en": "In a descending spiral gravity keeps supplying energy, allowing both aircraft to sustain high-load turns. Because height is constantly being lost, the ground is the greatest danger, and recovering from high speed takes a lot of room. The pattern is often used to explain altitude as an \"energy reserve\".\n\nThe animation only illustrates the relative motion of the two aircraft; it does not represent any specific speeds, ranges or performance."
+  },
+  "thumbnail": {
+    "src": "thumbnails/defensive-spiral.webp",
+    "alt": {
+      "zh-TW": "防禦螺旋的 3D 示意圖：兩架飛機以大坡度、機頭朝下的螺旋一前一後高速下降。",
+      "en": "3D illustration of a defensive spiral: two aircraft spiral down steeply, nose low, one behind the other."
+    }
+  },
+  "animation": {
+    "id": "defensive-spiral",
+    "thumbnailTime": 7.0
+  },
+  "aircraft": [
+    "generic-jet"
+  ],
+  "annotations": [
+    {
+      "id": "enter",
+      "start": 1.6,
+      "end": 2.8,
+      "text": {
+        "zh-TW": "防禦機以大坡度、機頭朝下進入螺旋",
+        "en": "The defender rolls into a steep, nose-low spiral"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "defender"
+      }
+    },
+    {
+      "id": "spiral",
+      "start": 3.0,
+      "end": 10.8,
+      "text": {
+        "zh-TW": "雙方高速盤旋下降，速度與負載持續增加",
+        "en": "Both spiral down with rising speed and load"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "attacker"
+      }
+    },
+    {
+      "id": "pull-out",
+      "start": 11.0,
+      "end": 15.8,
+      "text": {
+        "zh-TW": "高度耗盡前改平並拉起",
+        "en": "Level off and pull out before running out of height"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "defender"
+      }
+    }
+  ],
+  "related": [
+    "spiral-dive",
+    "break-turn",
+    "steep-spiral"
+  ],
+  "glossaryTerms": [
+    "load-factor",
+    "bank-angle",
+    "airspeed"
+  ],
+  "references": [
+    {
+      "id": "shaw-1985",
+      "author": "Robert L. Shaw",
+      "title": "Fighter Combat: Tactics and Maneuvering",
+      "year": 1985,
+      "publication": "Naval Institute Press",
+      "claim": "說明防禦螺旋的概念（僅引用其概念描述） / Describes the defensive spiral (cited for the concept only)"
+    }
+  ],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "animation",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "scripts/animation-recipes/defensive-spiral.json"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Rendered by scripts/generate-thumbnails.ts"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 空戰機動：以百科層次描述幾何與能量概念，不提供操作程序、武器運用或參數；需兩位審核者確認。 年代分類為暫定，需內容審核者確認。"
+}

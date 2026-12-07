@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "pursuit-curves",
+  "slug": "pursuit-curves",
+  "name": {
+    "zh-TW": "追擊曲線（前置、純、延遲）",
+    "en": "Pursuit curves (lead, pure, lag)"
+  },
+  "aliases": [
+    "lead pursuit",
+    "pure pursuit",
+    "lag pursuit",
+    "前置追擊",
+    "純追擊",
+    "延遲追擊",
+    "追逐曲線"
+  ],
+  "eras": [
+    "ww2",
+    "cold-war",
+    "modern"
+  ],
+  "categories": [
+    "air-combat"
+  ],
+  "tags": [
+    "基本空戰機動",
+    "BFM",
+    "幾何",
+    "geometry"
+  ],
+  "description": {
+    "zh-TW": "追擊曲線描述追擊者機頭指向與目標之間的關係：機頭指在目標前方稱為前置追擊，正對目標稱為純追擊，指在目標後方稱為延遲追擊。三者決定了接近速度與相對位置如何變化，是理解空戰機動的基本幾何概念。",
+    "en": "Pursuit curves describe where a pursuer points its nose relative to the target: ahead of it (lead pursuit), directly at it (pure pursuit) or behind it (lag pursuit). The three determine how closure and relative position change, and they are basic geometric concepts for understanding air combat maneuvering."
+  },
+  "history": {
+    "zh-TW": "追擊曲線在數學上早有研究（例如「狗追兔」問題），在空戰訓練中則用來說明不同指向對接近率的影響。具體的訓練用語沿革需以來源核對。",
+    "en": "Pursuit curves have long been studied mathematically (for example the \"dog chasing a rabbit\" problem); in air combat training they are used to explain how different pointing affects closure. The history of the training terminology needs checking against sources."
+  },
+  "principles": {
+    "zh-TW": "前置追擊讓追擊者的航跡切向目標前方，接近最快；純追擊會讓追擊者逐漸落到目標轉彎的外側；延遲追擊則減緩接近、讓追擊者保持在目標後方。高 Yo-Yo、低 Yo-Yo 與延遲位移滾轉，都可以理解為在這三種狀態之間轉換的方法。本條目只說明幾何概念。",
+    "en": "Lead pursuit cuts the pursuer's path across ahead of the target and closes fastest; pure pursuit tends to drift the pursuer to the outside of the target's turn; lag pursuit slows closure and keeps the pursuer behind. The high yo-yo, low yo-yo and lag displacement roll can be understood as ways of moving between these states. This entry explains only the geometry."
+  },
+  "thumbnail": {
+    "src": "thumbnails/pursuit-curves.svg",
+    "alt": {
+      "zh-TW": "追擊曲線的靜態圖解：目標沿弧線飛行，三架追擊機分別指向目標前方、目標本身與目標後方。",
+      "en": "Static illustration of pursuit curves: a target flying along an arc, with three pursuers pointing ahead of it, at it and behind it."
+    }
+  },
+  "animation": null,
+  "aircraft": [],
+  "annotations": [],
+  "related": [
+    "high-yo-yo",
+    "low-yo-yo",
+    "lag-displacement-roll",
+    "one-circle-two-circle-fights"
+  ],
+  "glossaryTerms": [
+    "turn-rate-and-radius"
+  ],
+  "references": [
+    {
+      "id": "shaw-1985",
+      "author": "Robert L. Shaw",
+      "title": "Fighter Combat: Tactics and Maneuvering",
+      "year": 1985,
+      "publication": "Naval Institute Press",
+      "claim": "說明前置、純與延遲追擊的幾何（僅引用其概念描述） / Explains the geometry of lead, pure and lag pursuit (cited for the concept only)"
+    }
+  ],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Original SVG illustration"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 空戰機動：以百科層次描述幾何與能量概念，不提供操作程序、武器運用或參數；需兩位審核者確認。 年代分類為暫定，需內容審核者確認。"
+}

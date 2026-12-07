@@ -51,3 +51,26 @@ describe('validate-content script', () => {
     expect(output).not.toMatch(/out of date/i)
   })
 })
+
+describe('relative animation tracks', () => {
+  it('hold the requested offset from the reference track and face along their path', async () => {
+    const { buildAnimation } = await import('../../scripts/lib/kinematics.ts')
+    const { Quaternion, Vector3 } = await import('three')
+    const data = buildAnimation({
+      id: 'relative-test',
+      tracks: [
+        { id: 'wing', relative: { to: 'lead', offsets: [[0, 10, 0, 20], [4, 10, 0, 20]] } },
+        { id: 'lead', segments: [{ duration: 4, speed: 20 }] },
+      ],
+    })
+    const [wing, lead] = data.tracks
+    for (const i of [0, 60, 120]) {
+      const w = wing!.keyframes[i]!
+      const l = lead!.keyframes[i]!
+      expect(w[1] - l[1]).toBeCloseTo(10, 1) // 10 units to the right (+X while heading -Z)
+      expect(w[3] - l[3]).toBeCloseTo(20, 1) // 20 units behind (+Z)
+      const forward = new Vector3(0, 0, -1).applyQuaternion(new Quaternion(w[4], w[5], w[6], w[7]))
+      expect(forward.z).toBeCloseTo(-1, 2)
+    }
+  })
+})

@@ -23,6 +23,14 @@ describe('HomePage', () => {
     expect(screen.getByRole('link', { name: /Loop/ })).toHaveProperty('href', expect.stringContaining('/maneuver/loop'))
   })
 
+  it('lists the featured air-combat entries first', () => {
+    renderAt('/')
+    const featured = CONTENT.entries.filter((e) => e.categories.includes('air-combat')).length
+    const hrefs = screen.getAllByRole('link').map((a) => a.getAttribute('href') ?? '')
+    const firstSlugs = hrefs.slice(0, featured).map((h) => h.replace('/maneuver/', ''))
+    for (const slug of firstSlugs) expect(CONTENT.entries.find((e) => e.slug === slug)?.categories).toContain('air-combat')
+  })
+
   it('filters by search query and keeps it in the URL', async () => {
     const router = renderAt('/')
     const input = screen.getByRole('searchbox')

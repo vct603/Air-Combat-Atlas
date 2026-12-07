@@ -1,0 +1,54 @@
+{
+  "id": "flat-scissors",
+  "groundClearance": 30,
+  "tracks": [
+    {
+      "id": "attacker",
+      "label": {"zh-TW": "進攻機", "en": "Attacker"},
+      "start": {"position": [-32, 0, 6]},
+      "segments": [
+        { "duration": 1.0, "speed": 22 },
+        { "duration": 0.5, "roll": 70, "ease": "smooth", "speedTo": 22 },
+        { "duration": 1.0, "turn": 60 },
+        { "duration": 0.5, "roll": -70, "ease": "smooth" },
+        { "duration": 0.5, "roll": -70, "ease": "smooth", "speedTo": 20 },
+        { "duration": 2.0, "turn": -120 },
+        { "duration": 0.5, "roll": 70, "ease": "smooth" },
+        { "duration": 0.5, "roll": 70, "ease": "smooth", "speedTo": 18 },
+        { "duration": 2.0, "turn": 120 },
+        { "duration": 0.5, "roll": -70, "ease": "smooth" },
+        { "duration": 0.5, "roll": -70, "ease": "smooth", "speedTo": 16 },
+        { "duration": 2.0, "turn": -120 },
+        { "duration": 0.5, "roll": 70, "ease": "smooth" },
+        { "duration": 0.5, "roll": 70, "ease": "smooth", "speedTo": 14 },
+        { "duration": 1.0, "turn": 60 },
+        { "duration": 0.5, "roll": -70, "ease": "smooth" },
+        { "duration": 1.5 }
+      ]
+    },
+    {
+      "id": "defender",
+      "label": {"zh-TW": "防禦機", "en": "Defender"},
+      "start": {"position": [32, 16, 0]},
+      "segments": [
+        { "duration": 1.3, "speed": 22 },
+        { "duration": 0.5, "roll": -70, "ease": "smooth", "speedTo": 22 },
+        { "duration": 1.0, "turn": -60 },
+        { "duration": 0.5, "roll": 70, "ease": "smooth" },
+        { "duration": 0.5, "roll": 70, "ease": "smooth", "speedTo": 20 },
+        { "duration": 2.0, "turn": 120 },
+        { "duration": 0.5, "roll": -70, "ease": "smooth" },
+        { "duration": 0.5, "roll": -70, "ease": "smooth", "speedTo": 18 },
+        { "duration": 2.0, "turn": -120 },
+        { "duration": 0.5, "roll": 70, "ease": "smooth" },
+        { "duration": 0.5, "roll": 70, "ease": "smooth", "speedTo": 16 },
+        { "duration": 2.0, "turn": 120 },
+        { "duration": 0.5, "roll": -70, "ease": "smooth" },
+        { "duration": 0.5, "roll": -70, "ease": "smooth", "speedTo": 14 },
+        { "duration": 1.0, "turn": -60 },
+        { "duration": 0.5, "roll": 70, "ease": "smooth" },
+        { "duration": 1.2 }
+      ]
+    }
+  ]
+}

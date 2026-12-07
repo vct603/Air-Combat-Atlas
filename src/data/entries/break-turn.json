@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "id": "break-turn",
+  "slug": "break-turn",
+  "name": {
+    "zh-TW": "急轉脫離",
+    "en": "Break turn"
+  },
+  "aliases": [
+    "break",
+    "defensive break",
+    "急轉",
+    "破轉"
+  ],
+  "eras": [
+    "ww2",
+    "cold-war",
+    "modern"
+  ],
+  "categories": [
+    "air-combat"
+  ],
+  "tags": [
+    "基本空戰機動",
+    "BFM",
+    "防禦",
+    "defensive"
+  ],
+  "description": {
+    "zh-TW": "急轉脫離（break turn，常簡稱 break）是防禦機發現對手從後方接近時，朝來襲方向做出最大性能的急轉，迅速加大雙方的角度差，使對手難以保持在後方，甚至衝過頭。它是最基本的防禦機動之一。",
+    "en": "The break turn (often simply \"break\") is a maximum-performance turn made by a defender towards an attacker approaching from behind. It rapidly increases the angle between the two aircraft, making it hard for the attacker to stay behind and possibly forcing an overshoot. It is one of the most basic defensive maneuvers."
+  },
+  "history": {
+    "zh-TW": "從第一次世界大戰起，朝威脅方向急轉就是飛行員常見的反應；在僚機互相觀察、呼叫「break」的做法中，這個詞成為無線電上的標準用語之一。需以可靠來源核對。",
+    "en": "Turning hard towards a threat has been a common reaction since the First World War; with wingmen watching each other and calling \"break\", the word became a standard radio call. This needs checking against reliable sources."
+  },
+  "principles": {
+    "zh-TW": "急轉讓防禦機的航向快速改變，從後方接近的對手若要跟上，就必須以更大的轉彎率轉彎；接近速度越快，所需轉彎越急，越容易衝過頭。代價是急轉會大量消耗速度與能量。\n\n示意動畫僅描繪兩機的相對運動概念，不代表任何具體速度、距離或性能。",
+    "en": "A break turn changes the defender's heading quickly; an attacker approaching from behind must turn at a higher rate to follow, and the faster it is closing, the harder it must turn — and the more likely it is to overshoot. The cost is that a break turn bleeds a great deal of speed and energy.\n\nThe animation only illustrates the relative motion of the two aircraft; it does not represent any specific speeds, ranges or performance."
+  },
+  "thumbnail": {
+    "src": "thumbnails/break-turn.webp",
+    "alt": {
+      "zh-TW": "急轉脫離的 3D 示意圖：防禦機朝從後方接近的進攻機方向急轉，進攻機衝過頭。",
+      "en": "3D illustration of a break turn: the defender turns hard towards an attacker closing from behind, and the attacker overshoots."
+    }
+  },
+  "animation": {
+    "id": "break-turn",
+    "thumbnailTime": 6.0
+  },
+  "aircraft": [
+    "generic-jet"
+  ],
+  "annotations": [
+    {
+      "id": "threat",
+      "start": 0.2,
+      "end": 2.6,
+      "text": {
+        "zh-TW": "進攻機從後方高速接近",
+        "en": "The attacker closes fast from behind"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "attacker"
+      }
+    },
+    {
+      "id": "break",
+      "start": 2.7,
+      "end": 5.9,
+      "text": {
+        "zh-TW": "防禦機朝來襲方向急轉，角度差迅速加大",
+        "en": "The defender breaks towards the threat; the angle grows fast"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "defender"
+      }
+    },
+    {
+      "id": "overshoot",
+      "start": 6.0,
+      "end": 9.8,
+      "text": {
+        "zh-TW": "進攻機來不及轉彎而衝過頭",
+        "en": "The attacker cannot turn in time and overshoots"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "attacker"
+      }
+    }
+  ],
+  "related": [
+    "defensive-spiral",
+    "flat-scissors",
+    "thach-weave",
+    "steep-turn"
+  ],
+  "glossaryTerms": [
+    "turn-rate-and-radius",
+    "load-factor",
+    "bank-angle"
+  ],
+  "references": [
+    {
+      "id": "shaw-1985",
+      "author": "Robert L. Shaw",
+      "title": "Fighter Combat: Tactics and Maneuvering",
+      "year": 1985,
+      "publication": "Naval Institute Press",
+      "claim": "說明防禦性急轉的概念（僅引用其概念描述） / Describes the defensive break turn (cited for the concept only)"
+    }
+  ],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "animation",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "scripts/animation-recipes/break-turn.json"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Rendered by scripts/generate-thumbnails.ts"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 空戰機動：以百科層次描述幾何與能量概念，不提供操作程序、武器運用或參數；需兩位審核者確認。 年代分類為暫定，需內容審核者確認。"
+}

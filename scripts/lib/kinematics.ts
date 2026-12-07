@@ -1,4 +1,4 @@
-import { Quaternion, Vector3 } from 'three'
+import { Matrix4, Quaternion, Vector3 } from 'three'
 import type { AnimationData, Keyframe } from '../../src/schema/animation.ts'
 
 /**
@@ -50,7 +50,14 @@ export interface RecipeTrack {
   id: string
   label?: { 'zh-TW': string; en: string }
   start?: { position?: [number, number, number]; heading?: number; pitch?: number; roll?: number }
-  segments: RecipeSegment[]
+  segments?: RecipeSegment[]
+  /**
+   * Alternative to `segments`: the track's position is given relative to another track as
+   * `[time, right, up, behind]` offsets in that track's level heading frame (smoothly
+   * interpolated), and the attitude is derived from the path as coordinated flight. Used for
+   * two-aircraft relative motion, where independently authored paths would drift apart.
+   */
+  relative?: { to: string; offsets: [number, number, number, number][] }
 }
 
 export interface Recipe {
@@ -63,6 +70,8 @@ export interface Recipe {
 }
 
 const SUBSTEPS_PER_FRAME = 8
+/** Gravity used to derive coordinated bank angles for relative tracks (scene units/s²). */
+const COORDINATED_GRAVITY = 6
 const DEG = Math.PI / 180
 const AXIS_X = new Vector3(1, 0, 0)
 const AXIS_Y = new Vector3(0, 1, 0)
@@ -92,16 +101,17 @@ function progress(ease: RecipeSegment['ease'], s: number): number {
 
 /** Integrates one track into dense samples (SUBSTEPS_PER_FRAME per output frame). */
 export function simulateTrack(track: RecipeTrack, fps: number): Sample[] {
+  if (!track.segments?.length) throw new Error(`Track "${track.id}" has no segments`)
   const position = new Vector3(...(track.start?.position ?? [0, 0, 0]))
   const attitude = initialAttitude(track.start)
   const forward = () => new Vector3(0, 0, -1).applyQuaternion(attitude)
   let velocityDir = forward()
-  let speed = track.segments[0]?.speed ?? 30
+  let speed = track.segments?.[0]?.speed ?? 30
   let time = 0
   const samples: Sample[] = [{ t: 0, p: position.clone(), q: attitude.clone() }]
   const step = new Quaternion()
 
-  for (const segment of track.segments) {
+  for (const segment of track.segments ?? []) {
     if (!(segment.duration > 0)) throw new Error(`Track "${track.id}": segment duration must be positive`)
     const startSpeed = segment.speed ?? speed
     const endSpeed = segment.speedTo ?? startSpeed
@@ -148,6 +158,63 @@ export function simulateTrack(track: RecipeTrack, fps: number): Sample[] {
   return samples
 }
 
+/** Catmull-Rom interpolation of [t, x, y, z] keys, clamped at both ends. */
+function interpolateOffset(keys: [number, number, number, number][], t: number): Vector3 {
+  const at = (i: number) => {
+    const k = keys[Math.max(0, Math.min(keys.length - 1, i))]!
+    return new Vector3(k[1], k[2], k[3])
+  }
+  if (t <= keys[0]![0]) return at(0)
+  if (t >= keys[keys.length - 1]![0]) return at(keys.length - 1)
+  let i = 0
+  while (i < keys.length - 2 && keys[i + 1]![0] <= t) i++
+  const u = (t - keys[i]![0]) / (keys[i + 1]![0] - keys[i]![0])
+  const [p0, p1, p2, p3] = [at(i - 1), at(i), at(i + 1), at(i + 2)]
+  const u2 = u * u
+  const u3 = u2 * u
+  return p1
+    .clone()
+    .multiplyScalar(2)
+    .add(p2.clone().sub(p0).multiplyScalar(u))
+    .add(p0.clone().multiplyScalar(2).sub(p1.clone().multiplyScalar(5)).add(p2.clone().multiplyScalar(4)).sub(p3).multiplyScalar(u2))
+    .add(p1.clone().multiplyScalar(3).sub(p0).sub(p2.clone().multiplyScalar(3)).add(p3).multiplyScalar(u3))
+    .multiplyScalar(0.5)
+}
+
+/** Builds a track from offsets relative to a reference track, with coordinated attitude. */
+export function relativeTrack(track: RecipeTrack, reference: Sample[], fps: number): Sample[] {
+  const keys = [...(track.relative?.offsets ?? [])].sort((a, b) => a[0] - b[0])
+  if (keys.length < 2) throw new Error(`Track "${track.id}": relative tracks need at least two offsets`)
+  const up = new Vector3(0, 1, 0)
+  const positions = reference.map((sample) => {
+    const forward = new Vector3(0, 0, -1).applyQuaternion(sample.q).setY(0)
+    if (forward.lengthSq() < 1e-6) forward.set(0, 0, -1)
+    forward.normalize()
+    const right = new Vector3().crossVectors(forward, up)
+    const o = interpolateOffset(keys, sample.t)
+    return sample.p.clone().addScaledVector(right, o.x).addScaledVector(up, o.y).addScaledVector(forward, -o.z)
+  })
+  const k = SUBSTEPS_PER_FRAME
+  const dt = 1 / (fps * SUBSTEPS_PER_FRAME)
+  const n = positions.length
+  let lastQ = new Quaternion()
+  return positions.map((p, i) => {
+    const a = positions[Math.max(0, i - k)]!
+    const b = positions[Math.min(n - 1, i + k)]!
+    const span = (Math.min(n - 1, i + k) - Math.max(0, i - k)) * dt
+    const velocity = b.clone().sub(a).divideScalar(span || dt)
+    const accel = a.clone().add(b).sub(p.clone().multiplyScalar(2)).divideScalar((k * dt) ** 2)
+    if (velocity.lengthSq() < 1e-8) return { t: reference[i]!.t, p, q: lastQ.clone() }
+    const f = velocity.clone().normalize()
+    const lift = accel.sub(f.clone().multiplyScalar(accel.dot(f))).addScaledVector(up, COORDINATED_GRAVITY)
+    const u = lift.sub(f.clone().multiplyScalar(lift.dot(f))).normalize()
+    const r = new Vector3().crossVectors(f, u)
+    const q = new Quaternion().setFromRotationMatrix(new Matrix4().makeBasis(r, u, f.clone().negate()))
+    lastQ = q
+    return { t: reference[i]!.t, p, q }
+  })
+}
+
 function round(value: number, digits: number) {
   const f = 10 ** digits
   return Math.round(value * f) / f || 0
@@ -188,7 +255,13 @@ function resample(samples: Sample[], fps: number, duration: number): Keyframe[] 
 
 export function buildAnimation(recipe: Recipe, recipePath?: string): AnimationData {
   const fps = recipe.fps ?? 30
-  const simulated = recipe.tracks.map((track) => ({ track, samples: simulateTrack(track, fps) }))
+  const bySegments = new Map(recipe.tracks.filter((t) => !t.relative).map((t) => [t.id, simulateTrack(t, fps)]))
+  const simulated = recipe.tracks.map((track) => {
+    if (!track.relative) return { track, samples: bySegments.get(track.id)! }
+    const reference = bySegments.get(track.relative.to)
+    if (!reference) throw new Error(`Track "${track.id}": unknown reference track "${track.relative.to}"`)
+    return { track, samples: relativeTrack(track, reference, fps) }
+  })
   const duration = Math.max(...simulated.map(({ samples }) => samples[samples.length - 1]?.t ?? 0))
 
   if (recipe.groundClearance !== undefined) {

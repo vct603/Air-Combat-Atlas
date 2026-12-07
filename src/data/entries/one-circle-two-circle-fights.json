@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "one-circle-two-circle-fights",
+  "slug": "one-circle-two-circle-fights",
+  "name": {
+    "zh-TW": "單圈與雙圈纏鬥",
+    "en": "One-circle and two-circle fights"
+  },
+  "aliases": [
+    "one-circle fight",
+    "two-circle fight",
+    "單圈纏鬥",
+    "雙圈纏鬥",
+    "nose-to-nose",
+    "nose-to-tail"
+  ],
+  "eras": [
+    "cold-war",
+    "modern"
+  ],
+  "categories": [
+    "air-combat"
+  ],
+  "tags": [
+    "基本空戰機動",
+    "BFM",
+    "幾何",
+    "geometry"
+  ],
+  "description": {
+    "zh-TW": "單圈與雙圈纏鬥描述兩機正面交會後的轉彎型態：若雙方朝相反的旋轉方向轉彎，會在同一個圓上再次迎面相遇，稱為單圈纏鬥；若朝相同的旋轉方向轉彎，則各自畫出一個圓，形成雙圈纏鬥。",
+    "en": "One-circle and two-circle fights describe how two aircraft turn after passing head-on. If they turn in opposite rotational directions they meet nose-to-nose again on a single circle — a one-circle fight; if they turn in the same rotational direction each flies its own circle — a two-circle fight."
+  },
+  "history": {
+    "zh-TW": "",
+    "en": ""
+  },
+  "principles": {
+    "zh-TW": "一般說法是：單圈纏鬥中轉彎半徑較小的一方較有利，雙圈纏鬥中轉彎率較高的一方較有利。這說明了轉彎半徑與轉彎率是兩個不同的性能指標，也與能量機動理論的分析相關。本條目只說明幾何概念。",
+    "en": "The usual explanation is that a smaller turn radius favours an aircraft in a one-circle fight, while a higher turn rate favours it in a two-circle fight. This shows that turn radius and turn rate are different measures of performance, and it ties in with energy–maneuverability analysis. This entry explains only the geometry."
+  },
+  "thumbnail": {
+    "src": "thumbnails/one-circle-two-circle-fights.svg",
+    "alt": {
+      "zh-TW": "單圈與雙圈纏鬥的靜態圖解：左側兩機在同一圓上相向飛行，右側兩機各自沿一個圓飛行。",
+      "en": "Static illustration of one-circle and two-circle fights: on the left two aircraft fly in opposite directions on one circle; on the right each flies its own circle."
+    }
+  },
+  "animation": null,
+  "aircraft": [],
+  "annotations": [],
+  "related": [
+    "pursuit-curves",
+    "energy-maneuverability-theory",
+    "flat-scissors",
+    "low-yo-yo"
+  ],
+  "glossaryTerms": [
+    "turn-rate-and-radius"
+  ],
+  "references": [
+    {
+      "id": "shaw-1985",
+      "author": "Robert L. Shaw",
+      "title": "Fighter Combat: Tactics and Maneuvering",
+      "year": 1985,
+      "publication": "Naval Institute Press",
+      "claim": "說明單圈與雙圈纏鬥的概念（僅引用其概念描述） / Explains one-circle and two-circle fights (cited for the concept only)"
+    }
+  ],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Original SVG illustration"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 空戰機動：以百科層次描述幾何與能量概念，不提供操作程序、武器運用或參數；需兩位審核者確認。 年代分類為暫定，需內容審核者確認。"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "defensive-spiral",
+  "groundClearance": 30,
+  "tracks": [
+    {
+      "id": "attacker",
+      "label": {"zh-TW": "進攻機", "en": "Attacker"},
+      "start": {"position": [0, 0, 33.6]},
+      "segments": [
+        { "duration": 2.9, "speed": 24 },
+        { "duration": 1.4, "toAttitude": { "heading": 30, "pitch": -28, "roll": 75 }, "ease": "smooth" },
+        { "duration": 8, "turn": 600, "speedTo": 32 },
+        { "duration": 1.4, "toAttitude": { "heading": 640, "pitch": -10, "roll": 0 }, "ease": "smooth" },
+        { "duration": 1.4, "pitch": 10, "ease": "smooth" },
+        { "duration": 1.2 }
+      ]
+    },
+    {
+      "id": "defender",
+      "label": {"zh-TW": "防禦機", "en": "Defender"},
+      "start": {"position": [0, 0, 0]},
+      "segments": [
+        { "duration": 1.5, "speed": 24 },
+        { "duration": 1.4, "toAttitude": { "heading": 30, "pitch": -28, "roll": 75 }, "ease": "smooth" },
+        { "duration": 8, "turn": 600, "speedTo": 32 },
+        { "duration": 1.4, "toAttitude": { "heading": 640, "pitch": -10, "roll": 0 }, "ease": "smooth" },
+        { "duration": 1.4, "pitch": 10, "ease": "smooth" },
+        { "duration": 2.5999999999999996 }
+      ]
+    }
+  ]
+}

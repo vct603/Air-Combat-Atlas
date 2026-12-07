@@ -15,6 +15,9 @@ recipe itself.
   nose direction at the segment start), `keep` (the direction the previous segment ended
   with), `blend` (from the previous direction back to the nose) or `world` with a fixed
   `direction: [x, y, z]` (tailslides, spins, crabbed approaches).
+- A track can use `relative: { to, offsets }` instead of `segments`: `[time, right, up, behind]`
+  offsets in the reference track's level heading frame, smoothly interpolated, with the
+  attitude derived from the path as coordinated flight (two-aircraft relative motion).
 - `toAttitude: { heading, pitch, roll }` rotates smoothly to that attitude; it cannot be
   combined with `roll`, `pitch`, `yaw` or `turn` in the same segment.
 - `groundClearance` re-centres the maneuver and lifts its lowest point to that height.

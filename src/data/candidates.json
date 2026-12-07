@@ -67,6 +67,7 @@
         "modern"
       ],
       "categories": [
+        "air-combat",
         "aerobatics"
       ],
       "status": "entry",
@@ -85,6 +86,7 @@
         "modern"
       ],
       "categories": [
+        "air-combat",
         "aerobatics"
       ],
       "status": "entry",
@@ -173,6 +175,7 @@
         "modern"
       ],
       "categories": [
+        "air-combat",
         "aerobatics",
         "modern-concepts"
       ],
@@ -210,6 +213,7 @@
         "ww2"
       ],
       "categories": [
+        "air-combat",
         "formation",
         "ww2-history"
       ],
@@ -692,6 +696,7 @@
         "modern"
       ],
       "categories": [
+        "air-combat",
         "modern-concepts"
       ],
       "status": "entry",
@@ -1560,6 +1565,7 @@
         "ww2"
       ],
       "categories": [
+        "air-combat",
         "ww2-history",
         "formation"
       ],
@@ -1579,6 +1585,7 @@
         "ww2"
       ],
       "categories": [
+        "air-combat",
         "ww2-history",
         "formation"
       ],
@@ -1598,6 +1605,7 @@
         "pre-ww2"
       ],
       "categories": [
+        "air-combat",
         "ww1-history",
         "formation"
       ],
@@ -1617,6 +1625,7 @@
         "ww2"
       ],
       "categories": [
+        "air-combat",
         "ww2-history",
         "formation"
       ],
@@ -1636,6 +1645,7 @@
         "cold-war"
       ],
       "categories": [
+        "air-combat",
         "cold-war-history",
         "formation"
       ],
@@ -1655,6 +1665,7 @@
         "cold-war"
       ],
       "categories": [
+        "air-combat",
         "cold-war-history",
         "formation"
       ],
@@ -1863,6 +1874,180 @@
       "sensitivity": "normal",
       "target": "power-off-180-approach",
       "notes": "Added in batch 2 to fill a gap in basic training maneuvers (FAA Airplane Flying Handbook); reviewers to confirm inclusion."
+    },
+    {
+      "id": "high-yo-yo",
+      "name": {
+        "zh-TW": "高 Yo-Yo",
+        "en": "High yo-yo"
+      },
+      "aliases": [],
+      "eras": [
+        "cold-war",
+        "modern"
+      ],
+      "categories": [
+        "air-combat"
+      ],
+      "status": "entry",
+      "sensitivity": "extra-review",
+      "target": "high-yo-yo",
+      "notes": "Added at the owner's request (focus on air combat maneuvers); encyclopedic description only — see CONTENT_GUIDELINES."
+    },
+    {
+      "id": "low-yo-yo",
+      "name": {
+        "zh-TW": "低 Yo-Yo",
+        "en": "Low yo-yo"
+      },
+      "aliases": [],
+      "eras": [
+        "cold-war",
+        "modern"
+      ],
+      "categories": [
+        "air-combat"
+      ],
+      "status": "entry",
+      "sensitivity": "extra-review",
+      "target": "low-yo-yo",
+      "notes": "Added at the owner's request (focus on air combat maneuvers); encyclopedic description only — see CONTENT_GUIDELINES."
+    },
+    {
+      "id": "lag-displacement-roll",
+      "name": {
+        "zh-TW": "延遲位移滾轉",
+        "en": "Lag displacement roll"
+      },
+      "aliases": [],
+      "eras": [
+        "cold-war",
+        "modern"
+      ],
+      "categories": [
+        "air-combat"
+      ],
+      "status": "entry",
+      "sensitivity": "extra-review",
+      "target": "lag-displacement-roll",
+      "notes": "Added at the owner's request (focus on air combat maneuvers); encyclopedic description only — see CONTENT_GUIDELINES."
+    },
+    {
+      "id": "break-turn",
+      "name": {
+        "zh-TW": "急轉脫離",
+        "en": "Break turn"
+      },
+      "aliases": [],
+      "eras": [
+        "ww2",
+        "cold-war",
+        "modern"
+      ],
+      "categories": [
+        "air-combat"
+      ],
+      "status": "entry",
+      "sensitivity": "extra-review",
+      "target": "break-turn",
+      "notes": "Added at the owner's request (focus on air combat maneuvers); encyclopedic description only — see CONTENT_GUIDELINES."
+    },
+    {
+      "id": "flat-scissors",
+      "name": {
+        "zh-TW": "水平剪刀",
+        "en": "Flat scissors"
+      },
+      "aliases": [],
+      "eras": [
+        "ww2",
+        "cold-war",
+        "modern"
+      ],
+      "categories": [
+        "air-combat"
+      ],
+      "status": "entry",
+      "sensitivity": "extra-review",
+      "target": "flat-scissors",
+      "notes": "Added at the owner's request (focus on air combat maneuvers); encyclopedic description only — see CONTENT_GUIDELINES."
+    },
+    {
+      "id": "rolling-scissors",
+      "name": {
+        "zh-TW": "滾轉剪刀",
+        "en": "Rolling scissors"
+      },
+      "aliases": [],
+      "eras": [
+        "cold-war",
+        "modern"
+      ],
+      "categories": [
+        "air-combat"
+      ],
+      "status": "entry",
+      "sensitivity": "extra-review",
+      "target": "rolling-scissors",
+      "notes": "Added at the owner's request (focus on air combat maneuvers); encyclopedic description only — see CONTENT_GUIDELINES."
+    },
+    {
+      "id": "defensive-spiral",
+      "name": {
+        "zh-TW": "防禦螺旋",
+        "en": "Defensive spiral"
+      },
+      "aliases": [],
+      "eras": [
+        "cold-war",
+        "modern"
+      ],
+      "categories": [
+        "air-combat"
+      ],
+      "status": "entry",
+      "sensitivity": "extra-review",
+      "target": "defensive-spiral",
+      "notes": "Added at the owner's request (focus on air combat maneuvers); encyclopedic description only — see CONTENT_GUIDELINES."
+    },
+    {
+      "id": "pursuit-curves",
+      "name": {
+        "zh-TW": "追擊曲線（前置、純、延遲）",
+        "en": "Pursuit curves (lead, pure, lag)"
+      },
+      "aliases": [],
+      "eras": [
+        "ww2",
+        "cold-war",
+        "modern"
+      ],
+      "categories": [
+        "air-combat"
+      ],
+      "status": "entry",
+      "sensitivity": "extra-review",
+      "target": "pursuit-curves",
+      "notes": "Added at the owner's request (focus on air combat maneuvers); encyclopedic description only — see CONTENT_GUIDELINES."
+    },
+    {
+      "id": "one-circle-two-circle-fights",
+      "name": {
+        "zh-TW": "單圈與雙圈纏鬥",
+        "en": "One-circle and two-circle fights"
+      },
+      "aliases": [],
+      "eras": [
+        "cold-war",
+        "modern"
+      ],
+      "categories": [
+        "air-combat"
+      ],
+      "status": "entry",
+      "sensitivity": "extra-review",
+      "target": "one-circle-two-circle-fights",
+      "notes": "Added at the owner's request (focus on air combat maneuvers); encyclopedic description only — see CONTENT_GUIDELINES."
     }
   ]
 }

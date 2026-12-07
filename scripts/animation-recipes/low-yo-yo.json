@@ -1,0 +1,33 @@
+{
+  "id": "low-yo-yo",
+  "groundClearance": 30,
+  "tracks": [
+    {
+      "id": "attacker",
+      "label": {"zh-TW": "進攻機", "en": "Attacker"},
+      "relative": {
+        "to": "defender",
+        "offsets": [
+          [0, 76.5, 0.0, 44.5],
+          [3, 74.8, 0.0, 45.5],
+          [5, 75.6, -10, 48.9],
+          [7.5, 66.0, -24, 52.5],
+          [10, 42.5, -18, 48.6],
+          [12.5, 24.4, -6, 41.6],
+          [14.5, 16.9, -1, 37.7],
+          [16, 14.5, 0, 36.2]
+        ]
+      }
+    },
+    {
+      "id": "defender",
+      "label": {"zh-TW": "防禦機", "en": "Defender"},
+      "start": {"position": [0, 0, 0]},
+      "segments": [
+        { "duration": 1, "speed": 22 },
+        { "duration": 1, "roll": 60, "ease": "smooth" },
+        { "duration": 14, "turn": 336 }
+      ]
+    }
+  ]
+}

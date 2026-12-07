@@ -22,6 +22,8 @@ export const SITE = {
    * and the other language is shown underneath.
    */
   primaryNameLocale: 'en' as 'en' | 'zh-TW',
+  /** Category listed first in the catalogue when no search or filter is active (the site's focus). */
+  featuredCategory: 'air-combat',
   /** Planning target for the first release; a target, not a verified count. */
   entryTarget: 100,
 } as const

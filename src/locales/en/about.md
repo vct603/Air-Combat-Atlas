@@ -10,7 +10,7 @@ Air Combat Atlas is an open-source, community-maintained visual encyclopedia of 
 
 ### Scope and limits
 
-- The site covers **public aviation history, general principles of flight and non-operational educational content** only. It provides no tactical guidance for real engagements, no weapons employment and no tactical optimisation.
+- The site focuses on **maneuvers used in air combat**, keeping related aviation history and principles of flight as background. Everything is described at encyclopedia level — geometry, principles and history — and the site provides **no** executable combat procedures, weapons employment or tactical optimisation.
 - 3D animations are **pre-defined illustrations**, not flight simulations. They do not represent real flight physics or the performance of any specific aircraft. Switching the display model changes its appearance only.
 - The site does not provide flight training or operating guidance. Learn to fly with material approved by your aviation authority and a qualified instructor.
 - Every entry should list its sources and licences. Disputed historical accounts are presented side by side, and uses in video games or popular culture are clearly separated from real-world practice.

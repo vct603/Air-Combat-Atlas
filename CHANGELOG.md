@@ -37,6 +37,11 @@ All notable changes to this project are documented here (Keep a Changelog, Seman
 
 ### 變更 Changed
 
+- 收錄重點改為空戰機動：新增分類「空戰機動」（首頁優先列出）與 9 個條目草稿——高／低 Yo-Yo、延遲位移滾轉、急轉脫離、水平與滾轉剪刀、防禦螺旋、追擊曲線、單圈與雙圈纏鬥；Immelmann、Split-S、四指隊形、薩奇剪等既有條目一併歸入。內容以百科層次描述，不含操作程序或武器運用。
+  Focus shifts to air combat maneuvers: a new featured category and 9 draft entries (high/low yo-yo, lag displacement roll, break turn, flat and rolling scissors, defensive spiral, pursuit curves, one- and two-circle fights); existing combat-related entries join it. Encyclopedic descriptions only, without procedures or weapons employment.
+- 動畫產生器新增 `relative` 相對軌跡（雙機相對運動），模型縮放改以全段最近距離為上限。
+  The animation generator gains `relative` tracks for two-aircraft relative motion; model scaling now respects the closest approach over the whole clip.
+
 - 條目名稱改以英文原文為主名、中文為副名（不論介面語言），首頁依英文名稱排序。
   Entry names now lead with the English original, with Chinese underneath, in both interface languages; the catalogue sorts by English name.
 

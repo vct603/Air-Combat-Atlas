@@ -1,0 +1,28 @@
+{
+  "id": "rolling-scissors",
+  "groundClearance": 30,
+  "tracks": [
+    {
+      "id": "attacker",
+      "label": {"zh-TW": "進攻機", "en": "Attacker"},
+      "start": {"position": [-14, 0, 14], "heading": -45},
+      "segments": [
+        { "duration": 1, "speed": 24 },
+        { "duration": 6, "roll": 254.558, "pitch": 254.558, "speedTo": 20 },
+        { "duration": 6, "roll": 254.558, "pitch": 254.558, "speedTo": 17 },
+        { "duration": 1.5 }
+      ]
+    },
+    {
+      "id": "defender",
+      "label": {"zh-TW": "防禦機", "en": "Defender"},
+      "start": {"position": [-50.2, 0, -12], "heading": 45},
+      "segments": [
+        { "duration": 1, "speed": 24 },
+        { "duration": 6, "roll": -254.558, "pitch": 254.558, "speedTo": 20 },
+        { "duration": 6, "roll": -254.558, "pitch": 254.558, "speedTo": 17 },
+        { "duration": 1.5 }
+      ]
+    }
+  ]
+}

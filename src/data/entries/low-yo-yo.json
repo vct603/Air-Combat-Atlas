@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "id": "low-yo-yo",
+  "slug": "low-yo-yo",
+  "name": {
+    "zh-TW": "低 Yo-Yo",
+    "en": "Low yo-yo"
+  },
+  "aliases": [
+    "low yo-yo",
+    "低位溜溜球"
+  ],
+  "eras": [
+    "cold-war",
+    "modern"
+  ],
+  "categories": [
+    "air-combat"
+  ],
+  "tags": [
+    "基本空戰機動",
+    "BFM",
+    "進攻",
+    "offensive"
+  ],
+  "description": {
+    "zh-TW": "低 Yo-Yo 是追擊中的進攻機距離太遠、在同一平面上轉彎追不上時，壓低機頭到防禦機的轉彎平面下方，以高度換取速度並切向轉彎內側，再拉回原高度、在較近的距離位於對方後方的機動。",
+    "en": "The low yo-yo is used by an attacker that is too far behind to close while turning in the same plane: it drops its nose below the defender's turn plane, trading height for speed and cutting across the inside of the turn, then pulls back up closer behind the defender."
+  },
+  "history": {
+    "zh-TW": "與高 Yo-Yo 一樣，一般認為在 1950 年代噴射機空戰時期成為常見的訓練概念。需以可靠來源核對。",
+    "en": "Like the high yo-yo, it is generally said to have become a common training concept in the jet air combat of the 1950s. This needs checking against reliable sources."
+  },
+  "principles": {
+    "zh-TW": "壓低機頭讓重力幫助加速，並可在不損失太多能量的情況下加大轉彎角度、切入防禦機的轉彎內側，縮短追擊路徑。代價是損失高度，拉回時也會消耗部分速度。\n\n示意動畫以防禦機為參考描繪相對位置，不代表任何具體速度、距離或性能。",
+    "en": "Lowering the nose lets gravity help accelerate and allows a tighter turn across the inside of the defender's circle, shortening the pursuit path. The cost is height, and pulling back up uses some of the speed gained.\n\nThe animation draws relative positions with the defender as reference; it does not represent any specific speeds, ranges or performance."
+  },
+  "thumbnail": {
+    "src": "thumbnails/low-yo-yo.webp",
+    "alt": {
+      "zh-TW": "低 Yo-Yo 的 3D 示意圖：進攻機壓低到防禦機轉彎平面下方並切入內側，再拉回其後方。",
+      "en": "3D illustration of a low yo-yo: the attacker drops below the defender's turn plane and cuts inside, then pulls back up behind it."
+    }
+  },
+  "animation": {
+    "id": "low-yo-yo",
+    "thumbnailTime": 8.0
+  },
+  "aircraft": [
+    "generic-jet"
+  ],
+  "annotations": [
+    {
+      "id": "too-far",
+      "start": 0.2,
+      "end": 4.4,
+      "text": {
+        "zh-TW": "距離太遠，在同一平面上追不上",
+        "en": "Too far behind to close in the same plane"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "attacker"
+      }
+    },
+    {
+      "id": "dive",
+      "start": 4.6,
+      "end": 10.0,
+      "text": {
+        "zh-TW": "壓低機頭、加大坡度，以高度換速度並切入內側",
+        "en": "Nose low with more bank: height becomes speed, cutting inside"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "attacker"
+      }
+    },
+    {
+      "id": "pull-up",
+      "start": 10.2,
+      "end": 15.8,
+      "text": {
+        "zh-TW": "拉回原高度，在較近距離位於後方",
+        "en": "Pull back up, closer behind the defender"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "attacker"
+      }
+    }
+  ],
+  "related": [
+    "high-yo-yo",
+    "pursuit-curves",
+    "one-circle-two-circle-fights"
+  ],
+  "glossaryTerms": [
+    "turn-rate-and-radius",
+    "airspeed",
+    "bank-angle"
+  ],
+  "references": [
+    {
+      "id": "shaw-1985",
+      "author": "Robert L. Shaw",
+      "title": "Fighter Combat: Tactics and Maneuvering",
+      "year": 1985,
+      "publication": "Naval Institute Press",
+      "claim": "在一對一空戰機動的討論中說明低 Yo-Yo（僅引用其概念描述） / Describes the low yo-yo in its discussion of one-versus-one maneuvering (cited for the concept only)"
+    }
+  ],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "animation",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "scripts/animation-recipes/low-yo-yo.json"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Rendered by scripts/generate-thumbnails.ts"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 空戰機動：以百科層次描述幾何與能量概念，不提供操作程序、武器運用或參數；需兩位審核者確認。 年代分類為暫定，需內容審核者確認。"
+}

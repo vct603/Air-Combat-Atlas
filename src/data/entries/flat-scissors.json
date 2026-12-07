@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "id": "flat-scissors",
+  "slug": "flat-scissors",
+  "name": {
+    "zh-TW": "水平剪刀",
+    "en": "Flat scissors"
+  },
+  "aliases": [
+    "flat scissors",
+    "平面剪刀",
+    "剪刀機動",
+    "scissors"
+  ],
+  "eras": [
+    "ww2",
+    "cold-war",
+    "modern"
+  ],
+  "categories": [
+    "air-combat"
+  ],
+  "tags": [
+    "基本空戰機動",
+    "BFM",
+    "纏鬥",
+    "dogfight"
+  ],
+  "description": {
+    "zh-TW": "水平剪刀是兩架飛機在接近並排的情況下，反覆轉向對方、交叉、再反向轉彎的纏鬥型態。雙方都試圖降低前進速度、落到對方後方，因此航跡在水平面上像剪刀一樣反覆交叉，速度也越來越低。",
+    "en": "The flat scissors is a dogfight pattern in which two aircraft, nearly abreast, repeatedly turn towards each other, cross and reverse. Each tries to slow its forward progress and fall in behind the other, so their paths cross back and forth in a roughly horizontal plane like scissor blades, at ever lower speed."
+  },
+  "history": {
+    "zh-TW": "",
+    "en": ""
+  },
+  "principles": {
+    "zh-TW": "交叉後先轉回來的一方，或前進速度較慢的一方，會逐漸落到對方後方。由於速度持續下降，低速操控性與轉彎率在此類纏鬥中格外重要。這說明了為何「前進速度」而非單純的速度高低決定位置優勢。\n\n示意動畫僅描繪兩機的相對運動概念，不代表任何具體速度、距離或性能。",
+    "en": "The aircraft that reverses first after crossing, or that makes slower forward progress, gradually ends up behind the other. Because speed keeps falling, low-speed handling and turn rate matter greatly in this kind of fight — showing that forward progress, not just speed, decides positional advantage.\n\nThe animation only illustrates the relative motion of the two aircraft; it does not represent any specific speeds, ranges or performance."
+  },
+  "thumbnail": {
+    "src": "thumbnails/flat-scissors.webp",
+    "alt": {
+      "zh-TW": "水平剪刀的 3D 示意圖：兩架飛機反覆轉向對方、交叉並反向轉彎。",
+      "en": "3D illustration of the flat scissors: two aircraft repeatedly turn towards each other, cross and reverse."
+    }
+  },
+  "animation": {
+    "id": "flat-scissors",
+    "thumbnailTime": 5.0
+  },
+  "aircraft": [
+    "generic-jet"
+  ],
+  "annotations": [
+    {
+      "id": "abreast",
+      "start": 0.2,
+      "end": 2.0,
+      "text": {
+        "zh-TW": "兩機接近並排、速度相近",
+        "en": "Nearly abreast at similar speed"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "attacker"
+      }
+    },
+    {
+      "id": "reversals",
+      "start": 2.0,
+      "end": 9.0,
+      "text": {
+        "zh-TW": "反覆轉向對方並交叉，速度逐漸降低",
+        "en": "Repeated reversals and crossings, slowing down"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "attacker"
+      }
+    },
+    {
+      "id": "outcome",
+      "start": 9.0,
+      "end": 12.0,
+      "text": {
+        "zh-TW": "前進較慢、落到對方後方的一方取得位置優勢",
+        "en": "Whoever makes slower progress and ends behind gains the advantage"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "attacker"
+      }
+    }
+  ],
+  "related": [
+    "rolling-scissors",
+    "break-turn",
+    "one-circle-two-circle-fights"
+  ],
+  "glossaryTerms": [
+    "turn-rate-and-radius",
+    "airspeed"
+  ],
+  "references": [
+    {
+      "id": "shaw-1985",
+      "author": "Robert L. Shaw",
+      "title": "Fighter Combat: Tactics and Maneuvering",
+      "year": 1985,
+      "publication": "Naval Institute Press",
+      "claim": "說明水平剪刀的型態與概念（僅引用其概念描述） / Describes the flat scissors (cited for the concept only)"
+    }
+  ],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "animation",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "scripts/animation-recipes/flat-scissors.json"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Rendered by scripts/generate-thumbnails.ts"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 空戰機動：以百科層次描述幾何與能量概念，不提供操作程序、武器運用或參數；需兩位審核者確認。 年代分類為暫定，需內容審核者確認。"
+}

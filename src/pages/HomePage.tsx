@@ -45,9 +45,11 @@ export default function HomePage() {
         .map((id) => byId.get(id))
         .filter((e): e is Entry => e !== undefined && matchesFilters(e, filters))
     }
+    // The featured category (the site's focus) comes first, then everything else; each by name.
+    const featured = (e: Entry) => (e.categories.includes(SITE.featuredCategory) ? 0 : 1)
     return CONTENT.entries
       .filter((e) => matchesFilters(e, filters))
-      .sort((a, b) => collators[SITE.primaryNameLocale].compare(primaryName(a.name), primaryName(b.name)))
+      .sort((a, b) => featured(a) - featured(b) || collators[SITE.primaryNameLocale].compare(primaryName(a.name), primaryName(b.name)))
   }, [query, eraParam, catParam])
 
   const update = (key: 'q' | 'era' | 'cat', value: string) => {

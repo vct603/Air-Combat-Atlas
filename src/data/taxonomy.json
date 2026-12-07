@@ -48,6 +48,17 @@
   ],
   "categories": [
     {
+      "id": "air-combat",
+      "label": {
+        "zh-TW": "空戰機動",
+        "en": "Air combat maneuvers"
+      },
+      "description": {
+        "zh-TW": "近距離空戰中使用的機動，以及相關編隊與戰術的歷史；以百科層次描述其幾何、能量與歷史，不提供操作程序或武器運用。",
+        "en": "Maneuvers used in close air combat and the history of related formations and tactics, described at encyclopedia level (geometry, energy, history) without operating procedures or weapons employment."
+      }
+    },
+    {
       "id": "basic-flight",
       "label": {
         "zh-TW": "基礎飛行",

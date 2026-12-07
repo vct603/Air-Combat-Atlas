@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "id": "lag-displacement-roll",
+  "slug": "lag-displacement-roll",
+  "name": {
+    "zh-TW": "延遲位移滾轉",
+    "en": "Lag displacement roll"
+  },
+  "aliases": [
+    "lag roll",
+    "延遲滾轉",
+    "displacement roll"
+  ],
+  "eras": [
+    "cold-war",
+    "modern"
+  ],
+  "categories": [
+    "air-combat"
+  ],
+  "tags": [
+    "基本空戰機動",
+    "BFM",
+    "進攻",
+    "offensive"
+  ],
+  "description": {
+    "zh-TW": "延遲位移滾轉（常簡稱 lag roll）是進攻機在防禦機轉彎內側、角度過大時，向上朝轉彎外側滾轉，越過防禦機航跡上方，移到其後方偏外側「延遲」位置的機動，用來避免衝過頭。",
+    "en": "The lag displacement roll (often just \"lag roll\") is used by an attacker that is inside the defender's turn with too much angle: it rolls up and over towards the outside of the turn, crossing above the defender's flight path, and settles behind and slightly outside in the \"lag\" position, avoiding an overshoot."
+  },
+  "history": {
+    "zh-TW": "",
+    "en": ""
+  },
+  "principles": {
+    "zh-TW": "滾轉離開防禦機的轉彎平面，可以把原本指向對方前方的多餘角度轉成上下方向的位移，同時讓航跡變長、接近減緩。它與高 Yo-Yo 目的相近，差別在於以滾轉方式越過對方航跡。\n\n示意動畫以防禦機為參考描繪相對位置，不代表任何具體速度、距離或性能。",
+    "en": "Rolling out of the defender's plane turns excess angle — the nose pointing too far ahead — into vertical displacement while lengthening the path and slowing closure. Its aim is similar to the high yo-yo; the difference is that it crosses over the defender's path in a roll.\n\nThe animation draws relative positions with the defender as reference; it does not represent any specific speeds, ranges or performance."
+  },
+  "thumbnail": {
+    "src": "thumbnails/lag-displacement-roll.webp",
+    "alt": {
+      "zh-TW": "延遲位移滾轉的 3D 示意圖：進攻機從轉彎內側向上滾轉越過防禦機航跡，落到其後方偏外側。",
+      "en": "3D illustration of a lag displacement roll: from inside the turn the attacker rolls up over the defender's path and settles behind and outside."
+    }
+  },
+  "animation": {
+    "id": "lag-displacement-roll",
+    "thumbnailTime": 6.5
+  },
+  "aircraft": [
+    "generic-jet"
+  ],
+  "annotations": [
+    {
+      "id": "angle",
+      "start": 0.2,
+      "end": 4.2,
+      "text": {
+        "zh-TW": "位於轉彎內側且角度過大，可能衝過頭",
+        "en": "Inside the turn with too much angle: overshoot risk"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "attacker"
+      }
+    },
+    {
+      "id": "roll",
+      "start": 4.4,
+      "end": 8.6,
+      "text": {
+        "zh-TW": "向上並朝外側滾轉，越過防禦機航跡",
+        "en": "Roll up and over towards the outside"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "attacker"
+      }
+    },
+    {
+      "id": "lag",
+      "start": 8.8,
+      "end": 15.8,
+      "text": {
+        "zh-TW": "回到後方偏外側的延遲位置",
+        "en": "Settle behind and slightly outside: lag position"
+      },
+      "anchor": {
+        "type": "follow",
+        "track": "attacker"
+      }
+    }
+  ],
+  "related": [
+    "high-yo-yo",
+    "pursuit-curves",
+    "barrel-roll"
+  ],
+  "glossaryTerms": [
+    "roll",
+    "turn-rate-and-radius"
+  ],
+  "references": [
+    {
+      "id": "shaw-1985",
+      "author": "Robert L. Shaw",
+      "title": "Fighter Combat: Tactics and Maneuvering",
+      "year": 1985,
+      "publication": "Naval Institute Press",
+      "claim": "說明延遲位移滾轉（僅引用其概念描述） / Describes the lag displacement roll (cited for the concept only)"
+    }
+  ],
+  "licenses": [
+    {
+      "asset": "text",
+      "license": "CC-BY-SA-4.0",
+      "author": "Air Combat Atlas contributors"
+    },
+    {
+      "asset": "animation",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "scripts/animation-recipes/lag-displacement-roll.json"
+    },
+    {
+      "asset": "thumbnail",
+      "license": "CC-BY-4.0",
+      "author": "Air Combat Atlas contributors",
+      "source": "Rendered by scripts/generate-thumbnails.ts"
+    }
+  ],
+  "contributors": [],
+  "status": "draft",
+  "updatedAt": "2026-12-07",
+  "aiAssisted": true,
+  "reviewNotes": "AI 協作草稿：所有文字需由人工對照可靠來源核對、補充來源與署名後，才能送審。 空戰機動：以百科層次描述幾何與能量概念，不提供操作程序、武器運用或參數；需兩位審核者確認。 年代分類為暫定，需內容審核者確認。"
+}

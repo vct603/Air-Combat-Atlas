@@ -58,8 +58,15 @@ const recipeSchema = z.strictObject({
             roll: z.number().optional(),
           })
           .optional(),
-        segments: z.array(segmentSchema).min(1),
-      }),
+        segments: z.array(segmentSchema).min(1).optional(),
+        relative: z
+          .strictObject({
+            to: z.string(),
+            offsets: z.array(z.tuple([z.number().min(0), z.number(), z.number(), z.number()])).min(2),
+          })
+          .optional(),
+      })
+      .refine((t) => Boolean(t.segments) !== Boolean(t.relative), { message: 'a track needs either "segments" or "relative"' }),
     )
     .min(1),
 })

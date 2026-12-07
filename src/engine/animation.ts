@@ -120,21 +120,30 @@ export const MODEL_SCENE_FRACTION = 0.09
 
 /**
  * Display scale for models, arrows and labels. Real aircraft would be invisible next to a
- * several-hundred-metre path, so models are enlarged uniformly — but never so much that
- * formation members would overlap at the start of the clip.
+ * several-hundred-metre path, so models are enlarged uniformly — but never so much that two
+ * aircraft would overlap at their closest approach anywhere in the clip.
  */
 export function displayScale(clip: AnimationClip, modelLength: number): number {
   const size = clip.bounds.getSize(new Vector3())
   let scale = (Math.max(size.x, size.y, size.z) * MODEL_SCENE_FRACTION) / modelLength
   for (let a = 0; a < clip.tracks.length; a++) {
     for (let b = a + 1; b < clip.tracks.length; b++) {
-      const pa = clip.tracks[a]!.positions
-      const pb = clip.tracks[b]!.positions
-      const gap = Math.hypot((pa[0] ?? 0) - (pb[0] ?? 0), (pa[1] ?? 0) - (pb[1] ?? 0), (pa[2] ?? 0) - (pb[2] ?? 0))
-      scale = Math.min(scale, (gap * 0.75) / modelLength)
+      scale = Math.min(scale, (closestApproach(clip.tracks[a]!, clip.tracks[b]!) * 0.75) / modelLength)
     }
   }
   return Math.max(1, scale)
+}
+
+/** Smallest distance between two tracks sampled at shared keyframe indices (≤ ~300 samples). */
+function closestApproach(a: ClipTrack, b: ClipTrack): number {
+  const count = Math.min(a.times.length, b.times.length)
+  const stride = Math.max(1, Math.floor(count / 300))
+  let min = Infinity
+  for (let i = 0; i < count; i += stride) {
+    const j = i * 3
+    min = Math.min(min, Math.hypot(a.positions[j]! - b.positions[j]!, a.positions[j + 1]! - b.positions[j + 1]!, a.positions[j + 2]! - b.positions[j + 2]!))
+  }
+  return min
 }
 
 export function getTrack(clip: AnimationClip, id: string): ClipTrack | undefined {
