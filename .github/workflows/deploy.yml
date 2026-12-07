@@ -52,7 +52,7 @@ jobs:
           ACA_COMMIT: ${{ steps.rev.outputs.sha }}
           # Repository variable; set ACA_STUDIO_ENABLED=false to close submissions (docs/HANDOVER.md §9).
           VITE_ACA_STUDIO_ENABLED: ${{ vars.ACA_STUDIO_ENABLED || 'true' }}
-      - uses: actions/upload-pages-artifact@v4
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: dist
       - name: Keep a downloadable copy for rollback
